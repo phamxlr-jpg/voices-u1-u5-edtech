@@ -1,0 +1,1034 @@
+{
+  "id": "unit2",
+  "code": "Unit 2",
+  "title": "Memory",
+  "subtitle": "Reading • Past simple • Pronunciation (-ed) • Listening • School subjects",
+  "sections": [
+    {
+      "id": "u2-reading",
+      "title": "Reading: Remember everything with a memory palace!",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "Remember everything with a memory palace!",
+        "intro": "Do you need to remember long lists of information? Do you often forget what to buy at the shops? Try using a memory palace. A memory palace is a way to remember things by closing your eyes and trying to see them in your mind.",
+        "ttsText": "Remember everything with a memory palace! Do you need to remember long lists of information? Do you often forget what to buy at the shops? Try using a memory palace. A memory palace is a way to remember things by closing your eyes and trying to see them in your mind. Memory palaces work because people are good at remembering places that they know well. To create a memory palace, you try to see a place you know well in your head. You then put different bits of information in that place. Many people use memory palaces to remember very long numbers, people's names, vocabulary in another language and lists of things they need to do. One study, in Neuron magazine, showed that people who use memory palaces can remember more new vocabulary than people who don't! Anthony Metivier, a memory palace expert and trainer, uses this method to remember almost everything. He has lots of books and videos about it. To make a memory palace, use these steps: Step 1: Choose a place that you know well, for example, your bedroom. Imagine that you're in that place. Walk around and stop at important places and objects. This helps you to see the room clearly. Step 2: Select the information that you need to remember. Close your eyes and think about the first place or object in your room. Add a piece of information to the object. For example, to remember birthdays, you could add three candles to show the 3rd or a calendar with July. Step 3: Move to the next object in your memory palace to add the next piece of information. For example, another birthday. Step 4: Repeat steps 2 and 3 until you add everything you need to remember. Step 5: Draw a picture of your memory palace or write a description of it. The drawing doesn't need to be brilliant, it just needs to help you remember. Try to make the ideas funny or unusual. This can help you remember. Step 6: Visit your memory palace often. Take a walk around the memory palace in your head and think about what information is in each part of the palace. Step 7: Make another memory palace for other information that you need to remember.",
+        "blocks": [
+          {
+            "author": "How it works",
+            "text": "Memory palaces work because people are good at remembering places that they know well. To create a memory palace, you try to see a place you know well in your head. You then put different bits of information in that place."
+          },
+          {
+            "author": "Research & Experts",
+            "text": "Many people use memory palaces to remember very long numbers, people's names, vocabulary in another language and lists of things they need to do. One study, in Neuron magazine, showed that people who use memory palaces can remember more new vocabulary than people who don't! Anthony Metivier, a memory palace expert and trainer, uses this method to remember almost everything. He has lots of books and videos about it."
+          },
+          {
+            "author": "7 Steps to make a memory palace",
+            "text": "1. Choose a place that you know well, for example, your bedroom. Imagine that you're in that place. Walk around and stop at important places and objects. This helps you to see the room clearly.\n2. Select the information that you need to remember. Close your eyes and think about the first place or object in your room. Add a piece of information to the object. For example, to remember birthdays, you could add three candles to show the 3rd or a calendar with July.\n3. Move to the next object in your memory palace to add the next piece of information. For example, another birthday. (Illustration: lamp with note 'Sister 26th Feb', tree with candles).\n4. Repeat steps 2 and 3 until you add everything you need to remember.\n5. Draw a picture of your memory palace or write a description of it. The drawing doesn't need to be brilliant, it just needs to help you remember. Try to make the ideas funny or unusual. This can help you remember.\n6. Visit your memory palace often. Take a walk around the memory palace in your head and think about what information is in each part of the palace.\n7. Make another memory palace for other information that you need to remember."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "u2-read-ex1",
+          "number": "1",
+          "title": "Read the article quickly. What is a memory palace? Tick (✓) the correct answer.",
+          "instructionVi": "Đọc lướt phần mở đầu bài viết và chọn định nghĩa đúng nhất về 'memory palace'.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u2-read-ex1-q1",
+              "num": "1",
+              "prompt": "What is a memory palace?",
+              "options": [
+                { "value": "a", "label": "a. An expensive way to remember things." },
+                { "value": "b", "label": "b. A way to remember things by seeing them in your mind." },
+                { "value": "c", "label": "c. A way to use pictures to help you remember things." }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. A way to remember things by seeing them in your mind.",
+              "hintVi": "Đọc câu in đậm cuối đoạn mở đầu.",
+              "explanationVi": "Đoạn mở đầu nêu rõ: 'A memory palace is a way to remember things by closing your eyes and trying to see them in your mind.'"
+            }
+          ]
+        },
+        {
+          "id": "u2-read-ex2",
+          "number": "2",
+          "title": "Read the article again. Number the steps for building a memory palace (a–f) in the correct order (1–6).",
+          "instructionVi": "Bấm chọn các bước (a–f) theo đúng thứ tự từ Bước 1 đến Bước 6 như trong bài đọc (Gợi ý trong sách: bước 1 là 'a').",
+          "type": "ordering",
+          "variant": "steps",
+          "questions": [
+            {
+              "id": "u2-read-ex2-q1",
+              "num": "1–6",
+              "prompt": "Sắp xếp 6 bước xây dựng Memory Palace theo đúng trình tự từ 1 đến 6:",
+              "steps": [
+                { "key": "a", "label": "a. Think of somewhere you know well. Close your eyes. Imagine that you're moving between each object in the room." },
+                { "key": "b", "label": "b. Visit your memory palace often. Imagine walking around your memory palace." },
+                { "key": "c", "label": "c. Choose an object. Add some information to it." },
+                { "key": "d", "label": "d. Draw or write about your memory palace." },
+                { "key": "e", "label": "e. Move to the next object and add some information. Continue the process with different information and different objects." },
+                { "key": "f", "label": "f. Make another memory palace for something else you need to remember." }
+              ],
+              "graderOptions": { "mode": "ordered-list" },
+              "acceptedAnswers": ["a", "c", "e", "d", "b", "f"],
+              "displayAnswer": "1: a → 2: c → 3: e → 4: d → 5: b → 6: f  (a1, b5, c2, d4, e3, f6)",
+              "hintVi": "Bắt đầu với a (chọn nơi quen thuộc) → chọn đồ vật đầu tiên (c) → chuyển sang đồ vật tiếp theo (e) → vẽ/viết mô tả (d) → ghé thăm thường xuyên (b) → tạo cung điện mới (f).",
+              "explanationVi": "Thứ tự chuẩn trong Answer Key: a=1, c=2, e=3, d=4, b=5, f=6."
+            }
+          ]
+        },
+        {
+          "id": "u2-read-ex3",
+          "number": "3",
+          "title": "Find a synonym in the article for the words (1–4) and complete the table.",
+          "instructionVi": "Tìm từ đồng nghĩa xuất hiện trực tiếp trong bài đọc cho các từ bên dưới (chú ý đúng dạng danh từ số nhiều/ít hoặc động từ).",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u2-read-ex3-q1",
+              "num": "1",
+              "prompt": "brain (n) → Synonym in article:",
+              "acceptedAnswers": ["mind"],
+              "displayAnswer": "mind",
+              "hintVi": "Xem cuối phần mở đầu: '...see them in your ___.'",
+              "explanationVi": "'in your mind' đồng nghĩa với 'brain' (tâm trí / bộ não)."
+            },
+            {
+              "id": "u2-read-ex3-q2",
+              "num": "2",
+              "prompt": "things (n) → Synonym in article:",
+              "acceptedAnswers": ["objects"],
+              "displayAnswer": "objects",
+              "hintVi": "Xem Bước 1: 'Walk around and stop at important places and ___.' (danh từ số nhiều).",
+              "explanationVi": "'objects' (các đồ vật) là từ đồng nghĩa số nhiều với 'things' trong bài."
+            },
+            {
+              "id": "u2-read-ex3-q3",
+              "num": "3",
+              "prompt": "choose (v) → Synonym in article:",
+              "acceptedAnswers": ["select"],
+              "displayAnswer": "select",
+              "hintVi": "Xem từ đầu tiên của Bước 2: '___ the information that you need to remember.'",
+              "explanationVi": "'select' (lựa chọn) đồng nghĩa với động từ 'choose'."
+            },
+            {
+              "id": "u2-read-ex3-q4",
+              "num": "4",
+              "prompt": "picture (n) → Synonym in article:",
+              "acceptedAnswers": ["drawing"],
+              "displayAnswer": "drawing",
+              "hintVi": "Xem câu thứ hai của Bước 5: 'The ___ doesn't need to be brilliant...'",
+              "explanationVi": "'drawing' (bức vẽ) là danh từ đồng nghĩa với 'picture' ở Bước 5."
+            }
+          ]
+        },
+        {
+          "id": "u2-read-ex4",
+          "number": "4",
+          "title": "Read the sentences (a–d) from the article. Answer the questions (1–2).",
+          "instructionVi": "Đọc 4 câu trích dẫn (a–d) và điền chữ cái tương ứng vào hai chỗ trống (không phân biệt thứ tự trước sau).",
+          "type": "rewrite",
+          "contextBox": {
+            "title": "Sentences from the article (a–d)",
+            "lines": [
+              "a. Memory palaces work because people are good at remembering places that they know well.",
+              "b. Many people use memory palaces to remember very long numbers, people's names, vocabulary in another language and lists of things they need to do.",
+              "c. One study, in Neuron magazine, showed that people who use memory palaces can remember more new vocabulary than people who don't!",
+              "d. Anthony Metivier, a memory palace expert and trainer, uses this method to remember almost everything. He has lots of books and videos about it."
+            ]
+          },
+          "questions": [
+            {
+              "id": "u2-read-ex4-q1",
+              "num": "1",
+              "prompt": "Which sentences give names, research or information that you can check? Sentences ________ and ________",
+              "pairInputs": { "separator": "and", "placeholders": ["Chữ cái 1", "Chữ cái 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["c", "d"],
+              "displayAnswer": "c and d",
+              "hintVi": "Tìm 2 câu có tên tạp chí khoa học hoặc tên chuyên gia cụ thể.",
+              "explanationVi": "Câu c nêu tên nghiên cứu trên tạp chí Neuron, câu d nêu tên chuyên gia Anthony Metivier → có thể kiểm chứng được."
+            },
+            {
+              "id": "u2-read-ex4-q2",
+              "num": "2",
+              "prompt": "Which sentences don't give names, research or information that you can check? Sentences ________ and ________",
+              "pairInputs": { "separator": "and", "placeholders": ["Chữ cái 1", "Chữ cái 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["a", "b"],
+              "displayAnswer": "a and b",
+              "hintVi": "Tìm 2 câu chỉ nói chung chung 'people' hoặc 'Many people'.",
+              "explanationVi": "Câu a và b đưa ra nhận định chung ('people', 'Many people') mà không trích dẫn tên riêng hay nghiên cứu cụ thể."
+            }
+          ]
+        },
+        {
+          "id": "u2-read-ex4-open",
+          "number": "4.3",
+          "title": "Question 4.3 — Critical thinking reflection",
+          "instructionVi": "Câu hỏi mở cá nhân (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "prompts": [
+            { "id": "u2-read-ex4-p3", "label": "3. Which information from the sentences (a–d) would you like to check?" }
+          ],
+          "checklist": [
+            "Đã chọn ít nhất một thông tin cụ thể (nghiên cứu trên tạp chí Neuron hoặc sách/video của Anthony Metivier)."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Answer (Students' own answers)",
+            "text": "I would like to check the study in Neuron magazine to see how much more vocabulary people remembered, and watch Anthony Metivier's videos to see how he uses memory palaces."
+          }
+        },
+        {
+          "id": "u2-read-ex5",
+          "number": "5",
+          "title": "Tick (✓) the reliable places you can choose to check the information in Exercise 4.",
+          "instructionVi": "Chọn TẤT CẢ các nguồn đáng tin cậy để kiểm chứng thông tin (câu chọn nhiều đáp án).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u2-read-ex5-q1",
+              "num": "1",
+              "prompt": "Select all reliable places to check the information in Exercise 4:",
+              "multiSelect": true,
+              "graderOptions": { "mode": "unordered-set" },
+              "options": [
+                { "value": "a", "label": "a. university research" },
+                { "value": "b", "label": "b. trusted websites" },
+                { "value": "c", "label": "c. social media" },
+                { "value": "d", "label": "d. Anthony Metivier videos" },
+                { "value": "e", "label": "e. magazines" }
+              ],
+              "acceptedAnswers": ["a", "b", "d"],
+              "displayAnswer": "a (university research), b (trusted websites), d (Anthony Metivier videos)",
+              "hintVi": "Có 3 nguồn đáng tin cậy (loại trừ mạng xã hội và tạp chí nói chung không chuyên ngành).",
+              "explanationVi": "Theo Answer Key: a (university research), b (trusted websites) và d (Anthony Metivier videos — nguồn gốc trực tiếp kiểm chứng câu d) là các nguồn đáng tin cậy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-grammar-past",
+      "title": "Grammar: Past simple",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u2-gram-ex1",
+          "number": "1",
+          "title": "Write the past tense form of the verbs.",
+          "instructionVi": "Viết dạng Quá khứ đơn (V2/V-ed) của 8 động từ sau.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u2-gram-ex1-q1",
+              "num": "1",
+              "prompt": "have →",
+              "acceptedAnswers": ["had"],
+              "displayAnswer": "had",
+              "hintVi": "Động từ bất quy tắc của 'have'.",
+              "explanationVi": "Quá khứ đơn của 'have' là 'had'."
+            },
+            {
+              "id": "u2-gram-ex1-q2",
+              "num": "2",
+              "prompt": "study →",
+              "acceptedAnswers": ["studied"],
+              "displayAnswer": "studied",
+              "hintVi": "Kết thúc bằng phụ âm + 'y' → đổi 'y' thành 'i' rồi thêm '-ed'.",
+              "explanationVi": "study → studied (phụ âm 'd' + 'y' → '-ied')."
+            },
+            {
+              "id": "u2-gram-ex1-q3",
+              "num": "3",
+              "prompt": "hate →",
+              "acceptedAnswers": ["hated"],
+              "displayAnswer": "hated",
+              "hintVi": "Động từ đã kết thúc bằng '-e', chỉ cần thêm '-d'.",
+              "explanationVi": "hate → hated."
+            },
+            {
+              "id": "u2-gram-ex1-q4",
+              "num": "4",
+              "prompt": "forget →",
+              "acceptedAnswers": ["forgot"],
+              "displayAnswer": "forgot",
+              "hintVi": "Động từ bất quy tắc: forget – ___ – forgotten.",
+              "explanationVi": "Quá khứ đơn của 'forget' là 'forgot'."
+            },
+            {
+              "id": "u2-gram-ex1-q5",
+              "num": "5",
+              "prompt": "plan →",
+              "acceptedAnswers": ["planned"],
+              "displayAnswer": "planned",
+              "hintVi": "Kết thúc bằng nguyên âm đơn + phụ âm đơn (a + n) → gấp đôi phụ âm cuối trước khi thêm '-ed'.",
+              "explanationVi": "plan → planned (gấp đôi chữ 'n')."
+            },
+            {
+              "id": "u2-gram-ex1-q6",
+              "num": "6",
+              "prompt": "relax →",
+              "acceptedAnswers": ["relaxed"],
+              "displayAnswer": "relaxed",
+              "hintVi": "Lưu ý: động từ kết thúc bằng '-x' KHÔNG gấp đôi phụ âm!",
+              "explanationVi": "relax → relaxed (không gấp đôi 'x')."
+            },
+            {
+              "id": "u2-gram-ex1-q7",
+              "num": "7",
+              "prompt": "drink →",
+              "acceptedAnswers": ["drank"],
+              "displayAnswer": "drank",
+              "hintVi": "Động từ bất quy tắc: drink – ___ – drunk.",
+              "explanationVi": "Quá khứ đơn của 'drink' là 'drank'."
+            },
+            {
+              "id": "u2-gram-ex1-q8",
+              "num": "8",
+              "prompt": "take →",
+              "acceptedAnswers": ["took"],
+              "displayAnswer": "took",
+              "hintVi": "Động từ bất quy tắc: take – ___ – taken.",
+              "explanationVi": "Quá khứ đơn của 'take' là 'took'."
+            }
+          ]
+        },
+        {
+          "id": "u2-gram-ex2",
+          "number": "2",
+          "title": "Tick (✓) the sentences with the correct past tense form.",
+          "instructionVi": "Chọn câu (a hoặc b) sử dụng đúng ngữ pháp và chính tả thì Quá khứ đơn.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u2-gram-ex2-q1",
+              "num": "1",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. I not slept at all last night." },
+                { "value": "b", "label": "b. I didn't sleep at all last night." }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. I didn't sleep at all last night.",
+              "hintVi": "Câu phủ định Quá khứ đơn dùng 'didn't + V nguyên mẫu'.",
+              "explanationVi": "Phủ định Quá khứ đơn: didn't + sleep (nguyên mẫu)."
+            },
+            {
+              "id": "u2-gram-ex2-q2",
+              "num": "2",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. Krishna and Usman ate all of my birthday cake!" },
+                { "value": "b", "label": "b. Krishna and Usman eated all of my birthday cake!" }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. Krishna and Usman ate all of my birthday cake!",
+              "hintVi": "'eat' là động từ bất quy tắc.",
+              "explanationVi": "Quá khứ bất quy tắc của 'eat' là 'ate' (không có 'eated')."
+            },
+            {
+              "id": "u2-gram-ex2-q3",
+              "num": "3",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. The hotel staff carryed our bags to our room." },
+                { "value": "b", "label": "b. The hotel staff carried our bags to our room." }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. The hotel staff carried our bags to our room.",
+              "hintVi": "'carry' kết thúc bằng phụ âm 'r' + 'y'.",
+              "explanationVi": "carry → carried (đổi 'y' thành 'i' + 'ed')."
+            },
+            {
+              "id": "u2-gram-ex2-q4",
+              "num": "4",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. Gran stoped watching the news a while ago!" },
+                { "value": "b", "label": "b. Gran stopped watching the news a while ago!" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. Gran stopped watching the news a while ago!",
+              "hintVi": "'stop' có cấu trúc phụ âm–nguyên âm–phụ âm (t-o-p).",
+              "explanationVi": "stop → stopped (gấp đôi phụ âm 'p')."
+            },
+            {
+              "id": "u2-gram-ex2-q5",
+              "num": "5",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. The children played quietly all morning!" },
+                { "value": "b", "label": "b. The children plaied quietly all morning!" }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. The children played quietly all morning!",
+              "hintVi": "Trước 'y' của từ 'play' là nguyên âm 'a' nên giữ nguyên 'y'.",
+              "explanationVi": "Nguyên âm + 'y' (play, stay) giữ nguyên 'y' và thêm '-ed' → played."
+            },
+            {
+              "id": "u2-gram-ex2-q6",
+              "num": "6",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. My teacher taught me about past tense verbs." },
+                { "value": "b", "label": "b. My teacher teached me about past tense verbs." }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. My teacher taught me about past tense verbs.",
+              "hintVi": "'teach' là động từ bất quy tắc.",
+              "explanationVi": "Quá khứ bất quy tắc của 'teach' là 'taught'."
+            },
+            {
+              "id": "u2-gram-ex2-q7",
+              "num": "7",
+              "prompt": "Choose the correct sentence:",
+              "options": [
+                { "value": "a", "label": "a. We not had to left early." },
+                { "value": "b", "label": "b. We didn't have to leave early." }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. We didn't have to leave early.",
+              "hintVi": "Sau 'didn't' là 'have to + V nguyên mẫu'.",
+              "explanationVi": "Cấu trúc đúng: 'didn't have to leave'."
+            }
+          ]
+        },
+        {
+          "id": "u2-gram-ex3",
+          "number": "3",
+          "title": "Complete the text with the correct past form of the verbs.",
+          "instructionVi": "Hoàn thành đoạn văn kể chuyện kỷ niệm mùa hè bằng dạng Quá khứ đơn đúng của động từ trong ngoặc.",
+          "type": "inline-cloze",
+          "paragraphs": [
+            {
+              "template": "When I {{u2-gram-ex3-q1}} (be) a child, my family {{u2-gram-ex3-q2}} (usually / not go) on summer holidays. But my summer {{u2-gram-ex3-q3}} (never / be) boring. We {{u2-gram-ex3-q4}} (live) in a popular holiday destination and lots of people {{u2-gram-ex3-q5}} (visit) on holiday. The best summer was the year I {{u2-gram-ex3-q6}} (meet) a tourist called Nicole. She {{u2-gram-ex3-q7}} (fall) off the swings in the park, so my sister and I {{u2-gram-ex3-q8}} (help) her to get back to her hotel. After that, Nicole and I {{u2-gram-ex3-q9}} (spend) lots of time together and {{u2-gram-ex3-q10}} (become) good friends. At the end of her holiday, she {{u2-gram-ex3-q11}} (go) home, but we {{u2-gram-ex3-q12}} (stay) in contact. She's still one of my good friends."
+            }
+          ],
+          "questions": [
+            {
+              "id": "u2-gram-ex3-q1",
+              "num": "1",
+              "verbHint": "be",
+              "examPrompt": "When I ________ (be) a child, my family didn't usually go on summer holidays.",
+              "acceptedAnswers": ["was"],
+              "displayAnswer": "was",
+              "hintVi": "Quá khứ của 'be' đi với chủ ngữ 'I'.",
+              "explanationVi": "I + was."
+            },
+            {
+              "id": "u2-gram-ex3-q2",
+              "num": "2",
+              "verbHint": "usually / not go",
+              "examPrompt": "When I was a child, my family ________ (usually / not go) on summer holidays.",
+              "acceptedAnswers": [
+                "didn't usually go",
+                "did not usually go",
+                "usually didn't go",
+                "usually did not go"
+              ],
+              "displayAnswer": "didn't usually go / did not usually go",
+              "hintVi": "Phủ định quá khứ đơn kết hợp 'usually': didn't usually go.",
+              "explanationVi": "Theo chuẩn Answer Key: 'didn't usually go' hoặc 'did not usually go'."
+            },
+            {
+              "id": "u2-gram-ex3-q3",
+              "num": "3",
+              "verbHint": "never / be",
+              "examPrompt": "But my summer ________ (never / be) boring.",
+              "acceptedAnswers": ["was never"],
+              "displayAnswer": "was never",
+              "hintVi": "Trạng từ 'never' đứng SAU động từ 'was'.",
+              "explanationVi": "Chủ ngữ số ít 'my summer' → 'was', trạng từ tần suất 'never' đứng sau 'to be': 'was never'."
+            },
+            {
+              "id": "u2-gram-ex3-q4",
+              "num": "4",
+              "verbHint": "live",
+              "examPrompt": "We ________ (live) in a popular holiday destination...",
+              "acceptedAnswers": ["lived"],
+              "displayAnswer": "lived",
+              "hintVi": "Thêm '-d' vào 'live'.",
+              "explanationVi": "live → lived."
+            },
+            {
+              "id": "u2-gram-ex3-q5",
+              "num": "5",
+              "verbHint": "visit",
+              "examPrompt": "...and lots of people ________ (visit) on holiday.",
+              "acceptedAnswers": ["visited"],
+              "displayAnswer": "visited",
+              "hintVi": "Thêm '-ed' vào 'visit'.",
+              "explanationVi": "visit → visited."
+            },
+            {
+              "id": "u2-gram-ex3-q6",
+              "num": "6",
+              "verbHint": "meet",
+              "examPrompt": "The best summer was the year I ________ (meet) a tourist called Nicole.",
+              "acceptedAnswers": ["met"],
+              "displayAnswer": "met",
+              "hintVi": "Quá khứ bất quy tắc của 'meet'.",
+              "explanationVi": "meet → met."
+            },
+            {
+              "id": "u2-gram-ex3-q7",
+              "num": "7",
+              "verbHint": "fall",
+              "examPrompt": "She ________ (fall) off the swings in the park...",
+              "acceptedAnswers": ["fell"],
+              "displayAnswer": "fell",
+              "hintVi": "Quá khứ bất quy tắc của 'fall'.",
+              "explanationVi": "fall → fell."
+            },
+            {
+              "id": "u2-gram-ex3-q8",
+              "num": "8",
+              "verbHint": "help",
+              "examPrompt": "...so my sister and I ________ (help) her to get back to her hotel.",
+              "acceptedAnswers": ["helped"],
+              "displayAnswer": "helped",
+              "hintVi": "Động từ có quy tắc thêm '-ed'.",
+              "explanationVi": "help → helped."
+            },
+            {
+              "id": "u2-gram-ex3-q9",
+              "num": "9",
+              "verbHint": "spend",
+              "examPrompt": "After that, Nicole and I ________ (spend) lots of time together...",
+              "acceptedAnswers": ["spent"],
+              "displayAnswer": "spent",
+              "hintVi": "Quá khứ bất quy tắc của 'spend' (đổi 'd' thành 't').",
+              "explanationVi": "spend → spent."
+            },
+            {
+              "id": "u2-gram-ex3-q10",
+              "num": "10",
+              "verbHint": "become",
+              "examPrompt": "...and ________ (become) good friends.",
+              "acceptedAnswers": ["became"],
+              "displayAnswer": "became",
+              "hintVi": "Quá khứ bất quy tắc của 'become'.",
+              "explanationVi": "become → became."
+            },
+            {
+              "id": "u2-gram-ex3-q11",
+              "num": "11",
+              "verbHint": "go",
+              "examPrompt": "At the end of her holiday, she ________ (go) home...",
+              "acceptedAnswers": ["went"],
+              "displayAnswer": "went",
+              "hintVi": "Quá khứ bất quy tắc của 'go'.",
+              "explanationVi": "go → went."
+            },
+            {
+              "id": "u2-gram-ex3-q12",
+              "num": "12",
+              "verbHint": "stay",
+              "examPrompt": "...but we ________ (stay) in contact.",
+              "acceptedAnswers": ["stayed"],
+              "displayAnswer": "stayed",
+              "hintVi": "Nguyên âm 'a' + 'y' → giữ nguyên 'y' thêm '-ed'.",
+              "explanationVi": "stay → stayed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-pronunciation",
+      "title": "Pronunciation: Saying past form endings (-ed)",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio 2.1 — Bấm nút 🔊 trên từng từ để nghe phát âm chuẩn và chọn cột /t/, /d/ hoặc /ɪd/.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u2-pron-ex1",
+          "number": "1 & 2",
+          "requiresAudio": true,
+          "title": "Audio 2.1: Listen and tick (✓) the sound you hear in the past tense ending. Then listen again and repeat.",
+          "instructionVi": "Chọn đúng cột âm đuôi -ed (/t/, /d/ hoặc /ɪd/) cho từng động từ. Bấm 🔊 để nghe đọc mẫu.",
+          "type": "classification",
+          "columns": [
+            { "value": "/t/", "label": "/t/" },
+            { "value": "/d/", "label": "/d/" },
+            { "value": "/ɪd/", "label": "/ɪd/" }
+          ],
+          "questions": [
+            {
+              "id": "u2-pron-ex1-q1",
+              "num": "1",
+              "prompt": "watched",
+              "ttsText": "watched",
+              "acceptedAnswers": ["/t/"],
+              "displayAnswer": "/t/",
+              "hintVi": "'watch' kết thúc bằng âm vô thanh /tʃ/.",
+              "explanationVi": "Sau âm vô thanh /tʃ/ (ch), đuôi -ed phát âm là /t/: watched /wɒtʃt/."
+            },
+            {
+              "id": "u2-pron-ex1-q2",
+              "num": "2",
+              "prompt": "wanted",
+              "ttsText": "wanted",
+              "acceptedAnswers": ["/ɪd/"],
+              "displayAnswer": "/ɪd/",
+              "hintVi": "'want' kết thúc bằng âm /t/.",
+              "explanationVi": "Sau âm /t/ hoặc /d/, đuôi -ed phát âm là /ɪd/: wanted /ˈwɒntɪd/."
+            },
+            {
+              "id": "u2-pron-ex1-q3",
+              "num": "3",
+              "prompt": "lived",
+              "ttsText": "lived",
+              "acceptedAnswers": ["/d/"],
+              "displayAnswer": "/d/",
+              "hintVi": "'live' kết thúc bằng phụ âm hữu thanh /v/.",
+              "explanationVi": "Sau âm hữu thanh /v/, đuôi -ed phát âm là /d/: lived /lɪvd/."
+            },
+            {
+              "id": "u2-pron-ex1-q4",
+              "num": "4",
+              "prompt": "stayed",
+              "ttsText": "stayed",
+              "acceptedAnswers": ["/d/"],
+              "displayAnswer": "/d/",
+              "hintVi": "'stay' kết thúc bằng nguyên âm đôi /eɪ/ (hữu thanh).",
+              "explanationVi": "Sau nguyên âm /eɪ/, đuôi -ed phát âm là /d/: stayed /steɪd/."
+            },
+            {
+              "id": "u2-pron-ex1-q5",
+              "num": "5",
+              "prompt": "needed",
+              "ttsText": "needed",
+              "acceptedAnswers": ["/ɪd/"],
+              "displayAnswer": "/ɪd/",
+              "hintVi": "'need' kết thúc bằng âm /d/.",
+              "explanationVi": "Sau âm /d/, đuôi -ed phát âm là /ɪd/: needed /ˈniːdɪd/."
+            },
+            {
+              "id": "u2-pron-ex1-q6",
+              "num": "6",
+              "prompt": "pushed",
+              "ttsText": "pushed",
+              "acceptedAnswers": ["/t/"],
+              "displayAnswer": "/t/",
+              "hintVi": "'push' kết thúc bằng âm vô thanh /ʃ/ (sh).",
+              "explanationVi": "Sau âm vô thanh /ʃ/ (sh), đuôi -ed phát âm là /t/: pushed /pʊʃt/."
+            },
+            {
+              "id": "u2-pron-ex1-q7",
+              "num": "7",
+              "prompt": "carried",
+              "ttsText": "carried",
+              "acceptedAnswers": ["/d/"],
+              "displayAnswer": "/d/",
+              "hintVi": "'carry' kết thúc bằng nguyên âm /i/ (hữu thanh).",
+              "explanationVi": "Sau nguyên âm /i/, đuôi -ed phát âm là /d/: carried /ˈkærid/."
+            },
+            {
+              "id": "u2-pron-ex1-q8",
+              "num": "8",
+              "prompt": "moved",
+              "ttsText": "moved",
+              "acceptedAnswers": ["/d/"],
+              "displayAnswer": "/d/",
+              "hintVi": "'move' kết thúc bằng phụ âm hữu thanh /v/.",
+              "explanationVi": "Sau âm hữu thanh /v/, đuôi -ed phát âm là /d/: moved /muːvd/."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-listening",
+      "title": "Listening: Animals and their memory",
+      "skill": "Listening",
+      "requiresAudio": true,
+      "audioNote": "Audio 2.2 — Bài giảng về trí nhớ của các loài động vật. Có nút 🔊 đọc câu mẫu tham khảo.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u2-list-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 2.2: Listen to a lecture about animals and their memory. Tick (✓) the animals the lecturer gives information about.",
+          "instructionVi": "[Cần Audio / Tham khảo] Chọn tất cả các loài động vật được giảng viên nhắc tới trong bài giảng (7/8 loài).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u2-list-ex1-q1",
+              "num": "1",
+              "prompt": "Tick (✓) all the animals mentioned in the lecture:",
+              "ttsText": "In today's lecture about animal memory, we look at goldfish, elephants, dolphins, bees, dogs, chimpanzees, and rats.",
+              "multiSelect": true,
+              "graderOptions": { "mode": "unordered-set" },
+              "options": [
+                { "value": "1", "label": "1. 🐬 dolphins" },
+                { "value": "2", "label": "2. 🐘 elephants" },
+                { "value": "3", "label": "3. 🐠 goldfish" },
+                { "value": "4", "label": "4. 🐝 bees" },
+                { "value": "5", "label": "5. 🐙 octopuses" },
+                { "value": "6", "label": "6. 🐕 dogs" },
+                { "value": "7", "label": "7. 🐀 rats" },
+                { "value": "8", "label": "8. 🦍 chimpanzees" }
+              ],
+              "acceptedAnswers": ["1", "2", "3", "4", "6", "7", "8"],
+              "displayAnswer": "1 dolphins, 2 elephants, 3 goldfish, 4 bees, 6 dogs, 7 rats, 8 chimpanzees (tất cả ngoại trừ 5 octopuses)",
+              "hintVi": "Tất cả các con vật đều được nhắc tới NGOẠI TRỪ 1 loài bạch tuộc.",
+              "explanationVi": "Theo Answer Key: 'The lecture mentions all the animals, except 5 octopuses.'"
+            }
+          ]
+        },
+        {
+          "id": "u2-list-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio 2.2: Listen again. Write the name of an animal from Exercise 1.",
+          "instructionVi": "[Cần Audio / Tham khảo] Điền đúng tên loài động vật (số nhiều) từ Bài 1 cho mỗi thông tin sau. Bấm 🔊 để nghe câu mẫu.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u2-list-ex2-q1",
+              "num": "1",
+              "prompt": "________ can remember things for five months.",
+              "ttsText": "Goldfish can remember things for five months.",
+              "acceptedAnswers": ["Goldfish", "goldfish"],
+              "displayAnswer": "Goldfish",
+              "hintVi": "Loài cá cảnh thường bị hiểu lầm là chỉ có trí nhớ 3 giây.",
+              "explanationVi": "Cá vàng (Goldfish) thực tế có thể nhớ mọi thứ tới 5 tháng (không phải 3 giây như lời đồn)."
+            },
+            {
+              "id": "u2-list-ex2-q2",
+              "num": "2",
+              "prompt": "Two ________ remembered each other after twenty-three years.",
+              "ttsText": "Two elephants remembered each other after twenty-three years.",
+              "acceptedAnswers": ["elephants"],
+              "displayAnswer": "elephants",
+              "hintVi": "Loài động vật có vòi nổi tiếng nhớ rất lâu.",
+              "explanationVi": "Hai chú voi (elephants) vẫn nhận ra nhau sau 23 năm xa cách."
+            },
+            {
+              "id": "u2-list-ex2-q3",
+              "num": "3",
+              "prompt": "________ can remember sounds for twenty years.",
+              "ttsText": "Dolphins can remember sounds for twenty years.",
+              "acceptedAnswers": ["Dolphins", "dolphins"],
+              "displayAnswer": "Dolphins",
+              "hintVi": "Loài động vật biển thông minh giao tiếp bằng tiếng huýt sáo (whistle).",
+              "explanationVi": "Cá heo (Dolphins) có thể nhớ tiếng gọi đặc trưng của nhau suốt 20 năm."
+            },
+            {
+              "id": "u2-list-ex2-q4",
+              "num": "4",
+              "prompt": "The University of Stockholm study looked at twenty-five different animals, from dolphins to ________.",
+              "ttsText": "The University of Stockholm study looked at twenty-five different animals, from dolphins to bees.",
+              "acceptedAnswers": ["bees"],
+              "displayAnswer": "bees",
+              "hintVi": "Loài côn trùng nhỏ làm mật.",
+              "explanationVi": "Nghiên cứu Đại học Stockholm khảo sát 25 loài, từ cá heo tới loài ong (bees)."
+            },
+            {
+              "id": "u2-list-ex2-q5",
+              "num": "5",
+              "prompt": "________ can only remember some things for two minutes.",
+              "ttsText": "Dogs can only remember some things for two minutes.",
+              "acceptedAnswers": ["Dogs", "dogs"],
+              "displayAnswer": "Dogs",
+              "hintVi": "Loài thú cưng quen thuộc của con người.",
+              "explanationVi": "Chó (Dogs) chỉ nhớ một số sự kiện ngắn hạn trong khoảng 2 phút."
+            },
+            {
+              "id": "u2-list-ex2-q6",
+              "num": "6",
+              "prompt": "________ forget some important things after twenty seconds.",
+              "ttsText": "Chimpanzees forget some important things after twenty seconds.",
+              "acceptedAnswers": ["Chimpanzees", "chimpanzees"],
+              "displayAnswer": "Chimpanzees",
+              "hintVi": "Loài tinh tinh gần gũi với loài người.",
+              "explanationVi": "Tinh tinh (Chimpanzees) quên một số thông tin ngắn hạn sau 20 giây."
+            },
+            {
+              "id": "u2-list-ex2-q7",
+              "num": "7",
+              "prompt": "________ remember for longer than chimpanzees.",
+              "ttsText": "Rats remember for longer than chimpanzees.",
+              "acceptedAnswers": ["Rats", "rats"],
+              "displayAnswer": "Rats",
+              "hintVi": "Loài gặm nhấm thường được nghiên cứu trong mê cung.",
+              "explanationVi": "Trong thí nghiệm trí nhớ ngắn hạn đó, chuột (Rats) nhớ lâu hơn cả tinh tinh."
+            }
+          ]
+        },
+        {
+          "id": "u2-list-ex3",
+          "number": "3",
+          "requiresAudio": true,
+          "title": "Audio 2.2: Match the words (1–6) with the meanings (a–f).",
+          "instructionVi": "Nối các từ vựng (1–6) với định nghĩa tiếng Anh tương ứng (a–f).",
+          "type": "matching",
+          "pool": [
+            { "value": "a", "label": "a. a safe place where humans take care of animals" },
+            { "value": "b", "label": "b. the noise a dolphin makes" },
+            { "value": "c", "label": "c. stay alive" },
+            { "value": "d", "label": "d. an elephant's nose" },
+            { "value": "e", "label": "e. lots of the same type of animal living together" },
+            { "value": "f", "label": "f. false information that people think is true" }
+          ],
+          "questions": [
+            {
+              "id": "u2-list-ex3-q1",
+              "num": "1",
+              "prompt": "myth (n)",
+              "ttsText": "myth",
+              "acceptedAnswers": ["f"],
+              "displayAnswer": "f — false information that people think is true",
+              "hintVi": "Lời đồn / quan niệm sai lầm mà nhiều người tưởng thật.",
+              "explanationVi": "myth = quan niệm sai lầm phổ biến (false information that people think is true)."
+            },
+            {
+              "id": "u2-list-ex3-q2",
+              "num": "2",
+              "prompt": "rescue centre (n)",
+              "ttsText": "rescue centre",
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a — a safe place where humans take care of animals",
+              "hintVi": "Trung tâm cứu hộ động vật.",
+              "explanationVi": "rescue centre = nơi an toàn con người chăm sóc động vật được cứu hộ."
+            },
+            {
+              "id": "u2-list-ex3-q3",
+              "num": "3",
+              "prompt": "trunk (n)",
+              "ttsText": "trunk",
+              "acceptedAnswers": ["d"],
+              "displayAnswer": "d — an elephant's nose",
+              "hintVi": "Cái vòi của con voi.",
+              "explanationVi": "trunk = chiếc vòi voi (an elephant's nose)."
+            },
+            {
+              "id": "u2-list-ex3-q4",
+              "num": "4",
+              "prompt": "herd (n)",
+              "ttsText": "herd",
+              "acceptedAnswers": ["e"],
+              "displayAnswer": "e — lots of the same type of animal living together",
+              "hintVi": "Bầy / đàn động vật sống cùng nhau.",
+              "explanationVi": "herd = bầy, đàn động vật cùng loài sống chung."
+            },
+            {
+              "id": "u2-list-ex3-q5",
+              "num": "5",
+              "prompt": "whistle (n)",
+              "ttsText": "whistle",
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b — the noise a dolphin makes",
+              "hintVi": "Tiếng huýt sáo / âm thanh phát ra của cá heo.",
+              "explanationVi": "whistle = âm thanh huýt đặc trưng mà cá heo tạo ra."
+            },
+            {
+              "id": "u2-list-ex3-q6",
+              "num": "6",
+              "prompt": "survive (v)",
+              "ttsText": "survive",
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c — stay alive",
+              "hintVi": "Sống sót, sinh tồn.",
+              "explanationVi": "survive = stay alive (sinh tồn, sống sót)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u2-vocabulary",
+      "title": "Vocabulary: School subjects",
+      "skill": "Vocabulary",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u2-vocab-ex1",
+          "number": "1",
+          "title": "Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn môn học phù hợp với ngữ cảnh trong từng câu.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u2-vocab-ex1-q1",
+              "num": "1",
+              "prompt": "I'm terrible at <em>maths</em> / <em>geography</em>. I have to use my phone to add most bills.",
+              "ttsText": "I'm terrible at maths. I have to use my phone to add most bills.",
+              "options": [
+                { "value": "maths", "label": "maths" },
+                { "value": "geography", "label": "geography" }
+              ],
+              "acceptedAnswers": ["maths"],
+              "displayAnswer": "maths",
+              "hintVi": "'add most bills' liên quan đến cộng tính con số.",
+              "explanationVi": "Cộng hóa đơn liên quan đến tính toán → maths (Toán học)."
+            },
+            {
+              "id": "u2-vocab-ex1-q2",
+              "num": "2",
+              "prompt": "I'd love to join <em>an art</em> / <em>a drama</em> club. I think I'm a good actor!",
+              "ttsText": "I'd love to join a drama club. I think I'm a good actor!",
+              "options": [
+                { "value": "an art", "label": "an art" },
+                { "value": "a drama", "label": "a drama" }
+              ],
+              "acceptedAnswers": ["a drama", "drama"],
+              "displayAnswer": "a drama",
+              "hintVi": "'a good actor' (diễn viên giỏi) thuộc câu lạc bộ kịch nghệ.",
+              "explanationVi": "Diễn xuất ('good actor') → a drama club (câu lạc bộ kịch)."
+            },
+            {
+              "id": "u2-vocab-ex1-q3",
+              "num": "3",
+              "prompt": "I'm good at <em>geography</em> / <em>history</em> because I travelled a lot as a child.",
+              "ttsText": "I'm good at geography because I travelled a lot as a child.",
+              "options": [
+                { "value": "geography", "label": "geography" },
+                { "value": "history", "label": "history" }
+              ],
+              "acceptedAnswers": ["geography"],
+              "displayAnswer": "geography",
+              "hintVi": "Đi du lịch nhiều nơi giúp biết nhiều vùng đất và quốc gia.",
+              "explanationVi": "Đi du lịch nhiều ('travelled a lot') giúp giỏi môn Địa lý → geography."
+            },
+            {
+              "id": "u2-vocab-ex1-q4",
+              "num": "4",
+              "prompt": "I often forgot to bring gym clothes for my <em>history</em> / <em>PE</em> lessons.",
+              "ttsText": "I often forgot to bring gym clothes for my PE lessons.",
+              "options": [
+                { "value": "history", "label": "history" },
+                { "value": "PE", "label": "PE" }
+              ],
+              "acceptedAnswers": ["PE"],
+              "displayAnswer": "PE",
+              "hintVi": "'gym clothes' là đồ tập thể dục.",
+              "explanationVi": "PE (Physical Education) = môn Thể dục."
+            },
+            {
+              "id": "u2-vocab-ex1-q5",
+              "num": "5",
+              "prompt": "I'm really interested in <em>physics</em> / <em>biology</em>. I want to understand more about living things.",
+              "ttsText": "I'm really interested in biology. I want to understand more about living things.",
+              "options": [
+                { "value": "physics", "label": "physics" },
+                { "value": "biology", "label": "biology" }
+              ],
+              "acceptedAnswers": ["biology"],
+              "displayAnswer": "biology",
+              "hintVi": "'living things' = các sinh vật sống.",
+              "explanationVi": "Nghiên cứu về sinh vật sống ('living things') là Sinh học → biology."
+            },
+            {
+              "id": "u2-vocab-ex1-q6",
+              "num": "6",
+              "prompt": "I don't think you need to be good at <em>art</em> / <em>history</em> to draw pictures.",
+              "ttsText": "I don't think you need to be good at art to draw pictures.",
+              "options": [
+                { "value": "art", "label": "art" },
+                { "value": "history", "label": "history" }
+              ],
+              "acceptedAnswers": ["art"],
+              "displayAnswer": "art",
+              "hintVi": "'draw pictures' = vẽ tranh.",
+              "explanationVi": "Vẽ tranh thuộc môn Mỹ thuật → art."
+            },
+            {
+              "id": "u2-vocab-ex1-q7",
+              "num": "7",
+              "prompt": "My favourite subject was <em>biology</em> / <em>chemistry</em>. I liked mixing things to see what happened.",
+              "ttsText": "My favourite subject was chemistry. I liked mixing things to see what happened.",
+              "options": [
+                { "value": "biology", "label": "biology" },
+                { "value": "chemistry", "label": "chemistry" }
+              ],
+              "acceptedAnswers": ["chemistry"],
+              "displayAnswer": "chemistry",
+              "hintVi": "'mixing things to see what happened' = pha trộn các chất xem phản ứng.",
+              "explanationVi": "Pha trộn các chất hóa học → chemistry (Hóa học)."
+            },
+            {
+              "id": "u2-vocab-ex1-q8",
+              "num": "8",
+              "prompt": "I'm really good at <em>IT</em> / <em>drama</em>. Lots of people ask me to fix their laptops.",
+              "ttsText": "I'm really good at IT. Lots of people ask me to fix their laptops.",
+              "options": [
+                { "value": "IT", "label": "IT" },
+                { "value": "drama", "label": "drama" }
+              ],
+              "acceptedAnswers": ["IT"],
+              "displayAnswer": "IT",
+              "hintVi": "'fix their laptops' liên quan đến máy tính và công nghệ thông tin.",
+              "explanationVi": "IT (Information Technology) = Công nghệ thông tin / Tin học."
+            },
+            {
+              "id": "u2-vocab-ex1-q9",
+              "num": "9",
+              "prompt": "I never enjoyed <em>geography</em> / <em>history</em> at school, but I do believe we can learn a lot from the past.",
+              "ttsText": "I never enjoyed history at school, but I do believe we can learn a lot from the past.",
+              "options": [
+                { "value": "geography", "label": "geography" },
+                { "value": "history", "label": "history" }
+              ],
+              "acceptedAnswers": ["history"],
+              "displayAnswer": "history",
+              "hintVi": "'learn a lot from the past' = học hỏi từ quá khứ.",
+              "explanationVi": "Tìm hiểu về quá khứ ('the past') → history (Lịch sử)."
+            },
+            {
+              "id": "u2-vocab-ex1-q10",
+              "num": "10",
+              "prompt": "I learned how electricity, lights and batteries work in <em>physics</em> / <em>chemistry</em>.",
+              "ttsText": "I learned how electricity, lights and batteries work in physics.",
+              "options": [
+                { "value": "physics", "label": "physics" },
+                { "value": "chemistry", "label": "chemistry" }
+              ],
+              "acceptedAnswers": ["physics"],
+              "displayAnswer": "physics",
+              "hintVi": "'electricity, lights and batteries' = điện, ánh sáng và pin.",
+              "explanationVi": "Điện, ánh sáng và năng lượng thuộc môn Vật lý → physics."
+            }
+          ]
+        },
+        {
+          "id": "u2-vocab-l2l",
+          "number": "Learning to learn",
+          "title": "Using drawings to remember vocabulary",
+          "instructionVi": "Hoạt động tự luyện vẽ biểu tượng ghi nhớ từ vựng (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: VOCABULARY — Using drawings to remember vocabulary",
+            "lines": [
+              "Connecting new vocabulary with images can help you remember the words. Drawings don't need to be beautiful art, they just need to help you remember.",
+              "Task: Draw a simple image (or describe the icon you would draw) for each school subject in Exercise 1. For example, 'art + icon' or 'art + image'."
+            ]
+          },
+          "prompts": [
+            { "id": "u2-vocab-l2l-p1", "label": "Mô tả nhanh ý tưởng hình vẽ / biểu tượng của bạn cho các môn học (maths, drama, geography, PE, biology, art, chemistry, IT, history, physics):" }
+          ],
+          "checklist": [
+            "Đã liên kết mỗi môn học với một biểu tượng trực quan dễ nhớ (ví dụ: ống nghiệm cho Chemistry, quả địa cầu cho Geography)."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Visual Icons (Students' own answers)",
+            "text": "• maths: +, −, ×, ÷ calculator\n• drama: happy/sad theatre masks\n• geography: globe / map\n• PE: running shoe / football\n• biology: leaf / DNA strand\n• art: paintbrush & palette\n• chemistry: test tube with bubbles\n• IT: laptop icon\n• history: ancient castle / hourglass\n• physics: lightbulb / lightning bolt"
+          }
+        }
+      ]
+    }
+  ]
+}

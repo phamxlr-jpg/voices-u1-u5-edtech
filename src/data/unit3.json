@@ -1,0 +1,1368 @@
+{
+  "id": "unit3",
+  "code": "Unit 3",
+  "title": "Food for thought",
+  "subtitle": "Reading • Past simple & continuous • Weak forms • Listening • Food • Stress • Indefinite pronouns • Writing",
+  "sections": [
+    {
+      "id": "u3-reading",
+      "title": "Reading: Saving Food blog",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "SAVING FOOD — Blog by Ken B.",
+        "ttsText": "Saving Food, by Ken B. Paragraph 1: As you know, I read a lot about food and recently I learned that one third of all the food in the world becomes food waste every year. I read a little more and found that there are eight billion people on the planet, but about 700 million are hungry. This made me feel bad about how much food I was putting in the bin after cooking. It's terrible that so much food goes to waste. What happens to all the food we don't use? I wanted to find out. This is what I found. Paragraph 2: Sadly, much of the food we don't eat goes in the bin, then on to a rubbish dump. The UN Environment Programme found that this happens to 900 million tonnes of food each year; that's 23 million lorries of food! I was surprised to learn that in the US, there is actually more food waste than plastic or paper! And I always thought plastic was the main problem! Paragraph 3: I did find a few good news stories, though. In some places, companies use food waste to feed animals, make electricity or power cars. I didn't know until now that one large burger restaurant actually uses their old oil, not petrol, in their lorries! What a great idea! And plastic plates, cups and sandwich boxes are also often made from food or food waste. Paragraph 4: Sometimes, these big world problems make you feel like there's nothing you can do, but I really wanted to do something. And I know my lovely readers probably want some ideas too! One of the easiest things I found was an app that tells you about free food in the local area. Restaurants and supermarkets post when they have food that they can't use, and you can go and get it. So I got a big box of vegetables from a supermarket near me. They weren't super-fresh, but they were fine. I made a big pot of curry and invited some friends over to eat it. Click here for the recipe.",
+        "blocks": [
+          {
+            "author": "Paragraph 1",
+            "meta": "Photo caption: Food waste.",
+            "text": "As you know, I read a lot about food and recently I learned that one third of all the food in the world becomes food waste every year. I read a little more and found that there are eight billion people on the planet, but about 700 million are hungry. This made me feel bad about how much food I was putting in the bin after cooking. It's terrible that so much food goes to waste. What happens to all the food we don't use? I wanted to find out. This is what I found."
+          },
+          {
+            "author": "Paragraph 2",
+            "meta": "Photo caption: A lorry leaves rubbish at a rubbish dump.",
+            "text": "Sadly, much of the food we don't eat goes in the bin, then on to a rubbish dump. The UN Environment Programme found that this happens to 900 million tonnes of food each year; that's 23 million lorries of food! I was surprised to learn that in the US, there is actually more food waste than plastic or paper! And I always thought plastic was the main problem!"
+          },
+          {
+            "author": "Paragraph 3",
+            "meta": "Photo caption: Some food containers are made from food waste.",
+            "text": "I did find a few good news stories, though. In some places, companies use food waste to feed animals, make electricity or power cars. I didn't know until now that one large burger restaurant actually uses their old oil, not petrol, in their lorries! What a great idea! And 'plastic' plates, cups and sandwich boxes are also often made from food or food waste."
+          },
+          {
+            "author": "Paragraph 4",
+            "meta": "Photo caption: A box of free vegetables.",
+            "text": "Sometimes, these big world problems make you feel like there's nothing you can do, but I really wanted to do something. And I know my lovely readers probably want some ideas too! One of the easiest things I found was an app that tells you about free food in the local area. Restaurants and supermarkets post when they have food that they can't use, and you can go and get it. So I got a big box of vegetables from a supermarket near me. They weren't super-fresh, but they were fine. I made a big pot of curry and invited some friends over to eat it. Click here for the recipe."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "u3-read-ex1",
+          "number": "1",
+          "title": "Read the blog post. What problem with food does it mention? Tick (✓) the correct answer.",
+          "instructionVi": "Chọn vấn đề chính về thực phẩm được đề cập xuyên suốt bài blog.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u3-read-ex1-q1",
+              "num": "1",
+              "prompt": "What problem with food does the blog post mention?",
+              "options": [
+                { "value": "a", "label": "a. food waste" },
+                { "value": "b", "label": "b. the cost of food" },
+                { "value": "c", "label": "c. unhealthy food" }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. food waste",
+              "hintVi": "Một phần ba lượng thức ăn toàn cầu bị lãng phí mỗi năm.",
+              "explanationVi": "Bài blog có tiêu đề 'SAVING FOOD' và bàn về vấn đề lãng phí thực phẩm ('food waste')."
+            }
+          ]
+        },
+        {
+          "id": "u3-read-ex2",
+          "number": "2",
+          "title": "Read the blog post again. Number the paragraph headings (a–d) in the order the text is organized.",
+          "instructionVi": "Sắp xếp các tiêu đề đoạn văn (a–d) theo đúng thứ tự từ Đoạn 1 đến Đoạn 4 của bài blog.",
+          "type": "ordering",
+          "variant": "steps",
+          "questions": [
+            {
+              "id": "u3-read-ex2-q1",
+              "num": "1–4",
+              "prompt": "Sắp xếp tiêu đề cho Đoạn 1 → Đoạn 4:",
+              "steps": [
+                { "key": "a", "label": "a. The problem with food waste." },
+                { "key": "b", "label": "b. Things companies do with food waste." },
+                { "key": "c", "label": "c. One thing everyone can do about food waste." },
+                { "key": "d", "label": "d. My reasons for researching food waste." }
+              ],
+              "graderOptions": { "mode": "ordered-list" },
+              "acceptedAnswers": ["d", "a", "b", "c"],
+              "displayAnswer": "1: d → 2: a → 3: b → 4: c  (a2, b3, c4, d1)",
+              "hintVi": "Đoạn 1: lý do tìm hiểu (d) → Đoạn 2: thực trạng bãi rác (a) → Đoạn 3: giải pháp của các công ty (b) → Đoạn 4: ứng dụng cho mọi người (c).",
+              "explanationVi": "Theo Answer Key: d=1, a=2, b=3, c=4."
+            }
+          ]
+        },
+        {
+          "id": "u3-read-ex3",
+          "number": "3",
+          "title": "Read the blog post again. Tick (✓) the correct sentences and correct the false sentences about the blog post.",
+          "instructionVi": "Với mỗi câu (1–6), chọn '✓ Đúng' nếu thông tin đúng với bài đọc, hoặc chọn '✗ Sai' và nhập lại câu đã sửa đúng thông tin.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u3-read-ex3-q1",
+              "num": "1",
+              "prompt": "700 million people live on the planet.",
+              "prefillText": "700 million people are hungry.",
+              "tfCorrect": { "expectedTrue": false },
+              "graderOptions": { "mode": "tf-correct", "expectedTrue": false },
+              "acceptedAnswers": [
+                "700 million people are hungry.",
+                "700 million people on the planet are hungry.",
+                "About 700 million people are hungry.",
+                "About 700 million people on the planet are hungry.",
+                "Eight billion people live on the planet.",
+                "8 billion people live on the planet.",
+                "There are eight billion people on the planet.",
+                "There are 8 billion people on the planet."
+              ],
+              "displayAnswer": "✗ Sai → 700 million people (on the planet) are hungry. (hoặc: Eight billion people live on the planet.)",
+              "hintVi": "Trên hành tinh có 8 tỷ người, còn 700 triệu người thì đang bị đói ('are hungry').",
+              "explanationVi": "Đoạn 1: 'there are eight billion people on the planet, but about 700 million are hungry.'"
+            },
+            {
+              "id": "u3-read-ex3-q2",
+              "num": "2",
+              "prompt": "23 million tonnes of food goes in the bin every year.",
+              "prefillText": "900 million tonnes of food goes in the bin every year.",
+              "tfCorrect": { "expectedTrue": false },
+              "graderOptions": { "mode": "tf-correct", "expectedTrue": false },
+              "acceptedAnswers": [
+                "900 million tonnes of food goes in the bin every year.",
+                "900 million tonnes of food go in the bin every year.",
+                "23 million lorries of food goes in the bin every year.",
+                "23 million lorries of food go in the bin every year."
+              ],
+              "displayAnswer": "✗ Sai → 900 million tonnes of food goes in the bin every year.",
+              "hintVi": "Con số tính theo tấn (tonnes) là 900 triệu tấn (23 triệu là số xe tải 'lorries').",
+              "explanationVi": "Đoạn 2: 'this happens to 900 million tonnes of food each year; that's 23 million lorries of food!'"
+            },
+            {
+              "id": "u3-read-ex3-q3",
+              "num": "3",
+              "prompt": "There is more plastic waste than food waste in the US.",
+              "prefillText": "There is more food waste than plastic waste in the US.",
+              "tfCorrect": { "expectedTrue": false },
+              "graderOptions": { "mode": "tf-correct", "expectedTrue": false },
+              "acceptedAnswers": [
+                "There is more food waste than plastic waste in America.",
+                "There is more food waste than plastic waste in the US.",
+                "There is more food waste than plastic or paper in the US.",
+                "There is more food waste than plastic or paper in America."
+              ],
+              "displayAnswer": "✗ Sai → There is more food waste than plastic waste in America / the US.",
+              "hintVi": "Đảo ngược vị trí giữa 'food waste' và 'plastic waste'.",
+              "explanationVi": "Đoạn 2: 'in the US, there is actually more food waste than plastic or paper!'"
+            },
+            {
+              "id": "u3-read-ex3-q4",
+              "num": "4",
+              "prompt": "Some companies use food waste for energy.",
+              "tfCorrect": { "expectedTrue": true },
+              "graderOptions": { "mode": "tf-correct", "expectedTrue": true },
+              "acceptedAnswers": ["true"],
+              "displayAnswer": "✓ Câu đúng (Correct)",
+              "hintVi": "Xem Đoạn 3: 'make electricity or power cars'.",
+              "explanationVi": "Đúng! Đoạn 3 viết các công ty dùng thức ăn thừa để tạo điện và chạy xe ('make electricity or power cars')."
+            },
+            {
+              "id": "u3-read-ex3-q5",
+              "num": "5",
+              "prompt": "Some food packets are made from food.",
+              "tfCorrect": { "expectedTrue": true },
+              "graderOptions": { "mode": "tf-correct", "expectedTrue": true },
+              "acceptedAnswers": ["true"],
+              "displayAnswer": "✓ Câu đúng (Correct)",
+              "hintVi": "Xem câu cuối Đoạn 3 về đĩa, cốc và hộp đựng bánh sandwich.",
+              "explanationVi": "Đúng! Đoạn 3 viết: 'plates, cups and sandwich boxes are also often made from food or food waste.'"
+            },
+            {
+              "id": "u3-read-ex3-q6",
+              "num": "6",
+              "prompt": "There is an app to tell people where to get food for no money.",
+              "tfCorrect": { "expectedTrue": true },
+              "graderOptions": { "mode": "tf-correct", "expectedTrue": true },
+              "acceptedAnswers": ["true"],
+              "displayAnswer": "✓ Câu đúng (Correct)",
+              "hintVi": "Xem Đoạn 4: 'an app that tells you about free food in the local area'.",
+              "explanationVi": "Đúng! 'free food' = 'food for no money'."
+            }
+          ]
+        },
+        {
+          "id": "u3-read-ex4",
+          "number": "4",
+          "title": "Look at the sentences about the writer (1–5). Match the information (a–e) with the sentences (1–5).",
+          "instructionVi": "Nối mỗi nhận định về tác giả Ken B. (1–5) với bằng chứng tương ứng trong bài blog (a–e).",
+          "type": "matching",
+          "pool": [
+            { "value": "a", "label": "a. he did research about food waste." },
+            { "value": "b", "label": "b. he uses an app to order food and he blogs." },
+            { "value": "c", "label": "c. he writes recipes and blog posts about food." },
+            { "value": "d", "label": "d. he made curry." },
+            { "value": "e", "label": "e. he cooks for friends and writes recipes." }
+          ],
+          "questions": [
+            {
+              "id": "u3-read-ex4-q1",
+              "num": "1",
+              "prompt": "He's a food blogger.",
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c — he writes recipes and blog posts about food.",
+              "hintVi": "Bằng chứng nào cho thấy anh ấy là một blogger chuyên về ẩm thực?",
+              "explanationVi": "Anh ấy viết các bài blog về thực phẩm và đính kèm công thức nấu ăn ('Click here for the recipe') → c."
+            },
+            {
+              "id": "u3-read-ex4-q2",
+              "num": "2",
+              "prompt": "He's comfortable with technology.",
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b — he uses an app to order food and he blogs.",
+              "hintVi": "Liên quan đến việc dùng ứng dụng điện thoại (app) và viết blog.",
+              "explanationVi": "Sử dụng app nhận thực phẩm và viết blog trực tuyến cho thấy anh ấy quen thuộc với công nghệ → b."
+            },
+            {
+              "id": "u3-read-ex4-q3",
+              "num": "3",
+              "prompt": "He likes spicy food.",
+              "acceptedAnswers": ["d"],
+              "displayAnswer": "d — he made curry.",
+              "hintVi": "Món ăn cay nào anh ấy đã nấu ở cuối bài?",
+              "explanationVi": "Anh ấy nấu một nồi lớn món cà ri ('made a big pot of curry') → d."
+            },
+            {
+              "id": "u3-read-ex4-q4",
+              "num": "4",
+              "prompt": "He's good at cooking.",
+              "acceptedAnswers": ["e"],
+              "displayAnswer": "e — he cooks for friends and writes recipes.",
+              "hintVi": "Anh ấy tự nấu đãi bạn bè và tự viết công thức chia sẻ cho độc giả.",
+              "explanationVi": "Nấu ăn mời bạn bè tới thưởng thức và chia sẻ công thức chứng tỏ anh ấy nấu ăn ngon → e."
+            },
+            {
+              "id": "u3-read-ex4-q5",
+              "num": "5",
+              "prompt": "He cares about the environment.",
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a — he did research about food waste.",
+              "hintVi": "Anh ấy trăn trở và chủ động tìm hiểu số liệu về rác thải thực phẩm.",
+              "explanationVi": "Việc anh ấy nghiên cứu sâu về lãng phí thực phẩm cho thấy sự quan tâm tới môi trường → a."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-grammar-past",
+      "title": "Grammar: Past simple and past continuous",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-gram1-ex1",
+          "number": "1",
+          "title": "Choose the correct option to complete the sentences and questions.",
+          "instructionVi": "Chọn Quá khứ tiếp diễn (hành động dài đang diễn ra) hoặc Quá khứ đơn (hành động ngắn cắt ngang / hoàn tất).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u3-gram1-ex1-q1",
+              "num": "1",
+              "prompt": "She didn't check her phone while she <em>was eating</em> / <em>ate</em> breakfast.",
+              "ttsText": "She didn't check her phone while she was eating breakfast.",
+              "options": [
+                { "value": "was eating", "label": "was eating" },
+                { "value": "ate", "label": "ate" }
+              ],
+              "acceptedAnswers": ["was eating"],
+              "displayAnswer": "was eating",
+              "hintVi": "Sau liên từ 'while' diễn tả quá trình đang ăn sáng.",
+              "explanationVi": "'while' + Quá khứ tiếp diễn ('was eating')."
+            },
+            {
+              "id": "u3-gram1-ex1-q2",
+              "num": "2",
+              "prompt": "Was she working as a chef when you both <em>met</em> / <em>were meeting</em>?",
+              "ttsText": "Was she working as a chef when you both met?",
+              "options": [
+                { "value": "met", "label": "met" },
+                { "value": "were meeting", "label": "were meeting" }
+              ],
+              "acceptedAnswers": ["met"],
+              "displayAnswer": "met",
+              "hintVi": "Sự kiện 'gặp nhau lần đầu' là hành động ngắn xảy ra tại một thời điểm.",
+              "explanationVi": "Sau 'when' chỉ thời điểm gặp nhau dùng Quá khứ đơn: 'met'."
+            },
+            {
+              "id": "u3-gram1-ex1-q3",
+              "num": "3",
+              "prompt": "They were running when they <em>were seeing</em> / <em>saw</em> her in the street.",
+              "ttsText": "They were running when they saw her in the street.",
+              "options": [
+                { "value": "were seeing", "label": "were seeing" },
+                { "value": "saw", "label": "saw" }
+              ],
+              "acceptedAnswers": ["saw"],
+              "displayAnswer": "saw",
+              "hintVi": "Động từ tri giác 'see' (nhìn thấy) cắt ngang lúc đang chạy.",
+              "explanationVi": "Hành động ngắn 'nhìn thấy' cắt ngang hành động đang chạy → 'saw'."
+            },
+            {
+              "id": "u3-gram1-ex1-q4",
+              "num": "4",
+              "prompt": "While Christine <em>was working</em> / <em>worked</em> there, the food was always brilliant.",
+              "ttsText": "While Christine was working there, the food was always brilliant.",
+              "options": [
+                { "value": "was working", "label": "was working" },
+                { "value": "worked", "label": "worked" }
+              ],
+              "acceptedAnswers": ["was working"],
+              "displayAnswer": "was working",
+              "hintVi": "Sau 'While' nhấn mạnh suốt khoảng thời gian cô ấy đang làm việc tại đó.",
+              "explanationVi": "'While' đi với Quá khứ tiếp diễn làm nền thời gian: 'was working'."
+            },
+            {
+              "id": "u3-gram1-ex1-q5",
+              "num": "5",
+              "prompt": "When I <em>was dropping</em> / <em>dropped</em> my plate, everyone in the café turned around.",
+              "ttsText": "When I dropped my plate, everyone in the café turned around.",
+              "options": [
+                { "value": "was dropping", "label": "was dropping" },
+                { "value": "dropped", "label": "dropped" }
+              ],
+              "acceptedAnswers": ["dropped"],
+              "displayAnswer": "dropped",
+              "hintVi": "Làm rơi chiếc đĩa xảy ra bất ngờ trong tích tắc.",
+              "explanationVi": "Hành động ngắn nối tiếp nhau ('dropped' → 'turned around') dùng Quá khứ đơn."
+            },
+            {
+              "id": "u3-gram1-ex1-q6",
+              "num": "6",
+              "prompt": "Pau <em>didn't try</em> / <em>wasn't trying</em> the local food while he was living in the UK.",
+              "ttsText": "Pau didn't try the local food while he was living in the UK.",
+              "options": [
+                { "value": "didn't try", "label": "didn't try" },
+                { "value": "wasn't trying", "label": "wasn't trying" }
+              ],
+              "acceptedAnswers": ["didn't try"],
+              "displayAnswer": "didn't try",
+              "hintVi": "Mệnh đề 'while' đã ở tiếp diễn ('was living'), mệnh đề chính nêu sự kiện đã không xảy ra.",
+              "explanationVi": "Mệnh đề chính nêu sự việc trong khoảng thời gian sống ở Anh → Quá khứ đơn phủ định 'didn't try'."
+            }
+          ]
+        },
+        {
+          "id": "u3-gram1-ex2",
+          "number": "2",
+          "title": "Correct the mistakes in the sentences.",
+          "instructionVi": "Sửa lỗi ngữ pháp được in đậm trong mỗi câu và nhập lại cả câu hoàn chỉnh. Bấm 'Chèn câu gốc' để sửa cực nhanh!",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u3-gram1-ex2-q1",
+              "num": "1",
+              "prompt": "While we <strong>was waiting</strong> for our food, the concert started.",
+              "prefillText": "While we was waiting for our food, the concert started.",
+              "ttsText": "While we were waiting for our food, the concert started.",
+              "acceptedAnswers": ["While we were waiting for our food, the concert started."],
+              "displayAnswer": "While we were waiting for our food, the concert started.",
+              "hintVi": "Chủ ngữ 'we' phải đi với 'were' chứ không phải 'was'.",
+              "explanationVi": "We + were waiting (Quá khứ tiếp diễn ngôi số nhiều)."
+            },
+            {
+              "id": "u3-gram1-ex2-q2",
+              "num": "2",
+              "prompt": "Casey <strong>was walk</strong> home when he got the news.",
+              "prefillText": "Casey was walk home when he got the news.",
+              "ttsText": "Casey was walking home when he got the news.",
+              "acceptedAnswers": ["Casey was walking home when he got the news."],
+              "displayAnswer": "Casey was walking home when he got the news.",
+              "hintVi": "Sau 'was' ở thì Quá khứ tiếp diễn cần động từ thêm '-ing'.",
+              "explanationVi": "was + V-ing → 'was walking'."
+            },
+            {
+              "id": "u3-gram1-ex2-q3",
+              "num": "3",
+              "prompt": "She <strong>weren't living</strong> in Eritrea when she had the baby.",
+              "prefillText": "She weren't living in Eritrea when she had the baby.",
+              "ttsText": "She wasn't living in Eritrea when she had the baby.",
+              "acceptedAnswers": [
+                "She wasn't living in Eritrea when she had the baby.",
+                "She was not living in Eritrea when she had the baby."
+              ],
+              "displayAnswer": "She wasn't living in Eritrea when she had the baby.",
+              "hintVi": "Chủ ngữ ngôi thứ 3 số ít 'She' đi với 'wasn't'.",
+              "explanationVi": "She + wasn't living (không dùng weren't cho She)."
+            },
+            {
+              "id": "u3-gram1-ex2-q4",
+              "num": "4",
+              "prompt": "My sister <strong>was cutting</strong> her finger while she was chopping vegetables.",
+              "prefillText": "My sister was cutting her finger while she was chopping vegetables.",
+              "ttsText": "My sister cut her finger while she was chopping vegetables.",
+              "acceptedAnswers": ["My sister cut her finger while she was chopping vegetables."],
+              "displayAnswer": "My sister cut her finger while she was chopping vegetables.",
+              "hintVi": "Đứt tay là hành động ngắn bất ngờ cắt ngang lúc đang thái rau (quá khứ của 'cut' vẫn là 'cut').",
+              "explanationVi": "Hành động ngắn cắt ngang dùng Quá khứ đơn: 'cut' (cut – cut – cut)."
+            },
+            {
+              "id": "u3-gram1-ex2-q5",
+              "num": "5",
+              "prompt": "He was eating lunch when she <strong>was getting</strong> home.",
+              "prefillText": "He was eating lunch when she was getting home.",
+              "ttsText": "He was eating lunch when she got home.",
+              "acceptedAnswers": ["He was eating lunch when she got home."],
+              "displayAnswer": "He was eating lunch when she got home.",
+              "hintVi": "Về tới nhà ('got home') là hành động ngắn cắt ngang lúc anh ấy đang ăn trưa.",
+              "explanationVi": "Sau 'when' chỉ hành động ngắn cắt ngang → Quá khứ đơn 'got'."
+            },
+            {
+              "id": "u3-gram1-ex2-q6",
+              "num": "6",
+              "prompt": "While my sisters <strong>looked</strong> for dried fish, they saw the spicy tofu.",
+              "prefillText": "While my sisters looked for dried fish, they saw the spicy tofu.",
+              "ttsText": "While my sisters were looking for dried fish, they saw the spicy tofu.",
+              "acceptedAnswers": ["While my sisters were looking for dried fish, they saw the spicy tofu."],
+              "displayAnswer": "While my sisters were looking for dried fish, they saw the spicy tofu.",
+              "hintVi": "Sau 'While' diễn tả hành động đang tìm kiếm kéo dài (chú ý 'sisters' số nhiều!).",
+              "explanationVi": "'While my sisters were looking...' (hành động nền đang diễn ra thì nhìn thấy đậu phụ cay)."
+            },
+            {
+              "id": "u3-gram1-ex2-q7",
+              "num": "7",
+              "prompt": "I was making spicy soup and I <strong>was used</strong> too much chilli.",
+              "prefillText": "I was making spicy soup and I was used too much chilli.",
+              "ttsText": "I was making spicy soup and I used too much chilli.",
+              "acceptedAnswers": ["I was making spicy soup and I used too much chilli."],
+              "displayAnswer": "I was making spicy soup and I used too much chilli.",
+              "hintVi": "Chủ động Quá khứ đơn của 'use' là 'used' (bỏ 'was').",
+              "explanationVi": "Câu chủ động ở Quá khứ đơn: 'I used too much chilli' (không dùng bị động 'was used')."
+            }
+          ]
+        },
+        {
+          "id": "u3-gram1-ex3",
+          "number": "3",
+          "title": "Complete the text (#food nightmares) with the past simple or continuous form of the verbs.",
+          "instructionVi": "Hoàn thành câu chuyện '#food nightmares' bằng dạng Quá khứ đơn hoặc Quá khứ tiếp diễn của động từ trong ngoặc.",
+          "type": "inline-cloze",
+          "paragraphs": [
+            {
+              "speaker": "#food nightmares",
+              "template": "I {{u3-gram1-ex3-q1}} (have) a total disaster while I {{u3-gram1-ex3-q2}} (cook) a special meal for my sister's birthday last weekend. My plan was to make her favourite pasta dish. I {{u3-gram1-ex3-q3}} (prepare) everything carefully and {{u3-gram1-ex3-q4}} (start) cooking. But while I {{u3-gram1-ex3-q5}} (make) the sauce, someone {{u3-gram1-ex3-q6}} (call) me. I {{u3-gram1-ex3-q7}} (not pay) attention to the sauce while I was on the phone and the tomatoes {{u3-gram1-ex3-q8}} (get) burned. The result was horrible and we {{u3-gram1-ex3-q9}} (decide) to go out for dinner."
+            }
+          ],
+          "questions": [
+            {
+              "id": "u3-gram1-ex3-q1",
+              "num": "1",
+              "verbHint": "have",
+              "examPrompt": "I ________ (have) a total disaster while I was cooking a special meal last weekend.",
+              "acceptedAnswers": ["had"],
+              "displayAnswer": "had",
+              "hintVi": "Sự việc gặp thảm họa xảy ra vào cuối tuần trước.",
+              "explanationVi": "Mệnh đề chính kể lại sự cố dùng Quá khứ đơn: 'had'."
+            },
+            {
+              "id": "u3-gram1-ex3-q2",
+              "num": "2",
+              "verbHint": "cook",
+              "examPrompt": "I had a total disaster while I ________ (cook) a special meal for my sister's birthday.",
+              "acceptedAnswers": ["was cooking"],
+              "displayAnswer": "was cooking",
+              "hintVi": "Đi sau liên từ 'while'.",
+              "explanationVi": "'while' + Quá khứ tiếp diễn: 'was cooking'."
+            },
+            {
+              "id": "u3-gram1-ex3-q3",
+              "num": "3",
+              "verbHint": "prepare",
+              "examPrompt": "I ________ (prepare) everything carefully and started cooking.",
+              "acceptedAnswers": ["prepared"],
+              "displayAnswer": "prepared",
+              "hintVi": "Chuỗi hành động nối tiếp trong quá khứ.",
+              "explanationVi": "Hành động chuẩn bị hoàn tất trước khi bắt đầu nấu → Quá khứ đơn: 'prepared'."
+            },
+            {
+              "id": "u3-gram1-ex3-q4",
+              "num": "4",
+              "verbHint": "start",
+              "examPrompt": "I prepared everything carefully and ________ (start) cooking.",
+              "acceptedAnswers": ["started"],
+              "displayAnswer": "started",
+              "hintVi": "Hành động nối tiếp sau 'prepared'.",
+              "explanationVi": "Chuỗi hành động kế tiếp nhau dùng Quá khứ đơn: 'started'."
+            },
+            {
+              "id": "u3-gram1-ex3-q5",
+              "num": "5",
+              "verbHint": "make",
+              "examPrompt": "But while I ________ (make) the sauce, someone called me.",
+              "acceptedAnswers": ["was making"],
+              "displayAnswer": "was making",
+              "hintVi": "Sau 'while' chỉ hành động đang làm nước sốt.",
+              "explanationVi": "'while I was making the sauce' (đang làm sốt dở)."
+            },
+            {
+              "id": "u3-gram1-ex3-q6",
+              "num": "6",
+              "verbHint": "call",
+              "examPrompt": "But while I was making the sauce, someone ________ (call) me.",
+              "acceptedAnswers": ["called"],
+              "displayAnswer": "called",
+              "hintVi": "Cuộc điện thoại bất ngờ cắt ngang.",
+              "explanationVi": "Hành động cắt ngang dùng Quá khứ đơn: 'called'."
+            },
+            {
+              "id": "u3-gram1-ex3-q7",
+              "num": "7",
+              "verbHint": "not pay",
+              "examPrompt": "I ________ (not pay) attention to the sauce while I was on the phone...",
+              "acceptedAnswers": ["wasn't paying", "was not paying"],
+              "displayAnswer": "wasn't paying / was not paying",
+              "hintVi": "Hai quá trình song song kéo dài ('while I was on the phone').",
+              "explanationVi": "Trong suốt lúc đang nghe điện thoại, người nói đã không đang chú ý tới nồi sốt → 'wasn't paying' / 'was not paying'."
+            },
+            {
+              "id": "u3-gram1-ex3-q8",
+              "num": "8",
+              "verbHint": "get",
+              "examPrompt": "...and the tomatoes ________ (get) burned.",
+              "acceptedAnswers": ["got"],
+              "displayAnswer": "got",
+              "hintVi": "Kết quả xảy ra: cà chua bị cháy.",
+              "explanationVi": "Sự việc kết quả dùng Quá khứ đơn: 'got' (got burned)."
+            },
+            {
+              "id": "u3-gram1-ex3-q9",
+              "num": "9",
+              "verbHint": "decide",
+              "examPrompt": "The result was horrible and we ________ (decide) to go out for dinner.",
+              "acceptedAnswers": ["decided"],
+              "displayAnswer": "decided",
+              "hintVi": "Quyết định cuối cùng sau khi món ăn hỏng.",
+              "explanationVi": "Hành động kết thúc câu chuyện dùng Quá khứ đơn: 'decided'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-pronunciation-weak",
+      "title": "Pronunciation: Understanding weak forms (1) — was and were",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio 3.1 — Quy tắc chuẩn: 'was/were' phát âm yếu (weak) trong câu trần thuật & đầu câu hỏi; phát âm mạnh (strong) trong câu phủ định (wasn't/weren't) và câu trả lời ngắn cuối câu.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-pron1-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 3.1: Identify the weak forms (circle) and strong forms (underline) of was/were.",
+          "instructionVi": "Xác định từ in đậm trong mỗi câu được phát âm ở dạng yếu (Weak form — khoanh tròn) hay dạng mạnh (Strong form — gạch chân). Bấm 🔊 để nghe đọc mẫu.",
+          "type": "classification",
+          "columns": [
+            { "value": "weak", "label": "Weak form (khoanh tròn)" },
+            { "value": "strong", "label": "Strong form (gạch chân)" }
+          ],
+          "questions": [
+            {
+              "id": "u3-pron1-ex1-q1",
+              "num": "1A",
+              "prompt": "A: <strong>Were</strong> you at the supermarket yesterday afternoon?",
+              "ttsText": "Were you at the supermarket yesterday afternoon?",
+              "acceptedAnswers": ["weak"],
+              "displayAnswer": "Weak form (khoanh tròn)",
+              "hintVi": "Trợ động từ mở đầu câu hỏi thường phát âm nhẹ /wə/.",
+              "explanationVi": "'Were' đứng đầu câu hỏi là trợ động từ không nhấn mạnh → Weak form (/wə/)."
+            },
+            {
+              "id": "u3-pron1-ex1-q2",
+              "num": "1B",
+              "prompt": "B: No, I <strong>wasn't</strong>.",
+              "ttsText": "No, I wasn't.",
+              "acceptedAnswers": ["strong"],
+              "displayAnswer": "Strong form (gạch chân)",
+              "hintVi": "Dạng phủ định luôn phát âm mạnh.",
+              "explanationVi": "Dạng phủ định 'wasn't' (/ˈwɒznt/) luôn được phát âm mạnh → Strong form."
+            },
+            {
+              "id": "u3-pron1-ex1-q3",
+              "num": "2",
+              "prompt": "We <strong>were</strong> driving and we think we saw you.",
+              "ttsText": "We were driving and we think we saw you.",
+              "acceptedAnswers": ["weak"],
+              "displayAnswer": "Weak form (khoanh tròn)",
+              "hintVi": "Trợ động từ đứng trước động từ chính 'driving'.",
+              "explanationVi": "'were' làm trợ động từ trong câu khẳng định phát âm nhẹ /wə/ → Weak form."
+            },
+            {
+              "id": "u3-pron1-ex1-q4",
+              "num": "3A",
+              "prompt": "A: I think you <strong>were</strong> listening to music!",
+              "ttsText": "I think you were listening to music!",
+              "acceptedAnswers": ["weak"],
+              "displayAnswer": "Weak form (khoanh tròn)",
+              "hintVi": "Trợ động từ đứng trước 'listening'.",
+              "explanationVi": "'were' đứng trước V-ing trong câu khẳng định → Weak form."
+            },
+            {
+              "id": "u3-pron1-ex1-q5",
+              "num": "3B",
+              "prompt": "B: I <strong>was</strong>.",
+              "ttsText": "I was.",
+              "acceptedAnswers": ["strong"],
+              "displayAnswer": "Strong form (gạch chân)",
+              "hintVi": "Đứng cuối câu trả lời ngắn khẳng định.",
+              "explanationVi": "'was' đứng cuối câu trả lời ngắn ('I was.') luôn phát âm mạnh /wɒz/ → Strong form."
+            },
+            {
+              "id": "u3-pron1-ex1-q6",
+              "num": "4a",
+              "prompt": "We <strong>weren't</strong> enjoying the meal, (but Kendra was).",
+              "ttsText": "We weren't enjoying the meal, but Kendra was.",
+              "acceptedAnswers": ["strong"],
+              "displayAnswer": "Strong form (gạch chân)",
+              "hintVi": "'weren't' là dạng phủ định.",
+              "explanationVi": "Phủ định 'weren't' (/wɜːnt/) luôn là Strong form."
+            },
+            {
+              "id": "u3-pron1-ex1-q7",
+              "num": "4b",
+              "prompt": "(We weren't enjoying the meal,) but Kendra <strong>was</strong>.",
+              "ttsText": "We weren't enjoying the meal, but Kendra was.",
+              "acceptedAnswers": ["strong"],
+              "displayAnswer": "Strong form (gạch chân)",
+              "hintVi": "'was' đứng cuối mệnh đề đối lập ngắn gọn.",
+              "explanationVi": "'was' đứng cuối câu rút gọn ('but Kendra was.') luôn phát âm mạnh /wɒz/ → Strong form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-listening",
+      "title": "Listening: Eating out with a friend",
+      "skill": "Listening",
+      "requiresAudio": true,
+      "audioNote": "Audio 3.2 — Bốn cuộc hội thoại giữa Sophie và Eloise khi đi ăn nhà hàng.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-list-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 3.2: Listen to four conversations between two friends. Tick (✓) the best description of the conversations (1–4).",
+          "instructionVi": "[Cần Audio / Tham khảo] Chọn mô tả đúng cho từng đoạn hội thoại (1–4). Bấm 🔊 để nghe tóm tắt tham khảo.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u3-list-ex1-q1",
+              "num": "1",
+              "prompt": "Conversation 1:",
+              "ttsText": "Conversation 1: Sophie says she is hungry and wants to go to a restaurant. Eloise wants somewhere quiet because her hearing isn't great, so they decide which restaurant to go to.",
+              "options": [
+                { "value": "a", "label": "a. They talk about their favourite restaurants." },
+                { "value": "b", "label": "b. They talk about which restaurant to go to." }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. They talk about which restaurant to go to.",
+              "hintVi": "Sophie và Eloise đang bàn chọn quán ăn yên tĩnh để đến.",
+              "explanationVi": "Theo Answer Key Audio 3.2: 1 b."
+            },
+            {
+              "id": "u3-list-ex1-q2",
+              "num": "2",
+              "prompt": "Conversation 2:",
+              "ttsText": "Conversation 2: They look at the menu at the first place, and realize there is no vegetarian food on the menu.",
+              "options": [
+                { "value": "a", "label": "a. They talk about what to order." },
+                { "value": "b", "label": "b. There is no vegetarian food on the menu." }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. There is no vegetarian food on the menu.",
+              "hintVi": "Thực đơn không có món chay.",
+              "explanationVi": "Theo Answer Key Audio 3.2: 2 b."
+            },
+            {
+              "id": "u3-list-ex1-q3",
+              "num": "3",
+              "prompt": "Conversation 3:",
+              "ttsText": "Conversation 3: Sophie wants the spicy chicken sandwich because it sounds different, and her friend orders the exact same meal too!",
+              "options": [
+                { "value": "a", "label": "a. They both order the same things." },
+                { "value": "b", "label": "b. They order different things." }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. They both order the same things.",
+              "hintVi": "Cả hai người gọi món giống nhau.",
+              "explanationVi": "Theo Answer Key Audio 3.2: 3 a."
+            },
+            {
+              "id": "u3-list-ex1-q4",
+              "num": "4",
+              "prompt": "Conversation 4:",
+              "ttsText": "Conversation 4: Excuse me, waiter! Our soup is cold and the spicy chicken sandwich isn't spicy at all.",
+              "options": [
+                { "value": "a", "label": "a. There are problems with the food." },
+                { "value": "b", "label": "b. Their food is very nice." }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. There are problems with the food.",
+              "hintVi": "Món súp bị nguội và bánh gà cay lại không cay.",
+              "explanationVi": "Theo Answer Key Audio 3.2: 4 a."
+            }
+          ]
+        },
+        {
+          "id": "u3-list-l2l",
+          "number": "Learning to learn",
+          "title": "Doing a sentence completion exercise in a listening test",
+          "instructionVi": "Dự đoán từ loại cần điền trước khi nghe Bài 2 (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: LISTENING — Doing a sentence completion exercise",
+            "lines": [
+              "1. Read the instructions. Check how many words you can write (e.g. between one and three words).",
+              "2. Read the sentences. Predict the types of answers you need for each gap, e.g. verb, adjective, noun.",
+              "3. Listen and complete the sentences. Pay attention to the number of words you write."
+            ]
+          },
+          "prompts": [
+            { "id": "u3-list-l2l-p1", "label": "Look at Exercise 2 below. Predict the types of answers you need for gaps 1–4:" }
+          ],
+          "checklist": [
+            "Đã kiểm tra giới hạn số từ ('between one and three words').",
+            "Đã dự đoán cấu trúc ngữ pháp đứng sau 'she', 'her', 'it' và 'the soup is'."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Prediction Guide (Students' own answers)",
+            "text": "• Gap 1 (after 'she'): verb + adjective (e.g. 'is hungry')\n• Gap 2 (after 'her'): noun + verb + adjective (e.g. 'hearing isn't great')\n• Gap 3 (after 'it'): verb + adjective (e.g. 'sounds different')\n• Gap 4 (after 'the soup is'): adjective (e.g. 'cold')"
+          }
+        },
+        {
+          "id": "u3-list-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio 3.2: Listen again and complete the sentences with between one and three words.",
+          "instructionVi": "[Cần Audio / Tham khảo] Điền từ 1 đến 3 từ vào mỗi chỗ trống. Bấm 🔊 để nghe câu mẫu.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u3-list-ex2-q1",
+              "num": "1",
+              "prompt": "Sophie wants to go to a restaurant because she ________.",
+              "ttsText": "Sophie wants to go to a restaurant because she is hungry.",
+              "acceptedAnswers": ["is hungry", "'s hungry"],
+              "displayAnswer": "is hungry",
+              "hintVi": "2 từ: to be + tính từ chỉ cơn đói.",
+              "explanationVi": "Theo Answer Key Audio 3.2: 'is hungry' (2 từ)."
+            },
+            {
+              "id": "u3-list-ex2-q2",
+              "num": "2",
+              "prompt": "Eloise wants to eat somewhere quiet because her ________.",
+              "ttsText": "Eloise wants to eat somewhere quiet because her hearing isn't great.",
+              "acceptedAnswers": ["hearing isn't great"],
+              "displayAnswer": "hearing isn't great",
+              "hintVi": "3 từ: thính giác của cô ấy không được tốt ('hearing isn't great').",
+              "explanationVi": "Theo Answer Key Audio 3.2: 'hearing isn't great' (đúng giới hạn tối đa 3 từ)."
+            },
+            {
+              "id": "u3-list-ex2-q3",
+              "num": "3",
+              "prompt": "Sophie wants the spicy chicken sandwich because it ________.",
+              "ttsText": "Sophie wants the spicy chicken sandwich because it sounds different.",
+              "acceptedAnswers": ["sounds different"],
+              "displayAnswer": "sounds different",
+              "hintVi": "2 từ: nghe có vẻ khác lạ.",
+              "explanationVi": "Theo Answer Key Audio 3.2: 'sounds different'."
+            },
+            {
+              "id": "u3-list-ex2-q4",
+              "num": "4",
+              "prompt": "They call the waiter because the soup is ________ and the chicken isn't spicy.",
+              "ttsText": "They call the waiter because the soup is cold and the chicken isn't spicy.",
+              "acceptedAnswers": ["cold"],
+              "displayAnswer": "cold",
+              "hintVi": "1 tính từ trái nghĩa với 'hot' (bị nguội/lạnh).",
+              "explanationVi": "Theo Answer Key Audio 3.2: 'cold'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3-vocabulary",
+      "title": "Vocabulary: Food",
+      "skill": "Vocabulary",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-vocab-ex1",
+          "number": "1",
+          "title": "Match the sentences (1–8) with the sentences (a–h).",
+          "instructionVi": "Nối mỗi câu ở cột trái (1–8) với câu tiếp nối hợp nghĩa nhất (a–h).",
+          "type": "matching",
+          "pool": [
+            { "value": "a", "label": "a. Can I have the recipe, please?" },
+            { "value": "b", "label": "b. She never wants any help." },
+            { "value": "c", "label": "c. We like to serve ourselves." },
+            { "value": "d", "label": "d. My favourite dish is lasagna." },
+            { "value": "e", "label": "e. I didn't want to eat animals any more." },
+            { "value": "f", "label": "f. My face goes red when I eat them!" },
+            { "value": "g", "label": "g. They don't eat anything from animals." },
+            { "value": "h", "label": "h. Everything she ate was uncooked." }
+          ],
+          "questions": [
+            {
+              "id": "u3-vocab-ex1-q1",
+              "num": "1",
+              "prompt": "My friend was on a raw food diet.",
+              "ttsText": "My friend was on a raw food diet. Everything she ate was uncooked.",
+              "acceptedAnswers": ["h"],
+              "displayAnswer": "h — Everything she ate was uncooked.",
+              "hintVi": "'raw' nghĩa là sống / chưa nấu chín.",
+              "explanationVi": "raw = uncooked (chưa qua chế biến nhiệt) → h."
+            },
+            {
+              "id": "u3-vocab-ex1-q2",
+              "num": "2",
+              "prompt": "About eight per cent of the world's population is vegan.",
+              "ttsText": "About eight per cent of the world's population is vegan. They don't eat anything from animals.",
+              "acceptedAnswers": ["g"],
+              "displayAnswer": "g — They don't eat anything from animals.",
+              "hintVi": "'vegan' (thuần chay) không ăn bất kỳ sản phẩm nào có nguồn gốc động vật.",
+              "explanationVi": "vegan = không ăn thịt, cá, trứng, sữa hay bất cứ thứ gì từ động vật → g."
+            },
+            {
+              "id": "u3-vocab-ex1-q3",
+              "num": "3",
+              "prompt": "This curry is absolutely delicious.",
+              "ttsText": "This curry is absolutely delicious. Can I have the recipe, please?",
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a — Can I have the recipe, please?",
+              "hintVi": "Món cà ri quá ngon nên người nói xin công thức nấu.",
+              "explanationVi": "Khen món ăn ngon ('delicious') rồi xin công thức ('recipe') → a."
+            },
+            {
+              "id": "u3-vocab-ex1-q4",
+              "num": "4",
+              "prompt": "I became vegetarian last year.",
+              "ttsText": "I became vegetarian last year. I didn't want to eat animals any more.",
+              "acceptedAnswers": ["e"],
+              "displayAnswer": "e — I didn't want to eat animals any more.",
+              "hintVi": "Chủ ngữ 'I' giải thích lý do chuyển sang ăn chay.",
+              "explanationVi": "Người ăn chay ('vegetarian') không muốn ăn thịt động vật nữa → e."
+            },
+            {
+              "id": "u3-vocab-ex1-q5",
+              "num": "5",
+              "prompt": "I have an allergy to prawns.",
+              "ttsText": "I have an allergy to prawns. My face goes red when I eat them!",
+              "acceptedAnswers": ["f"],
+              "displayAnswer": "f — My face goes red when I eat them!",
+              "hintVi": "'allergy' = dị ứng (với tôm).",
+              "explanationVi": "Bị dị ứng tôm ('allergy to prawns') nên mặt bị đỏ lên khi ăn → f."
+            },
+            {
+              "id": "u3-vocab-ex1-q6",
+              "num": "6",
+              "prompt": "I love Italian food.",
+              "ttsText": "I love Italian food. My favourite dish is lasagna.",
+              "acceptedAnswers": ["d"],
+              "displayAnswer": "d — My favourite dish is lasagna.",
+              "hintVi": "Lasagna là món mì bỏ lò truyền thống của Ý.",
+              "explanationVi": "Yêu thích ẩm thực Ý → món ưa thích là lasagna → d."
+            },
+            {
+              "id": "u3-vocab-ex1-q7",
+              "num": "7",
+              "prompt": "My gran likes to prepare food by herself.",
+              "ttsText": "My gran likes to prepare food by herself. She never wants any help.",
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b — She never wants any help.",
+              "hintVi": "'by herself' = tự mình làm.",
+              "explanationVi": "Bà thích tự chuẩn bị đồ ăn một mình, không cần ai giúp → b."
+            },
+            {
+              "id": "u3-vocab-ex1-q8",
+              "num": "8",
+              "prompt": "We usually put all the food on the table.",
+              "ttsText": "We usually put all the food on the table. We like to serve ourselves.",
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c — We like to serve ourselves.",
+              "hintVi": "Bày hết đồ ăn lên bàn để tự lấy phần ăn ('serve ourselves').",
+              "explanationVi": "Đặt chung món ăn lên bàn để tự phục vụ ('serve ourselves') → c."
+            }
+          ]
+        },
+        {
+          "id": "u3-vocab-ex2",
+          "number": "2",
+          "title": "Answer the questions about you. Write one or two sentences for each question.",
+          "instructionVi": "Tự luyện viết câu trả lời cá nhân về chủ đề ẩm thực (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "prompts": [
+            { "id": "u3-vocab-ex2-p1", "label": "1. Is anyone you know vegan, vegetarian or on a raw food diet?" },
+            { "id": "u3-vocab-ex2-p2", "label": "2. What dishes do you think are delicious?" },
+            { "id": "u3-vocab-ex2-p3", "label": "3. Who usually prepares food in your house?" }
+          ],
+          "checklist": [
+            "Đã viết 1–2 câu hoàn chỉnh cho mỗi câu hỏi.",
+            "Đã sử dụng đúng từ vựng chủ đề Food (vegan, vegetarian, delicious, dish, prepare, serve...)."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Answers (Students' own answers)",
+            "text": "1. Yes, my aunt is vegetarian. She doesn't eat meat or fish, but she eats eggs and cheese.\n2. I think beef Pho and grilled spring rolls are absolutely delicious!\n3. My mum usually prepares dinner during the week, and my dad cooks at the weekend."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u3-pronunciation-stress",
+      "title": "Pronunciation: Stressing words to express meaning",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio 3.3 — Nghe trọng âm câu để nhận biết thông tin người gọi món muốn đính chính/nhấn mạnh.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-pron2-ex1",
+          "number": "1 & 2",
+          "requiresAudio": true,
+          "title": "Audio 3.3: Listen to four orders in a restaurant. Tick (✓) the correct order (a or b).",
+          "instructionVi": "[Cần Audio / Tham khảo] Bấm 🔊 để nghe câu gọi món tại nhà hàng và chọn đúng đơn món ăn (a hoặc b).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u3-pron2-ex1-q1",
+              "num": "1",
+              "prompt": "Order 1:",
+              "ttsText": "Excuse me, we ordered CHICKEN curry with rice, not spinach curry.",
+              "options": [
+                { "value": "a", "label": "a. spinach curry with rice" },
+                { "value": "b", "label": "b. chicken curry with rice" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. chicken curry with rice",
+              "hintVi": "Trọng âm rơi vào 'CHICKEN curry'.",
+              "explanationVi": "Theo Answer Key Audio 3.3: 1 b (chicken curry with rice)."
+            },
+            {
+              "id": "u3-pron2-ex1-q2",
+              "num": "2",
+              "prompt": "Order 2:",
+              "ttsText": "Can we have TWO colas and THREE orange juices, please?",
+              "options": [
+                { "value": "a", "label": "a. three colas and two orange juices" },
+                { "value": "b", "label": "b. two colas and three orange juices" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. two colas and three orange juices",
+              "hintVi": "2 ly cola và 3 ly nước cam.",
+              "explanationVi": "Theo Answer Key Audio 3.3: 2 b (two colas and three orange juices)."
+            },
+            {
+              "id": "u3-pron2-ex1-q3",
+              "num": "3",
+              "prompt": "Order 3:",
+              "ttsText": "We'd like three bowls of VEGETABLE noodles, please.",
+              "options": [
+                { "value": "a", "label": "a. three bowls of vegetable noodles" },
+                { "value": "b", "label": "b. three bowls of beef noodles" }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. three bowls of vegetable noodles",
+              "hintVi": "3 bát mì rau củ ('vegetable noodles').",
+              "explanationVi": "Theo Answer Key Audio 3.3: 3 a (three bowls of vegetable noodles)."
+            },
+            {
+              "id": "u3-pron2-ex1-q4",
+              "num": "4",
+              "prompt": "Order 4:",
+              "ttsText": "Just two SMALL chocolate ice creams, please!",
+              "options": [
+                { "value": "a", "label": "a. two small chocolate ice creams" },
+                { "value": "b", "label": "b. two big chocolate ice creams" }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. two small chocolate ice creams",
+              "hintVi": "2 phần kem sô-cô-la cỡ nhỏ ('small').",
+              "explanationVi": "Theo Answer Key Audio 3.3: 4 a (two small chocolate ice creams)."
+            }
+          ]
+        },
+        {
+          "id": "u3-pron2-l2l",
+          "number": "Learning to learn",
+          "title": "Practising sentence stress",
+          "instructionVi": "Tự thực hành 3 kỹ thuật luyện trọng âm câu bằng vận động (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: PRONUNCIATION — Practising sentence stress",
+            "lines": [
+              "You can use physical movement to help you practise sentence stress. Try these three techniques:",
+              "1. Press your hand on the table when you say the stressed word(s).",
+              "2. Clap your hands together when you say the stressed word(s).",
+              "3. Make a pattern in the air with your finger to show the stress (e.g. two SMALL chocolate ice creams)."
+            ]
+          },
+          "prompts": [
+            { "id": "u3-pron2-l2l-p1", "label": "1. Which technique did you prefer? Why?" },
+            { "id": "u3-pron2-l2l-p2", "label": "2. Do you want to use the techniques again?" }
+          ],
+          "checklist": [
+            "Đã đọc to 4 câu gọi món ở Bài 1 kèm nhấn trọng âm vào từ quan trọng."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Reflection (Students' own answers)",
+            "text": "1. I preferred pressing my hand on the table because it's quiet and helps me feel the rhythm clearly.\n2. Yes, it's an easy way to practise speaking naturally at home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u3-grammar-indefinite",
+      "title": "Grammar: Indefinite pronouns",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-gram2-ex1",
+          "number": "1",
+          "title": "Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn đại từ bất định phù hợp (every-, some-, any-, no-).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u3-gram2-ex1-q1",
+              "num": "1",
+              "prompt": "Did you buy <em>nobody</em> / <em>anything</em> at the market?",
+              "ttsText": "Did you buy anything at the market?",
+              "options": [
+                { "value": "nobody", "label": "nobody" },
+                { "value": "anything", "label": "anything" }
+              ],
+              "acceptedAnswers": ["anything"],
+              "displayAnswer": "anything",
+              "hintVi": "Mua 'thứ gì đó' ở chợ (vật + câu hỏi nghi vấn).",
+              "explanationVi": "Câu hỏi nghi vấn chỉ vật dùng 'anything'."
+            },
+            {
+              "id": "u3-gram2-ex1-q2",
+              "num": "2",
+              "prompt": "Would you like <em>somebody</em> / <em>something</em> to drink?",
+              "ttsText": "Would you like something to drink?",
+              "options": [
+                { "value": "somebody", "label": "somebody" },
+                { "value": "something", "label": "something" }
+              ],
+              "acceptedAnswers": ["something"],
+              "displayAnswer": "something",
+              "hintVi": "Lời mời lịch sự 'Would you like...' chỉ đồ uống (vật).",
+              "explanationVi": "Lời mời 'Would you like...' dùng 'something' cho đồ uống."
+            },
+            {
+              "id": "u3-gram2-ex1-q3",
+              "num": "3",
+              "prompt": "I want a big party with <em>everyone</em> / <em>nobody</em> there.",
+              "ttsText": "I want a big party with everyone there.",
+              "options": [
+                { "value": "everyone", "label": "everyone" },
+                { "value": "nobody", "label": "nobody" }
+              ],
+              "acceptedAnswers": ["everyone"],
+              "displayAnswer": "everyone",
+              "hintVi": "Một bữa tiệc lớn có tất cả mọi người tham dự.",
+              "explanationVi": "'a big party' → muốn có tất cả mọi người ('everyone') ở đó."
+            },
+            {
+              "id": "u3-gram2-ex1-q4",
+              "num": "4",
+              "prompt": "<em>Nobody</em> / <em>Anybody</em> called last night.",
+              "ttsText": "Nobody called last night.",
+              "options": [
+                { "value": "Nobody", "label": "Nobody" },
+                { "value": "Anybody", "label": "Anybody" }
+              ],
+              "acceptedAnswers": ["Nobody"],
+              "displayAnswer": "Nobody",
+              "hintVi": "Động từ 'called' ở dạng khẳng định nên không thể dùng 'Anybody' mang nghĩa phủ định đầu câu.",
+              "explanationVi": "Đứng đầu câu với động từ khẳng định 'called' → 'Nobody called last night' (Không ai gọi tối qua)."
+            },
+            {
+              "id": "u3-gram2-ex1-q5",
+              "num": "5",
+              "prompt": "There isn't <em>somewhere</em> / <em>anywhere</em> to sit down.",
+              "ttsText": "There isn't anywhere to sit down.",
+              "options": [
+                { "value": "somewhere", "label": "somewhere" },
+                { "value": "anywhere", "label": "anywhere" }
+              ],
+              "acceptedAnswers": ["anywhere"],
+              "displayAnswer": "anywhere",
+              "hintVi": "Trong câu phủ định ('There isn't...') dùng 'any-'.",
+              "explanationVi": "Sau động từ phủ định 'isn't' chỉ nơi chốn → dùng 'anywhere'."
+            }
+          ]
+        },
+        {
+          "id": "u3-gram2-ex2",
+          "number": "2",
+          "title": "Rewrite the sentences with an indefinite pronoun. More than one answer may be possible.",
+          "instructionVi": "Điền đại từ bất định phù hợp vào chỗ trống để giữ nguyên nghĩa câu gốc (chấp nhận cả hai biến thể -one/-body và cả khi nhập nguyên câu).",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u3-gram2-ex2-q1",
+              "num": "1",
+              "prompt": "All of the food was delicious. → <strong>________ was delicious.</strong>",
+              "ttsText": "Everything was delicious.",
+              "acceptedAnswers": ["Everything", "Everything was delicious."],
+              "displayAnswer": "Everything",
+              "hintVi": "'All of the food' (tất cả đồ ăn — chỉ vật) = ___.",
+              "explanationVi": "'All of the food' thay bằng đại từ bất định chỉ tất cả mọi thứ: 'Everything'."
+            },
+            {
+              "id": "u3-gram2-ex2-q2",
+              "num": "2",
+              "prompt": "Are all my friends outside? → <strong>Is ________ outside?</strong>",
+              "ttsText": "Is everyone outside?",
+              "acceptedAnswers": [
+                "everyone",
+                "everybody",
+                "Is everyone outside?",
+                "Is everybody outside?"
+              ],
+              "displayAnswer": "everyone / everybody",
+              "hintVi": "'all my friends' (tất cả mọi người) đi với động từ số ít 'Is'.",
+              "explanationVi": "Thay 'all my friends' bằng 'everyone' hoặc 'everybody'."
+            },
+            {
+              "id": "u3-gram2-ex2-q3",
+              "num": "3",
+              "prompt": "Can I get you some food? → <strong>Can I get you ________ to eat?</strong>",
+              "ttsText": "Can I get you something to eat?",
+              "acceptedAnswers": ["something", "Can I get you something to eat?"],
+              "displayAnswer": "something",
+              "hintVi": "Câu đề nghị lịch sự ('Can I get you...') chỉ đồ ăn.",
+              "explanationVi": "Câu đề nghị mời mọc dùng 'something' (không dùng anything)."
+            },
+            {
+              "id": "u3-gram2-ex2-q4",
+              "num": "4",
+              "prompt": "There's a girl at the front door. → <strong>There's ________ at the front door.</strong>",
+              "ttsText": "There's someone at the front door.",
+              "acceptedAnswers": [
+                "someone",
+                "somebody",
+                "There's someone at the front door.",
+                "There's somebody at the front door."
+              ],
+              "displayAnswer": "someone / somebody",
+              "hintVi": "Một người nào đó đang ở cửa trước (câu khẳng định).",
+              "explanationVi": "Chỉ một người trong câu khẳng định: 'someone' hoặc 'somebody'."
+            },
+            {
+              "id": "u3-gram2-ex2-q5",
+              "num": "5",
+              "prompt": "There's no food in the fridge. → <strong>There's ________ in the fridge.</strong>",
+              "ttsText": "There's nothing in the fridge.",
+              "acceptedAnswers": ["nothing", "There's nothing in the fridge."],
+              "displayAnswer": "nothing",
+              "hintVi": "'There's' là dạng khẳng định nên cần đại từ mang nghĩa phủ định chỉ vật.",
+              "explanationVi": "'no food' + động từ khẳng định 'There's' → 'nothing'."
+            },
+            {
+              "id": "u3-gram2-ex2-q6",
+              "num": "6",
+              "prompt": "Nobody wants to come with me. → <strong>I don't have ________ to go with.</strong>",
+              "ttsText": "I don't have anyone to go with.",
+              "acceptedAnswers": [
+                "anyone",
+                "anybody",
+                "I don't have anyone to go with.",
+                "I don't have anybody to go with."
+              ],
+              "displayAnswer": "anyone / anybody",
+              "hintVi": "Câu đã có phủ định 'don't have' nên dùng 'any-' chỉ người.",
+              "explanationVi": "Sau phủ định 'don't have' dùng 'anyone' hoặc 'anybody' (tránh phủ định kép)."
+            },
+            {
+              "id": "u3-gram2-ex2-q7",
+              "num": "7",
+              "prompt": "Do you want to go to a cheaper place? → <strong>Do you want to go ________ cheaper?</strong>",
+              "ttsText": "Do you want to go somewhere cheaper?",
+              "acceptedAnswers": ["somewhere", "Do you want to go somewhere cheaper?"],
+              "displayAnswer": "somewhere",
+              "hintVi": "'a cheaper place' = một nơi nào đó rẻ hơn (lời gợi ý đi tới một địa điểm cụ thể hơn).",
+              "explanationVi": "Theo Answer Key: 'Do you want to go somewhere cheaper?' (gợi ý chuyển tới một nơi khác rẻ hơn)."
+            }
+          ]
+        },
+        {
+          "id": "u3-gram2-ex3",
+          "number": "3",
+          "title": "Answer the questions about you.",
+          "instructionVi": "Tự luyện trả lời câu hỏi cá nhân sử dụng đại từ bất định (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "prompts": [
+            { "id": "u3-gram2-ex3-p1", "label": "1. Did you eat anything unhealthy last night?" },
+            { "id": "u3-gram2-ex3-p2", "label": "2. Did anyone cook for you at the weekend?" },
+            { "id": "u3-gram2-ex3-p3", "label": "3. Does everyone you know eat meat?" }
+          ],
+          "checklist": [
+            "Đã trả lời đúng trọng tâm và dùng đúng đại từ bất định (anything, nothing, someone, nobody, everyone...)."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Answers (Students' own answers)",
+            "text": "1. No, I didn't eat anything unhealthy last night. I just had soup and fruit.\n2. Yes, someone cooked for me! My dad made grilled fish on Sunday.\n3. No, not everyone I know eats meat. Two of my friends are vegetarian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u3-writing",
+      "title": "Writing: Recipe",
+      "skill": "Writing",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u3-writ-ex1",
+          "number": "1",
+          "title": "Read the recipe for vegetable chilli. Find the words and phrases (1–4).",
+          "instructionVi": "Đọc công thức 'Vegetable chilli' trong khung và liệt kê các từ/cụm từ theo yêu cầu, ngăn cách nhau bằng dấu phẩy (,).",
+          "type": "rewrite",
+          "contextBox": {
+            "title": "Recipe: Vegetable chilli",
+            "lines": [
+              "Ingredients: 1 onion, 3 peppers, 1 carrot, 400g chopped tomatoes, 400g beans, a little oil, a teaspoon of chilli spices, some garlic",
+              "1. Firstly, chop the onion, garlic, peppers and carrot.",
+              "2. Secondly, fry the onion and garlic for five minutes.",
+              "3. Then, add the peppers and carrots. Cook for five to ten minutes.",
+              "4. After that, add the chopped tomatoes, beans and chilli spices.",
+              "5. Finally, reduce the heat and cook for about thirty minutes. Make sure you cook the chilli until the vegetables are soft.",
+              "6. Serve with tortilla chips or rice."
+            ]
+          },
+          "questions": [
+            {
+              "id": "u3-writ-ex1-q1",
+              "num": "1",
+              "prompt": "Find <strong>four</strong> verbs about cooking (ngoài từ mẫu <em>add</em> đã cho sẵn; nhập 4 động từ cách nhau bằng dấu phẩy):",
+              "placeholder": "Ví dụ: chop, fry, ...",
+              "graderOptions": { "mode": "subset-pick", "requiredCount": 4, "allowMore": true },
+              "acceptedAnswers": ["chop", "fry", "reduce", "serve", "cook", "add"],
+              "displayAnswer": "chop, fry, reduce, serve (hoặc cook)",
+              "hintVi": "Tìm các động từ mệnh lệnh đầu mỗi bước nấu: chop, fry, cook, reduce, serve.",
+              "explanationVi": "Theo Answer Key: chop, fry, reduce, serve (ngoài 'add' đã làm mẫu, 'cook' cũng là động từ nấu ăn trong bài)."
+            },
+            {
+              "id": "u3-writ-ex1-q2",
+              "num": "2",
+              "prompt": "Find <strong>three</strong> phrases for saying how long (nhập 3 cụm từ chỉ thời lượng nấu, cách nhau bằng dấu phẩy):",
+              "placeholder": "Ví dụ: for five minutes, ...",
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": [
+                "for five minutes",
+                "for five to ten minutes",
+                "for about thirty minutes"
+              ],
+              "displayAnswer": "for five minutes, for five to ten minutes, for about thirty minutes",
+              "hintVi": "Tìm 3 cụm bắt đầu bằng giới từ 'for ... minutes' ở Bước 2, 3 và 5.",
+              "explanationVi": "Ba cụm chỉ thời lượng trong bài: 'for five minutes', 'for five to ten minutes', 'for about thirty minutes'."
+            },
+            {
+              "id": "u3-writ-ex1-q3",
+              "num": "3",
+              "prompt": "Find <strong>five</strong> ways of giving the order of steps (nhập 5 từ nối chỉ thứ tự các bước, cách nhau bằng dấu phẩy):",
+              "placeholder": "Ví dụ: Firstly, Secondly, ...",
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["Firstly", "Secondly", "Then", "After that", "Finally"],
+              "displayAnswer": "Firstly, Secondly, Then, After that, Finally",
+              "hintVi": "Xem từ mở đầu của các bước 1, 2, 3, 4 và 5.",
+              "explanationVi": "Năm từ/cụm chỉ trình tự các bước: Firstly, Secondly, Then, After that, Finally."
+            },
+            {
+              "id": "u3-writ-ex1-q4",
+              "num": "4",
+              "prompt": "Find <strong>three</strong> ways of saying how much (chọn bất kỳ 3 từ/số chỉ định lượng trong dòng Ingredients, cách nhau bằng dấu phẩy):",
+              "placeholder": "Ví dụ: 400g, a little, some",
+              "graderOptions": { "mode": "subset-pick", "requiredCount": 3, "allowMore": true },
+              "acceptedAnswers": [
+                "1",
+                "3",
+                "400g",
+                "a little",
+                "a teaspoon",
+                "a teaspoon of",
+                "some"
+              ],
+              "displayAnswer": "Bất kỳ 3 cách từ: 1, 3, 400g, a little, a teaspoon, some",
+              "hintVi": "Xem dòng Ingredients: 1, 3, 400g, a little, a teaspoon, some.",
+              "explanationVi": "Theo Answer Key: 1, 3, 400g, a little, a teaspoon, some đều là các cách nêu định lượng nguyên liệu."
+            }
+          ]
+        },
+        {
+          "id": "u3-writ-ex2",
+          "number": "2 & 3",
+          "title": "Write a recipe in English (100–150 words) & Check your recipe.",
+          "instructionVi": "Viết công thức một món ăn bạn muốn nấu trong khoảng 100–150 từ. Sử dụng bộ đếm từ trực tiếp, Checklist tự đánh giá và đối chiếu với Đáp án mẫu trang 17.",
+          "type": "writing",
+          "gradable": false,
+          "wordCountTarget": { "min": 100, "max": 150 },
+          "contextBox": {
+            "title": "Writing Task Notes",
+            "lines": [
+              "Choose a dish you want to learn how to make. In 100–150 words, write the recipe in English. Include:",
+              "• A list of ingredients and how much you need.",
+              "• How long or how often to do each step.",
+              "• The order you need to do everything (Firstly, Secondly, Then, After that, Finally).",
+              "• Information that people may not know."
+            ]
+          },
+          "prompts": [
+            { "id": "u3-writ-ex2-essay", "label": "Your Recipe (Target: 100–150 words):", "rows": 8 }
+          ],
+          "checklist": [
+            "Are the spelling and punctuation correct?",
+            "Are the grammar and vocabulary correct?",
+            "Does the recipe include all the information from the notes in Exercise 2 (ingredients + amounts, time phrases, sequencing words)?"
+          ],
+          "modelAnswer": {
+            "title": "Model Answer (Answer Key p. 17) — Recipe: Tomato and basil pasta sauce",
+            "ttsText": "Recipe: Tomato and basil pasta sauce. Ingredients: a teaspoon of olive oil, 1 piece of garlic, 400 grams of chopped tomatoes, 4 teaspoons of tomato paste, 1 teaspoon of sugar, some basil leaves, some water. 1. Firstly, chop the garlic and the basil. 2. Secondly, heat the olive oil in a pan. Then fry the garlic clove for one minute. 3. Then, add the chopped tomatoes, tomato paste, sugar and water. Cook for a few minutes until it is hot. 4. After that, reduce the heat and cook for five minutes. Make sure you stir the sauce occasionally. 5. Finally, add the basil leaves. 6. Serve with pasta and parmesan cheese.",
+            "text": "Recipe: Tomato and basil pasta sauce\n\nIngredients: a teaspoon of olive oil, 1 piece of garlic, 400g of chopped tomatoes, 4 teaspoons of tomato paste, 1 teaspoon of sugar, some basil leaves, some water\n\n1. Firstly, chop the garlic and the basil.\n2. Secondly, heat the olive oil in a pan. Then fry the garlic clove for one minute.\n3. Then, add the chopped tomatoes, tomato paste, sugar and water. Cook for a few minutes until it is hot.\n4. After that, reduce the heat and cook for five minutes. Make sure you stir the sauce occasionally.\n5. Finally, add the basil leaves.\n6. Serve with pasta and parmesan cheese."
+          }
+        },
+        {
+          "id": "u3-writ-journal",
+          "number": "Learning to learn",
+          "title": "Your journal (Reviewing Units 2 & 3)",
+          "instructionVi": "Nhật ký tự đánh giá quá trình học Units 2 & 3 (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "prompts": [
+            { "id": "u3-jour-a", "label": "a. Were Units 2 and 3 interesting? Why? What parts of the units do you remember?" },
+            { "id": "u3-jour-b", "label": "b. Think of the reading and listening tasks in Units 2 and 3. Were they difficult? Why?" },
+            { "id": "u3-jour-c", "label": "c. How do you feel about your writing in English? Do you check your writing each time?" },
+            { "id": "u3-jour-d", "label": "d. How do you feel about your speaking in English? Why?" },
+            { "id": "u3-jour-e", "label": "e. What areas do you want to practise more in the next units? What areas do you need to review?" }
+          ],
+          "checklist": [
+            "Đã tự nhìn lại điểm mạnh và phần cần ôn tập thêm ở Units 2 & 3."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Journal Entry (Students' own answers)",
+            "text": "Units 2 and 3 were very interesting, especially the article about memory palaces and the blog about saving food. Past simple vs. past continuous was a little tricky at first, so I want to review irregular verbs and practise speaking with sentence stress more in Unit 4."
+          }
+        }
+      ]
+    }
+  ]
+}

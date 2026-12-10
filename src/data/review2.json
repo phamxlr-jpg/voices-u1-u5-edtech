@@ -1,0 +1,746 @@
+{
+  "id": "review2",
+  "code": "Review 2",
+  "title": "Review 2 (Units 3 & 4)",
+  "subtitle": "Vocabulary • Grammar • Reading • Listening • Pronunciation",
+  "sections": [
+    {
+      "id": "r2-vocabulary",
+      "title": "Vocabulary: Food & Motivation",
+      "skill": "Vocabulary",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r2-vocab-ex1",
+          "number": "1",
+          "title": "Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn từ vựng đúng trong từng câu (lưu ý câu 4 có 2 chỗ chọn 4a và 4b).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "r2-vocab-ex1-q1",
+              "num": "1",
+              "prompt": "This cake is <em>delicious</em> / <em>vegan</em>. I love the cream on the top.",
+              "options": [
+                { "value": "delicious", "label": "delicious" },
+                { "value": "vegan", "label": "vegan" }
+              ],
+              "acceptedAnswers": ["delicious"],
+              "displayAnswer": "delicious",
+              "hintVi": "Bánh có kem sữa ('cream') ở trên nên không phải thuần chay, mà là rất ngon!",
+              "explanationVi": "Có kem sữa tươi ('cream') nên không thể là 'vegan' → 'delicious'."
+            },
+            {
+              "id": "r2-vocab-ex1-q2",
+              "num": "2",
+              "prompt": "Do you have any <em>dishes</em> / <em>allergies</em>? Maybe to peanuts, eggs or seafood?",
+              "options": [
+                { "value": "dishes", "label": "dishes" },
+                { "value": "allergies", "label": "allergies" }
+              ],
+              "acceptedAnswers": ["allergies"],
+              "displayAnswer": "allergies",
+              "hintVi": "Dị ứng với đậu phộng, trứng hoặc hải sản.",
+              "explanationVi": "allergies = chứng dị ứng thực phẩm."
+            },
+            {
+              "id": "r2-vocab-ex1-q3",
+              "num": "3",
+              "prompt": "The waiter was really friendly when he <em>served</em> / <em>prepared</em> our food.",
+              "options": [
+                { "value": "served", "label": "served" },
+                { "value": "prepared", "label": "prepared" }
+              ],
+              "acceptedAnswers": ["served"],
+              "displayAnswer": "served",
+              "hintVi": "Nhân viên phục vụ bàn ('waiter') bưng món ăn ra phục vụ khách.",
+              "explanationVi": "Nhân viên phục vụ ('waiter') phục vụ món ăn → 'served'."
+            },
+            {
+              "id": "r2-vocab-ex1-q4a",
+              "num": "4a",
+              "prompt": "Kate isn't <strong>(4a) ________</strong>, she's (4b) ... She doesn't eat meat, but she eats eggs and yogurt.",
+              "options": [
+                { "value": "vegan", "label": "vegan" },
+                { "value": "vegetarian", "label": "vegetarian" }
+              ],
+              "acceptedAnswers": ["vegan"],
+              "displayAnswer": "vegan",
+              "hintVi": "Cô ấy vẫn ăn trứng và sữa chua nên KHÔNG phải người ăn thuần chay.",
+              "explanationVi": "Ăn trứng và sữa chua → Kate KHÔNG phải 'vegan'."
+            },
+            {
+              "id": "r2-vocab-ex1-q4b",
+              "num": "4b",
+              "prompt": "Kate isn't vegan, she's <strong>(4b) ________</strong>. She doesn't eat meat, but she eats eggs and yogurt.",
+              "options": [
+                { "value": "vegan", "label": "vegan" },
+                { "value": "vegetarian", "label": "vegetarian" }
+              ],
+              "acceptedAnswers": ["vegetarian"],
+              "displayAnswer": "vegetarian",
+              "hintVi": "Không ăn thịt nhưng vẫn dùng trứng và sữa chua → ăn chay.",
+              "explanationVi": "Không ăn thịt nhưng ăn trứng, sữa chua → 'vegetarian' (Answer Key: 4 vegan, vegetarian)."
+            },
+            {
+              "id": "r2-vocab-ex1-q5",
+              "num": "5",
+              "prompt": "How long does it take to <em>prepare</em> / <em>serve</em> your favourite meal? What's the recipe?",
+              "options": [
+                { "value": "prepare", "label": "prepare" },
+                { "value": "serve", "label": "serve" }
+              ],
+              "acceptedAnswers": ["prepare"],
+              "displayAnswer": "prepare",
+              "hintVi": "Mất bao lâu để sơ chế / chế biến món ăn theo công thức ('recipe')?",
+              "explanationVi": "Hỏi thời gian chế biến món ăn kèm công thức → 'prepare'."
+            },
+            {
+              "id": "r2-vocab-ex1-q6",
+              "num": "6",
+              "prompt": "The fish isn't ready. It's still <em>delicious</em> / <em>raw</em>. Maybe cook it for five more minutes.",
+              "options": [
+                { "value": "delicious", "label": "delicious" },
+                { "value": "raw", "label": "raw" }
+              ],
+              "acceptedAnswers": ["raw"],
+              "displayAnswer": "raw",
+              "hintVi": "Cá chưa chín ('isn't ready'), cần nấu thêm 5 phút nữa.",
+              "explanationVi": "Chưa chín → còn sống ('raw')."
+            },
+            {
+              "id": "r2-vocab-ex1-q7",
+              "num": "7",
+              "prompt": "What <em>dishes</em> / <em>allergies</em> should we order? The salmon and the broccoli are great.",
+              "options": [
+                { "value": "dishes", "label": "dishes" },
+                { "value": "allergies", "label": "allergies" }
+              ],
+              "acceptedAnswers": ["dishes"],
+              "displayAnswer": "dishes",
+              "hintVi": "Chúng ta nên gọi những món ăn nào?",
+              "explanationVi": "dishes = các món ăn trong thực đơn."
+            }
+          ]
+        },
+        {
+          "id": "r2-vocab-ex2",
+          "number": "2",
+          "title": "Complete the text with these words. There is one word you do not need.",
+          "instructionVi": "Điền từ thích hợp từ hộp từ vựng vào đoạn văn (có 1 từ thừa không dùng đến).",
+          "type": "inline-cloze",
+          "wordBank": ["challenge", "encouraged", "praise", "prize", "punished", "purpose", "reward"],
+          "paragraphs": [
+            {
+              "template": "My sister loves a(n) {{r2-vocab-ex2-q1}}. Last year, she wanted to read fifty books! I think her {{r2-vocab-ex2-q2}} for reading was to improve her English and learn more about the world. The challenge really {{r2-vocab-ex2-q3}} her to read more. She read 52 books and got a(n) {{r2-vocab-ex2-q4}} from her library because she read the most books! She said all the {{r2-vocab-ex2-q5}} from her family was the best {{r2-vocab-ex2-q6}}."
+            }
+          ],
+          "questions": [
+            {
+              "id": "r2-vocab-ex2-q1",
+              "num": "1",
+              "examPrompt": "My sister loves a(n) ________. Last year, she wanted to read fifty books! (challenge / encouraged / praise / prize / punished / purpose / reward)",
+              "acceptedAnswers": ["challenge"],
+              "displayAnswer": "challenge",
+              "hintVi": "Đọc 50 cuốn sách trong 1 năm là một thử thách lớn (xem câu thứ 3 có lặp lại 'The challenge').",
+              "explanationVi": "loves a challenge = yêu thích thử thách."
+            },
+            {
+              "id": "r2-vocab-ex2-q2",
+              "num": "2",
+              "examPrompt": "I think her ________ for reading was to improve her English and learn more about the world.",
+              "acceptedAnswers": ["purpose"],
+              "displayAnswer": "purpose",
+              "hintVi": "Mục đích của việc đọc sách ('...was to improve her English').",
+              "explanationVi": "purpose = mục đích."
+            },
+            {
+              "id": "r2-vocab-ex2-q3",
+              "num": "3",
+              "examPrompt": "The challenge really ________ her to read more.",
+              "acceptedAnswers": ["encouraged"],
+              "displayAnswer": "encouraged",
+              "hintVi": "Cần một động từ ở quá khứ đơn theo cấu trúc '___ someone to V' (khích lệ ai làm gì).",
+              "explanationVi": "encouraged her to read more = thúc đẩy, khích lệ chị ấy đọc nhiều hơn."
+            },
+            {
+              "id": "r2-vocab-ex2-q4",
+              "num": "4",
+              "examPrompt": "She read 52 books and got a(n) ________ from her library because she read the most books!",
+              "acceptedAnswers": ["prize"],
+              "displayAnswer": "prize",
+              "hintVi": "Giải thưởng trao cho người đọc nhiều sách nhất thư viện.",
+              "explanationVi": "got a prize = nhận được giải thưởng cuộc thi đọc sách."
+            },
+            {
+              "id": "r2-vocab-ex2-q5",
+              "num": "5",
+              "examPrompt": "She said all the ________ from her family was the best reward.",
+              "acceptedAnswers": ["praise"],
+              "displayAnswer": "praise",
+              "hintVi": "Danh từ không đếm được đi sau 'all the ___ from her family' (những lời khen ngợi).",
+              "explanationVi": "all the praise from her family = mọi lời khen ngợi từ gia đình."
+            },
+            {
+              "id": "r2-vocab-ex2-q6",
+              "num": "6",
+              "examPrompt": "She said all the praise from her family was the best ________.",
+              "acceptedAnswers": ["reward"],
+              "displayAnswer": "reward",
+              "hintVi": "Phần thưởng tinh thần quý giá nhất (từ thừa không dùng là 'punished').",
+              "explanationVi": "was the best reward = là phần thưởng tuyệt vời nhất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-grammar",
+      "title": "Grammar: Past tenses, Indefinite pronouns & Future forms",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r2-gram-ex1",
+          "number": "1",
+          "title": "Complete the text with the correct form of the verb or choose the correct indefinite pronoun.",
+          "instructionVi": "Chia động từ trong ngoặc (Quá khứ đơn / Quá khứ tiếp diễn) cho các ô nhập liệu và chọn đại từ bất định đúng cho các ô lựa chọn (4, 6, 11).",
+          "type": "inline-cloze",
+          "paragraphs": [
+            {
+              "template": "My husband and I {{r2-gram-ex1-q1}} (go) out for dinner at the new place on the corner last night, but it {{r2-gram-ex1-q2}} (not / be) very good. When we {{r2-gram-ex1-q3}} (get) to the restaurant, there was {{r2-gram-ex1-q4}} there to show us to our table. We {{r2-gram-ex1-q5}} (sit) at the nearest table and waited for {{r2-gram-ex1-q6}} to come and take our order. Then we {{r2-gram-ex1-q7}} (notice) the waitress at the back of the restaurant – she {{r2-gram-ex1-q8}} (talk) on the phone. Some other customers were trying to get her attention, but she {{r2-gram-ex1-q9}} (not / pay) attention. We {{r2-gram-ex1-q10}} (decide) to find {{r2-gram-ex1-q11}} else to eat."
+            }
+          ],
+          "questions": [
+            {
+              "id": "r2-gram-ex1-q1",
+              "num": "1",
+              "verbHint": "go",
+              "examPrompt": "My husband and I ________ (go) out for dinner at the new place on the corner last night...",
+              "acceptedAnswers": ["went"],
+              "displayAnswer": "went",
+              "hintVi": "'last night' → Quá khứ đơn của 'go'.",
+              "explanationVi": "go → went."
+            },
+            {
+              "id": "r2-gram-ex1-q2",
+              "num": "2",
+              "verbHint": "not / be",
+              "examPrompt": "...but it ________ (not / be) very good.",
+              "acceptedAnswers": ["was not", "wasn't"],
+              "displayAnswer": "was not / wasn't",
+              "hintVi": "Quá khứ đơn phủ định của 'be' đi với 'it'.",
+              "explanationVi": "it + wasn't / was not."
+            },
+            {
+              "id": "r2-gram-ex1-q3",
+              "num": "3",
+              "verbHint": "get",
+              "examPrompt": "When we ________ (get) to the restaurant, there was nobody there...",
+              "acceptedAnswers": ["got"],
+              "displayAnswer": "got",
+              "hintVi": "Thời điểm đến nhà hàng (Quá khứ đơn).",
+              "explanationVi": "get → got."
+            },
+            {
+              "id": "r2-gram-ex1-q4",
+              "num": "4",
+              "inlineOptions": ["nobody", "anybody"],
+              "examPrompt": "When we got to the restaurant, there was ________ (nobody / anybody) there to show us to our table.",
+              "acceptedAnswers": ["nobody"],
+              "displayAnswer": "nobody",
+              "hintVi": "Động từ 'was' ở dạng khẳng định nhưng ngữ cảnh là không có ai dẫn bàn.",
+              "explanationVi": "Đi với động từ khẳng định 'there was' → 'nobody'."
+            },
+            {
+              "id": "r2-gram-ex1-q5",
+              "num": "5",
+              "verbHint": "sit",
+              "examPrompt": "We ________ (sit) at the nearest table and waited...",
+              "acceptedAnswers": ["sat"],
+              "displayAnswer": "sat",
+              "hintVi": "Quá khứ bất quy tắc của 'sit'.",
+              "explanationVi": "sit → sat."
+            },
+            {
+              "id": "r2-gram-ex1-q6",
+              "num": "6",
+              "inlineOptions": ["something", "someone"],
+              "examPrompt": "We sat at the nearest table and waited for ________ (something / someone) to come and take our order.",
+              "acceptedAnswers": ["someone"],
+              "displayAnswer": "someone",
+              "hintVi": "Đợi một nhân viên (người) tới ghi món.",
+              "explanationVi": "Chỉ người trong câu khẳng định → 'someone'."
+            },
+            {
+              "id": "r2-gram-ex1-q7",
+              "num": "7",
+              "verbHint": "notice",
+              "examPrompt": "Then we ________ (notice) the waitress at the back of the restaurant...",
+              "acceptedAnswers": ["noticed"],
+              "displayAnswer": "noticed",
+              "hintVi": "Nhận thấy cô phục vụ (Quá khứ đơn).",
+              "explanationVi": "notice → noticed."
+            },
+            {
+              "id": "r2-gram-ex1-q8",
+              "num": "8",
+              "verbHint": "talk",
+              "examPrompt": "...the waitress at the back of the restaurant – she ________ (talk) on the phone.",
+              "acceptedAnswers": ["was talking"],
+              "displayAnswer": "was talking",
+              "hintVi": "Hành động cô phục vụ đang làm tại thời điểm chúng tôi nhìn thấy.",
+              "explanationVi": "Hành động đang diễn ra lúc đó → Quá khứ tiếp diễn 'was talking'."
+            },
+            {
+              "id": "r2-gram-ex1-q9",
+              "num": "9",
+              "verbHint": "not / pay",
+              "examPrompt": "Some other customers were trying to get her attention, but she ________ (not / pay) attention.",
+              "acceptedAnswers": ["was not paying", "wasn't paying"],
+              "displayAnswer": "was not paying / wasn't paying",
+              "hintVi": "Song song với 'were trying' — cô ấy đang không chú ý.",
+              "explanationVi": "Quá khứ tiếp diễn phủ định: 'wasn't paying' / 'was not paying'."
+            },
+            {
+              "id": "r2-gram-ex1-q10",
+              "num": "10",
+              "verbHint": "decide",
+              "examPrompt": "We ________ (decide) to find somewhere else to eat.",
+              "acceptedAnswers": ["decided"],
+              "displayAnswer": "decided",
+              "hintVi": "Quyết định cuối cùng rời đi tìm quán khác.",
+              "explanationVi": "decide → decided."
+            },
+            {
+              "id": "r2-gram-ex1-q11",
+              "num": "11",
+              "inlineOptions": ["everywhere", "somewhere"],
+              "examPrompt": "We decided to find ________ (everywhere / somewhere) else to eat.",
+              "acceptedAnswers": ["somewhere"],
+              "displayAnswer": "somewhere",
+              "hintVi": "Tìm một nơi nào khác để ăn ('___ else').",
+              "explanationVi": "'somewhere else' = một nơi nào khác."
+            }
+          ]
+        },
+        {
+          "id": "r2-gram-ex2",
+          "number": "2",
+          "title": "Choose the correct future forms to complete the conversation.",
+          "instructionVi": "Chọn đúng cấu trúc tương lai (going to, Hiện tại tiếp diễn hoặc will/won't) trong từng lượt lời thoại.",
+          "type": "inline-cloze",
+          "paragraphs": [
+            { "speaker": "A", "template": "Have you got any goals for this year?" },
+            { "speaker": "B", "template": "Yes. {{r2-gram-ex2-q1}} to play the guitar. I bought a guitar this morning and I'm looking for a teacher now." },
+            { "speaker": "A", "template": "Oh. That's exciting. {{r2-gram-ex2-q2}} you the easy stuff. I can play a little bit." },
+            { "speaker": "B", "template": "Thanks! {{r2-gram-ex2-q3}} my guitar to dinner tomorrow night then." },
+            { "speaker": "A", "template": "Good idea. {{r2-gram-ex2-q4}} a curry. I bought everything this morning." },
+            { "speaker": "B", "template": "Oh! I don't really eat spicy food." },
+            { "speaker": "A", "template": "Don't worry. {{r2-gram-ex2-q5}} much chilli in it! {{r2-gram-ex2-q6}} to dinner too and she hates really spicy food." }
+          ],
+          "questions": [
+            {
+              "id": "r2-gram-ex2-q1",
+              "num": "1",
+              "inlineOptions": ["I'm going to learn", "I'm learning"],
+              "examPrompt": "A: Have you got any goals for this year? — B: Yes. ________ (I'm going to learn / I'm learning) to play the guitar. I'm looking for a teacher now.",
+              "acceptedAnswers": ["I'm going to learn"],
+              "displayAnswer": "I'm going to learn",
+              "hintVi": "Mục tiêu/dự định năm nay (vẫn đang tìm giáo viên nên chưa bắt đầu học).",
+              "explanationVi": "Mục tiêu cá nhân đã lên ý định trước ('goals for this year') → 'I'm going to learn'."
+            },
+            {
+              "id": "r2-gram-ex2-q2",
+              "num": "2",
+              "inlineOptions": ["I'll teach", "I'm teaching"],
+              "examPrompt": "A: Oh. That's exciting. ________ (I'll teach / I'm teaching) you the easy stuff. I can play a little bit.",
+              "acceptedAnswers": ["I'll teach"],
+              "displayAnswer": "I'll teach",
+              "hintVi": "Lời đề nghị giúp đỡ tự phát ngay khi nghe tin.",
+              "explanationVi": "Lời đề nghị giúp đỡ tức thì (offer) dùng 'will': 'I'll teach'."
+            },
+            {
+              "id": "r2-gram-ex2-q3",
+              "num": "3",
+              "inlineOptions": ["I'll bring", "I'm going to bring"],
+              "examPrompt": "B: Thanks! ________ (I'll bring / I'm going to bring) my guitar to dinner tomorrow night then.",
+              "acceptedAnswers": ["I'll bring"],
+              "displayAnswer": "I'll bring",
+              "hintVi": "Từ 'then' cuối câu cho thấy đây là quyết định nảy ra ngay lúc nói!",
+              "explanationVi": "Quyết định tức thì ngay trong cuộc trò chuyện ('...then') → 'I'll bring'."
+            },
+            {
+              "id": "r2-gram-ex2-q4",
+              "num": "4",
+              "inlineOptions": ["I'm making", "I'll make"],
+              "examPrompt": "A: Good idea. ________ (I'm making / I'll make) a curry. I bought everything this morning.",
+              "acceptedAnswers": ["I'm making"],
+              "displayAnswer": "I'm making",
+              "hintVi": "Bữa tối ngày mai đã được chuẩn bị nguyên liệu từ sáng nay ('I bought everything this morning').",
+              "explanationVi": "Bữa tối đã lên lịch và chuẩn bị sẵn sàng cho buổi hẹn tối mai → 'I'm making'."
+            },
+            {
+              "id": "r2-gram-ex2-q5",
+              "num": "5",
+              "inlineOptions": ["I won't put", "I'm not going to put"],
+              "examPrompt": "B: Oh! I don't really eat spicy food. — A: Don't worry. ________ (I won't put / I'm not going to put) much chilli in it! Marta is coming too and she hates really spicy food.",
+              "acceptedAnswers": ["I'm not going to put"],
+              "displayAnswer": "I'm not going to put",
+              "hintVi": "Đọc kỹ vế sau: Marta cũng đến ăn và ghét đồ cay → A ĐÃ có ý định từ trước là không cho nhiều ớt rồi!",
+              "explanationVi": "Theo Answer Key trang 17: vì A đã biết trước Marta ghét ăn cay nên A đã dự định sẵn từ trước là không bỏ nhiều ớt → 'I'm not going to put'."
+            },
+            {
+              "id": "r2-gram-ex2-q6",
+              "num": "6",
+              "inlineOptions": ["Marta is coming", "Marta will come"],
+              "examPrompt": "________ (Marta is coming / Marta will come) to dinner too and she hates really spicy food.",
+              "acceptedAnswers": ["Marta is coming"],
+              "displayAnswer": "Marta is coming",
+              "hintVi": "Marta đã có hẹn đến ăn tối cùng.",
+              "explanationVi": "Lịch hẹn ăn tối đã thu xếp với Marta → Hiện tại tiếp diễn 'Marta is coming'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-reading",
+      "title": "Reading: From chopsticks to forks and sporks",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "Food Blog — Eating Tools & The Spork",
+        "ttsText": "All around the world, people eat in different ways. In some countries, it is common to eat with your hands, while others use chopsticks or a knife, fork and spoon. Some people may choose to change how they eat depending on what they're eating. For example, sometimes I eat chips or pizza with my fingers, curry with bread, noodles with chopsticks and ice cream with a tiny spoon. Once I even cut cheese with my credit card because I didn't have a knife! That was a challenge! That will all change now though! Last week, while I was having a picnic, my friend gave me a spork to eat my dinner with. A spork is a knife, a spoon and a fork all together and it's amazing. Mine is made of a very light metal called titanium. You can use it to prepare, serve or eat almost anything. It's a great way to use less plastic! I'm going to encourage everyone to get one.",
+        "blocks": [
+          {
+            "author": "Paragraph 1",
+            "text": "All around the world, people eat in different ways. In some countries, it is common to eat with your hands, while others use chopsticks or a knife, fork and spoon. Some people may choose to change how they eat depending on what they're eating. For example, sometimes I eat chips or pizza with my fingers, curry with bread, noodles with chopsticks and ice cream with a tiny spoon. Once I even cut cheese with my credit card because I didn't have a knife! That was a challenge!"
+          },
+          {
+            "author": "Paragraph 2",
+            "meta": "Illustration: A spork (spoon + fork + knife)",
+            "text": "That will all change now though! Last week, while I was having a picnic, my friend gave me a spork to eat my dinner with. A spork is a knife, a spoon and a fork all together and it's amazing. Mine is made of a very light metal called titanium. You can use it to prepare, serve or eat almost anything. It's a great way to use less plastic! I'm going to encourage everyone to get one."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "r2-read-ex1",
+          "number": "1",
+          "title": "Read the blog. Tick (✓) the best title for the blog.",
+          "instructionVi": "Chọn tiêu đề phù hợp nhất cho bài blog.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "r2-read-ex1-q1",
+              "num": "1",
+              "prompt": "Which is the best title for the blog?",
+              "options": [
+                { "value": "a", "label": "a. Around the world in different foods" },
+                { "value": "b", "label": "b. From chopsticks to forks and sporks" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. From chopsticks to forks and sporks",
+              "hintVi": "Bài viết nói về các dụng cụ ăn uống (đũa, nĩa, thìa và chiếc 'spork').",
+              "explanationVi": "Bài blog bàn về cách dùng dụng cụ ăn uống và giới thiệu chiếc 'spork' → b."
+            }
+          ]
+        },
+        {
+          "id": "r2-read-ex2",
+          "number": "2",
+          "title": "Read the blog again. Answer the questions.",
+          "instructionVi": "Trả lời ngắn gọn hoặc đầy đủ các câu hỏi đọc hiểu (1–5).",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "r2-read-ex2-q1",
+              "num": "1",
+              "prompt": "What does the writer use to eat curry?",
+              "acceptedAnswers": [
+                "bread",
+                "with bread",
+                "The writer uses bread.",
+                "The writer uses bread to eat curry.",
+                "He uses bread.",
+                "She uses bread.",
+                "They use bread."
+              ],
+              "displayAnswer": "(The writer uses) bread (to eat curry.)",
+              "hintVi": "Xem Đoạn 1: 'curry with ___'.",
+              "explanationVi": "Đoạn 1: 'sometimes I eat... curry with bread'."
+            },
+            {
+              "id": "r2-read-ex2-q2",
+              "num": "2",
+              "prompt": "What did the writer use to cut cheese?",
+              "acceptedAnswers": [
+                "a credit card",
+                "credit card",
+                "their credit card",
+                "his credit card",
+                "her credit card",
+                "my credit card",
+                "The writer used a credit card.",
+                "The writer used a credit card to cut cheese."
+              ],
+              "displayAnswer": "(The writer used) a credit card (to cut cheese.)",
+              "hintVi": "Khi không có dao, tác giả đã dùng tấm thẻ gì?",
+              "explanationVi": "Đoạn 1: 'Once I even cut cheese with my credit card because I didn't have a knife!'"
+            },
+            {
+              "id": "r2-read-ex2-q3",
+              "num": "3",
+              "prompt": "Who gave the writer the spork?",
+              "acceptedAnswers": [
+                "a friend",
+                "friend",
+                "their friend",
+                "his friend",
+                "her friend",
+                "the writer's friend",
+                "A friend gave the writer the spork."
+              ],
+              "displayAnswer": "a friend (gave the writer the spork)",
+              "hintVi": "Xem câu thứ hai của Đoạn 2.",
+              "explanationVi": "Đoạn 2: 'while I was having a picnic, my friend gave me a spork'."
+            },
+            {
+              "id": "r2-read-ex2-q4",
+              "num": "4",
+              "prompt": "What is the spork made from?",
+              "acceptedAnswers": [
+                "titanium",
+                "metal",
+                "a very light metal",
+                "light metal",
+                "a very light metal called titanium",
+                "titanium/metal",
+                "It's made from titanium.",
+                "It's made of titanium.",
+                "It is made from titanium.",
+                "It is made of titanium.",
+                "It's made from metal.",
+                "It's made of metal."
+              ],
+              "displayAnswer": "(It's made from) titanium / metal",
+              "hintVi": "Một kim loại rất nhẹ tên là gì?",
+              "explanationVi": "Đoạn 2: 'Mine is made of a very light metal called titanium.'"
+            },
+            {
+              "id": "r2-read-ex2-q5",
+              "num": "5",
+              "prompt": "Why does the writer want everyone to have one?",
+              "acceptedAnswers": [
+                "to use less plastic",
+                "because it's a great way to use less plastic",
+                "because it is a great way to use less plastic",
+                "it's a great way to use less plastic",
+                "it is a great way to use less plastic",
+                "because you can use less plastic"
+              ],
+              "displayAnswer": "(Because it's a great way) to use less plastic",
+              "hintVi": "Xem câu áp chót của Đoạn 2 về việc giảm rác thải nhựa.",
+              "explanationVi": "Đoạn 2: 'It's a great way to use less plastic! I'm going to encourage everyone to get one.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-listening",
+      "title": "Listening: Podcast about Ikigai",
+      "skill": "Listening",
+      "requiresAudio": true,
+      "audioNote": "Audio R2.1 — Podcast giới thiệu triết lý Ikigai của Nhật Bản. Có nút 🔊 đọc câu mẫu tham khảo.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r2-list-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio R2.1: Listen to the podcast. Tick (✓) the correct definition of ikigai.",
+          "instructionVi": "[Cần Audio / Tham khảo] Chọn định nghĩa đúng về khái niệm 'ikigai'.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "r2-list-ex1-q1",
+              "num": "1",
+              "prompt": "What is the correct definition of <em>ikigai</em>?",
+              "ttsText": "Ikigai is a Japanese concept that means a way of finding purpose in life. In Japan, ikigai is a way to live your life. Other parts of the world use a diagram with four circles: things you love, things you are good at, things the world needs and things you can do for money. There are lots of books about ikigai, and author Ken Mogi believes goals are personal.",
+              "options": [
+                { "value": "a", "label": "a. a way of finding purpose in life" },
+                { "value": "b", "label": "b. a way of organizing your daily life" }
+              ],
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a. a way of finding purpose in life",
+              "hintVi": "Ikigai nghĩa là lẽ sống / cách tìm kiếm mục đích sống.",
+              "explanationVi": "Theo Answer Key Audio R2.1: a (a way of finding purpose in life)."
+            }
+          ]
+        },
+        {
+          "id": "r2-list-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio R2.1: Listen again. Complete the sentences about ikigai.",
+          "instructionVi": "[Cần Audio / Tham khảo] Điền 1 từ còn thiếu vào mỗi câu (có thể bấm 🔊 ở Bài 1 để nghe tóm tắt).",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "r2-list-ex2-q1",
+              "num": "1",
+              "prompt": "In Japan, <em>ikigai</em> is a way to live your ________.",
+              "ttsText": "In Japan, ikigai is a way to live your life.",
+              "acceptedAnswers": ["life"],
+              "displayAnswer": "life",
+              "hintVi": "Cách sống cuộc đời của bạn ('live your ___').",
+              "explanationVi": "live your life."
+            },
+            {
+              "id": "r2-list-ex2-q2",
+              "num": "2",
+              "prompt": "Other parts of the world use a diagram with four ________.",
+              "ttsText": "Other parts of the world use a diagram with four circles.",
+              "acceptedAnswers": ["circles"],
+              "displayAnswer": "circles",
+              "hintVi": "Sơ đồ giao nhau gồm 4 hình tròn (số nhiều).",
+              "explanationVi": "a diagram with four circles."
+            },
+            {
+              "id": "r2-list-ex2-q3",
+              "num": "3",
+              "prompt": "The four parts of <em>ikigai</em> are: things you love, things you are good at, things the world ________ and things you can do for money.",
+              "ttsText": "The four parts of ikigai are: things you love, things you are good at, things the world needs and things you can do for money.",
+              "acceptedAnswers": ["needs"],
+              "displayAnswer": "needs",
+              "hintVi": "Những điều mà thế giới đang cần (chủ ngữ số ít 'the world').",
+              "explanationVi": "things the world needs."
+            },
+            {
+              "id": "r2-list-ex2-q4",
+              "num": "4",
+              "prompt": "There are lots of ________ about <em>ikigai</em>.",
+              "ttsText": "There are lots of books about ikigai.",
+              "acceptedAnswers": ["books"],
+              "displayAnswer": "books",
+              "hintVi": "Có rất nhiều cuốn sách viết về ikigai.",
+              "explanationVi": "There are lots of books about ikigai."
+            },
+            {
+              "id": "r2-list-ex2-q5",
+              "num": "5",
+              "prompt": "Ken Mogi believes ________ are personal.",
+              "ttsText": "Ken Mogi believes goals are personal.",
+              "acceptedAnswers": ["goals"],
+              "displayAnswer": "goals",
+              "hintVi": "Tác giả Ken Mogi tin rằng các mục tiêu (số nhiều) mang tính cá nhân của riêng mỗi người.",
+              "explanationVi": "Ken Mogi believes goals are personal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-pronunciation",
+      "title": "Pronunciation: Weak forms (was/were) & /p/ vs /b/",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio R2.2 & R2.3 — Nhận diện dạng phát âm yếu của was/were và cặp tối thiểu /p/ – /b/.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r2-pron-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio R2.2: Read the dialogue. Click to circle the words (was/were) that are WEAK.",
+          "instructionVi": "Bấm chọn từ 'was/were' phát âm yếu (weak form) trong mỗi lượt hội thoại. Chú ý câu trả lời ngắn ở dòng 4!",
+          "type": "classification",
+          "subType": "token-select",
+          "questions": [
+            {
+              "id": "r2-pron-ex1-q1",
+              "num": "1",
+              "prompt": "A: What was your last job?",
+              "ttsText": "What was your last job?",
+              "tokens": ["What", "was", "your", "last", "job?"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["was"],
+              "displayAnswer": "was",
+              "hintVi": "Động từ 'was' đứng giữa câu hỏi Wh- không được nhấn mạnh.",
+              "explanationVi": "Theo Answer Key trang 17: 'was' được khoanh tròn là weak form (/wəz/)."
+            },
+            {
+              "id": "r2-pron-ex1-q2",
+              "num": "2",
+              "prompt": "B: I was a chef.",
+              "ttsText": "I was a chef.",
+              "tokens": ["I", "was", "a", "chef."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["was"],
+              "displayAnswer": "was",
+              "hintVi": "Động từ nối 'was' trong câu trần thuật bình thường.",
+              "explanationVi": "Theo Answer Key trang 17: 'was' phát âm yếu (/wəz/)."
+            },
+            {
+              "id": "r2-pron-ex1-q3",
+              "num": "3",
+              "prompt": "A: Was it a good job?",
+              "ttsText": "Was it a good job?",
+              "tokens": ["Was", "it", "a", "good", "job?"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["Was"],
+              "displayAnswer": "Was",
+              "hintVi": "'Was' đứng đầu câu hỏi Yes/No phát âm nhẹ.",
+              "explanationVi": "Theo Answer Key trang 17: 'Was' đầu câu hỏi là weak form (/wəz/)."
+            },
+            {
+              "id": "r2-pron-ex1-q4",
+              "num": "4",
+              "prompt": "B: It was! And the other chefs were lovely.",
+              "ttsText": "It was! And the other chefs were lovely.",
+              "tokens": ["It", "was!", "And", "the", "other", "chefs", "were", "lovely."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["were"],
+              "displayAnswer": "were ('was!' ở 'It was!' là strong form nên không khoanh)",
+              "hintVi": "Cẩn thận: 'It was!' là câu trả lời ngắn nên phát âm MẠNH; chỉ có 'were' ở câu sau là phát âm yếu!",
+              "explanationVi": "Theo Answer Key trang 17: chỉ khoanh tròn 'were' (/wə/), còn 'was!' trong 'It was!' là strong form (/wɒz/)."
+            }
+          ]
+        },
+        {
+          "id": "r2-pron-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio R2.3: Listen and repeat the minimal pairs (/p/ and /b/).",
+          "instructionVi": "Bấm vào từng từ để nghe phát âm chuẩn và luyện phân biệt các cặp tối thiểu /p/ – /b/.",
+          "type": "writing",
+          "gradable": false,
+          "pronunciationTable": {
+            "headers": ["/p/", "/b/"],
+            "rows": [
+              ["pack", "back"],
+              ["pay", "bay"],
+              ["pie", "buy"],
+              ["pull", "bull"]
+            ]
+          },
+          "prompts": [
+            { "id": "r2-pron-ex2-note", "label": "Tự đánh giá: Cặp từ nào bạn thấy dễ nhầm nhất khi đọc nhanh?" }
+          ],
+          "checklist": [
+            "Đã bấm nghe và đọc phân biệt rõ 4 cặp: pack/back, pay/bay, pie/buy, pull/bull."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key (Students' own answers)",
+            "text": "Practise saying each minimal pair side-by-side: pack – back, pay – bay, pie – buy, pull – bull."
+          }
+        }
+      ]
+    }
+  ]
+}

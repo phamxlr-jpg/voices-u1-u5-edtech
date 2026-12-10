@@ -1,0 +1,894 @@
+{
+  "id": "unit1",
+  "code": "Unit 1",
+  "title": "All about me",
+  "subtitle": "Reading • Adverbs of frequency • Listening • Present simple & continuous",
+  "sections": [
+    {
+      "id": "u1-reading",
+      "title": "Reading: Online cooking course forum",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "Online Cooking Course — Week 1 Forum",
+        "meta": "Sept 9th 08:20",
+        "intro": "Welcome to week one of the online cooking course. Please introduce yourself to the group and tell us why you're doing the course.",
+        "ttsText": "Welcome to week one of the online cooking course. Please introduce yourself to the group and tell us why you're doing the course. Maria: My name is Maria and I'm a hotel manager. I'm from Brazil, but I live in Scotland. I'm doing this course because my daughter and I love cooking. We're doing it together, I suppose! Her name is Sophia. She's eight, has lots of energy and makes me laugh. She loves playing football, and baking cakes and biscuits. I love meeting new people, listening to music and spending time with Sophia. Derek: I'm Derek. I live in Rincon Del Mar, Colombia and I'm retired. I'm not working any more. My job is to relax and enjoy myself. I love cooking, dancing and keeping fit. I live near a beach and I often go running, swimming or sailing there. I have a big family. At the weekend, I always cook a big dinner for them. I like seeing them smile. I'm doing this course because I'm looking for new ideas! Anh: I'm Anh and I'm a nurse. I live in Hue, in Vietnam. I live with my parents and my grandparents. My hobbies are reading, drawing and talking to my friends online. My favourite food is beef Pho. It's a Vietnamese noodle dish. It's delicious. On holidays, I like to visit different cities. I love shopping, especially for shoes! Bangkok is my favourite city for shopping! I can't cook, but I want to do this course to learn! Anusha: I'm Anusha and I love climbing. I try to climb every day to stay strong. I really enjoy climbing because I can do it with my friends. After climbing, we go to a café for coffee or to the cinema. I'm a student in Singapore at the moment, but I'm from Malaysia. I'm studying computer science. In the future, I want to make my own social media website or app. But for now, I need to learn how to cook!",
+        "blocks": [
+          {
+            "author": "Maria",
+            "meta": "Hotel manager • Brazil → Scotland • Seen by 9",
+            "text": "My name is Maria and I'm a hotel manager. I'm from Brazil, but I live in Scotland. I'm doing this course because my daughter and I love cooking. We're doing it together, I suppose! Her name is Sophia. She's eight, has lots of energy and makes me laugh. She loves playing football, and baking cakes and biscuits. I love meeting new people, listening to music and spending time with Sophia."
+          },
+          {
+            "author": "Derek",
+            "meta": "Retired • Rincon Del Mar, Colombia • Seen by 5",
+            "text": "I'm Derek. I live in Rincon Del Mar, Colombia and I'm retired. I'm not working any more. My job is to relax and enjoy myself. I love cooking, dancing and keeping fit. I live near a beach and I often go running, swimming or sailing there. I have a big family. At the weekend, I always cook a big dinner for them. I like seeing them smile. I'm doing this course because I'm looking for new ideas!"
+          },
+          {
+            "author": "Anh",
+            "meta": "Nurse • Hue, Vietnam • Seen by 4",
+            "text": "I'm Anh and I'm a nurse. I live in Hue, in Vietnam. I live with my parents and my grandparents. My hobbies are reading, drawing and talking to my friends online. My favourite food is beef Pho. It's a Vietnamese noodle dish. It's delicious. On holidays, I like to visit different cities. I love shopping, especially for shoes! Bangkok is my favourite city for shopping! I can't cook, but I want to do this course to learn!"
+          },
+          {
+            "author": "Anusha",
+            "meta": "CS Student • Malaysia → Singapore • Seen by 3",
+            "text": "I'm Anusha and I love climbing. I try to climb every day to stay strong. I really enjoy climbing because I can do it with my friends. After climbing, we go to a café for coffee or to the cinema. I'm a student in Singapore at the moment, but I'm from Malaysia. I'm studying computer science. In the future, I want to make my own social media website or app. But for now, I need to learn how to cook!"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "u1-read-ex1",
+          "number": "1",
+          "title": "Skim the online forum. Write the correct name(s) for the photos (a–d).",
+          "instructionVi": "Đọc lướt diễn đàn và điền đúng tên nhân vật (Maria, Derek, Anh, Anusha) tương ứng với mô tả từng bức ảnh a–d.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u1-read-ex1-q1",
+              "num": "a",
+              "prompt": "Photo a — <em>Mô tả ảnh: người phụ nữ đang leo núi trong nhà (indoor climbing)</em>",
+              "placeholder": "Nhập tên nhân vật...",
+              "acceptedAnswers": ["Anusha"],
+              "displayAnswer": "Anusha",
+              "hintVi": "Tìm người nói 'I love climbing. I try to climb every day'.",
+              "explanationVi": "Anusha giới thiệu: 'I'm Anusha and I love climbing. I try to climb every day to stay strong.'"
+            },
+            {
+              "id": "u1-read-ex1-q2",
+              "num": "b",
+              "prompt": "Photo b — <em>Mô tả ảnh: thanh niên châu Á đeo kính đang mỉm cười</em>",
+              "placeholder": "Nhập tên nhân vật...",
+              "acceptedAnswers": ["Anh"],
+              "displayAnswer": "Anh",
+              "hintVi": "Nhân vật sống tại Huế, Việt Nam và làm y tá.",
+              "explanationVi": "Ảnh b tương ứng với Anh ('I'm Anh and I'm a nurse. I live in Hue, in Vietnam.')."
+            },
+            {
+              "id": "u1-read-ex1-q3",
+              "num": "c",
+              "prompt": "Photo c — <em>Mô tả ảnh: người mẹ đang cõng con gái nhỏ vui vẻ</em>",
+              "placeholder": "Nhập tên nhân vật...",
+              "acceptedAnswers": ["Maria", "Maria and Sophia", "Maria, Sophia"],
+              "displayAnswer": "Maria",
+              "hintVi": "Ai tham gia khóa học cùng cô con gái 8 tuổi tên Sophia?",
+              "explanationVi": "Maria chia sẻ cô học nấu ăn cùng con gái 8 tuổi Sophia ('my daughter and I love cooking... Her name is Sophia')."
+            },
+            {
+              "id": "u1-read-ex1-q4",
+              "num": "d",
+              "prompt": "Photo d — <em>Mô tả ảnh: cặp vợ chồng / người đàn ông lớn tuổi cùng nấu ăn vui vẻ trong bếp</em>",
+              "placeholder": "Nhập tên nhân vật...",
+              "acceptedAnswers": ["Derek"],
+              "displayAnswer": "Derek",
+              "hintVi": "Ai đã nghỉ hưu và luôn nấu bữa tối lớn cho gia đình vào cuối tuần?",
+              "explanationVi": "Derek đã nghỉ hưu và rất thích nấu bữa tối cuối tuần cho gia đình ('At the weekend, I always cook a big dinner for them.')."
+            }
+          ]
+        },
+        {
+          "id": "u1-read-ex2",
+          "number": "2",
+          "title": "Read the online forum again. Complete the sentences with the correct name(s) from the online forum.",
+          "instructionVi": "Điền tên nhân vật phù hợp từ bài đọc. Với câu có 2 chỗ trống, bạn có thể nhập theo bất kỳ thứ tự nào.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u1-read-ex2-q1",
+              "num": "1",
+              "prompt": "________ lives by the sea.",
+              "acceptedAnswers": ["Derek"],
+              "displayAnswer": "Derek",
+              "hintVi": "Tìm chi tiết 'I live near a beach'.",
+              "explanationVi": "Derek viết: 'I live near a beach and I often go running, swimming or sailing there.'"
+            },
+            {
+              "id": "u1-read-ex2-q2",
+              "num": "2",
+              "prompt": "________ talks about food from their country.",
+              "acceptedAnswers": ["Anh"],
+              "displayAnswer": "Anh",
+              "hintVi": "Ai nhắc đến món Phở bò truyền thống?",
+              "explanationVi": "Anh viết: 'My favourite food is beef Pho. It's a Vietnamese noodle dish.'"
+            },
+            {
+              "id": "u1-read-ex2-q3",
+              "num": "3",
+              "prompt": "________ studies computing.",
+              "acceptedAnswers": ["Anusha"],
+              "displayAnswer": "Anusha",
+              "hintVi": "Tìm cụm từ tương đương với 'studying computer science'.",
+              "explanationVi": "Anusha viết: 'I'm studying computer science.'"
+            },
+            {
+              "id": "u1-read-ex2-q4",
+              "num": "4",
+              "prompt": "________ and ________ like sports.",
+              "pairInputs": { "separator": "and", "placeholders": ["Tên 1", "Tên 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["Derek", "Anusha"],
+              "displayAnswer": "Derek, Anusha",
+              "hintVi": "Một người thích chạy bộ/bơi/chèo thuyền, một người thích leo núi mỗi ngày.",
+              "explanationVi": "Derek thích chạy bộ, bơi lội, chèo thuyền ('running, swimming or sailing'); Anusha thích leo núi ('I love climbing')."
+            },
+            {
+              "id": "u1-read-ex2-q5",
+              "num": "5",
+              "prompt": "________ likes meeting people.",
+              "acceptedAnswers": ["Maria"],
+              "displayAnswer": "Maria",
+              "hintVi": "Tìm câu có cụm 'love meeting new people'.",
+              "explanationVi": "Maria viết ở câu cuối: 'I love meeting new people, listening to music and spending time with Sophia.'"
+            },
+            {
+              "id": "u1-read-ex2-q6",
+              "num": "6",
+              "prompt": "________ and ________ can't cook.",
+              "pairInputs": { "separator": "and", "placeholders": ["Tên 1", "Tên 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["Anh", "Anusha"],
+              "displayAnswer": "Anh, Anusha",
+              "hintVi": "Tìm 2 người tham gia khóa học để học nấu ăn từ đầu.",
+              "explanationVi": "Anh nói 'I can't cook, but I want to do this course to learn!' và Anusha nói 'I need to learn how to cook!'."
+            }
+          ]
+        },
+        {
+          "id": "u1-read-ex3",
+          "number": "3",
+          "title": "What is the main purpose of the posts? Tick (✓) the correct answer.",
+          "instructionVi": "Chọn mục đích chính của các bài đăng trên diễn đàn.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u1-read-ex3-q1",
+              "num": "1",
+              "prompt": "What is the main purpose of the posts?",
+              "options": [
+                { "value": "a", "label": "a. to give information about a course" },
+                { "value": "b", "label": "b. to introduce themselves to other people" },
+                { "value": "c", "label": "c. to review a cooking course" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. to introduce themselves to other people",
+              "hintVi": "Đọc câu đề bài đầu diễn đàn: 'Please introduce yourself to the group...'",
+              "explanationVi": "Tiêu đề diễn đàn yêu cầu học viên tự giới thiệu bản thân với nhóm ('Please introduce yourself to the group and tell us why you're doing the course')."
+            }
+          ]
+        },
+        {
+          "id": "u1-read-l2l",
+          "number": "Learning to learn",
+          "title": "Practising skimming outside the classroom",
+          "instructionVi": "Bài tự luyện tập kỹ năng đọc lướt (Students' own answers — không tính điểm tự động).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: READING — Practising skimming outside the classroom",
+            "lines": [
+              "Skimming helps you to understand what a text is about quickly. Outside the classroom, skimming can help you read signs, adverts, menus, emails and other texts quickly. You can practise skimming at home with this technique:",
+              "• Find three different texts (e.g. a book, a news article, a website, an advert, a text message). These can be in your language or in English.",
+              "• Now read the texts quickly to understand the main idea. Make notes about the main idea.",
+              "• Read the texts again more slowly and check your answers."
+            ]
+          },
+          "prompts": [
+            { "id": "u1-read-l2l-p1", "label": "1. Which text was easy to skim?" },
+            { "id": "u1-read-l2l-p2", "label": "2. Which text was difficult?" },
+            { "id": "u1-read-l2l-p3", "label": "3. What helped you to skim?" }
+          ],
+          "checklist": [
+            "Đã chọn thử 3 loại văn bản khác nhau (tin nhắn, quảng cáo, bài báo...).",
+            "Đã ghi chú ý chính sau lượt đọc nhanh đầu tiên.",
+            "Đã nhận diện các yếu tố giúp đọc lướt nhanh (tiêu đề, từ khóa, câu đầu đoạn)."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Notes (Students' own answers)",
+            "text": "1. The advert / text message was easy to skim because it was short and had clear headings.\n2. The news article was more difficult because it had longer paragraphs and unfamiliar words.\n3. Looking at titles, pictures, numbers, and the first sentence of each paragraph helped me skim quickly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u1-grammar-adverbs",
+      "title": "Grammar: Adverbs of frequency",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u1-gram1-ex1",
+          "number": "1",
+          "title": "Rewrite the sentences using the adverbs.",
+          "instructionVi": "Viết lại câu hoàn chỉnh có chèn trạng từ/cụm chỉ tần suất trong ngoặc vào đúng vị trí. Bấm 'Chèn câu gốc' để sửa nhanh.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u1-gram1-ex1-q1",
+              "num": "1",
+              "prompt": "I get up at 6 a.m.",
+              "keyword": "every morning",
+              "prefillText": "I get up at 6 a.m.",
+              "ttsText": "I get up at 6 a.m. every morning.",
+              "acceptedAnswers": [
+                "I get up at 6 a.m. every morning.",
+                "Every morning, I get up at 6 a.m.",
+                "Every morning I get up at 6 a.m.",
+                "I get up at 6 am every morning.",
+                "Every morning, I get up at 6 am."
+              ],
+              "displayAnswer": "I get up at 6 a.m. every morning. / Every morning, I get up at 6 a.m.",
+              "hintVi": "Cụm 'every morning' có thể đặt ở cuối câu hoặc đầu câu (kèm dấu phẩy).",
+              "explanationVi": "Cụm chỉ tần suất dài như 'every morning' đứng cuối câu hoặc đầu câu: 'I get up at 6 a.m. every morning.' / 'Every morning, I get up at 6 a.m.'"
+            },
+            {
+              "id": "u1-gram1-ex1-q2",
+              "num": "2",
+              "prompt": "It's easy for me to make new friends.",
+              "keyword": "usually",
+              "prefillText": "It's easy for me to make new friends.",
+              "ttsText": "It's usually easy for me to make new friends.",
+              "acceptedAnswers": [
+                "It's usually easy for me to make new friends.",
+                "It is usually easy for me to make new friends.",
+                "Usually, it's easy for me to make new friends.",
+                "Usually it's easy for me to make new friends.",
+                "Usually, it is easy for me to make new friends."
+              ],
+              "displayAnswer": "It's usually easy for me to make new friends. / Usually, it's easy for me to make new friends.",
+              "hintVi": "Trạng từ 'usually' đứng SAU động từ 'to be' ('s / is) hoặc đứng đầu câu.",
+              "explanationVi": "Trạng từ tần suất đứng sau động từ to be ('It's usually easy...') hoặc đầu câu ('Usually, it's easy...')."
+            },
+            {
+              "id": "u1-gram1-ex1-q3",
+              "num": "3",
+              "prompt": "Kevin goes to his chess club.",
+              "keyword": "once a week",
+              "prefillText": "Kevin goes to his chess club.",
+              "ttsText": "Kevin goes to his chess club once a week.",
+              "acceptedAnswers": [
+                "Kevin goes to his chess club once a week.",
+                "Once a week, Kevin goes to his chess club.",
+                "Once a week Kevin goes to his chess club."
+              ],
+              "displayAnswer": "Kevin goes to his chess club once a week. / Once a week, Kevin goes to his chess club.",
+              "hintVi": "'once a week' là cụm chỉ tần suất nên đặt ở cuối câu hoặc đầu câu.",
+              "explanationVi": "'once a week' đặt ở cuối câu hoặc đầu câu có dấu phẩy."
+            },
+            {
+              "id": "u1-gram1-ex1-q4",
+              "num": "4",
+              "prompt": "Lena goes to the gym.",
+              "keyword": "a lot",
+              "prefillText": "Lena goes to the gym.",
+              "ttsText": "Lena goes to the gym a lot.",
+              "acceptedAnswers": ["Lena goes to the gym a lot."],
+              "displayAnswer": "Lena goes to the gym a lot.",
+              "hintVi": "Cụm 'a lot' đứng ở cuối câu.",
+              "explanationVi": "'a lot' khi chỉ mức độ thường xuyên luôn đứng ở cuối mệnh đề: 'Lena goes to the gym a lot.'"
+            },
+            {
+              "id": "u1-gram1-ex1-q5",
+              "num": "5",
+              "prompt": "I forget to do my homework.",
+              "keyword": "rarely",
+              "prefillText": "I forget to do my homework.",
+              "ttsText": "I rarely forget to do my homework.",
+              "acceptedAnswers": ["I rarely forget to do my homework."],
+              "displayAnswer": "I rarely forget to do my homework.",
+              "hintVi": "'rarely' đứng TRƯỚC động từ thường 'forget'.",
+              "explanationVi": "Trạng từ tần suất 'rarely' đứng ngay trước động từ thường: 'I rarely forget to do my homework.'"
+            },
+            {
+              "id": "u1-gram1-ex1-q6",
+              "num": "6",
+              "prompt": "They are pleased to see me.",
+              "keyword": "always",
+              "prefillText": "They are pleased to see me.",
+              "ttsText": "They are always pleased to see me.",
+              "acceptedAnswers": [
+                "They are always pleased to see me.",
+                "They're always pleased to see me."
+              ],
+              "displayAnswer": "They are always pleased to see me.",
+              "hintVi": "'always' đứng SAU động từ to be 'are'.",
+              "explanationVi": "'always' đứng sau động từ to be ('are'): 'They are always pleased to see me.'"
+            }
+          ]
+        },
+        {
+          "id": "u1-gram1-ex2",
+          "number": "2",
+          "title": "Bibi does the same activities every week. Look at her schedule. Complete the sentences with these words.",
+          "instructionVi": "Quan sát bảng lịch trình từ thứ Hai đến thứ Sáu của Bibi và điền từ/cụm từ chỉ tần suất phù hợp từ hộp gợi ý.",
+          "type": "inline-cloze",
+          "wordBank": ["always", "never", "once a week", "several times a week", "twice a week"],
+          "contextTable": {
+            "caption": "Bibi's Weekly Schedule (Mon – Fri)",
+            "headers": ["Activity", "Mon", "Tues", "Wed", "Thurs", "Fri"],
+            "rows": [
+              ["get up early", "✓", "✓", "✓", "✓", "✓"],
+              ["go to the gym", "✓", "✓", "✓", "", ""],
+              ["see friends", "", "✓", "✓", "✓", "✓"],
+              ["study English", "✓", "", "", "", ""],
+              ["clean the house", "", "", "✓", "", "✓"]
+            ]
+          },
+          "paragraphs": [
+            { "template": "1. Bibi {{u1-gram1-ex2-q1}} gets up early during the week." },
+            { "template": "2. She {{u1-gram1-ex2-q2}} goes to the gym on Thursdays." },
+            { "template": "3. She cleans the house {{u1-gram1-ex2-q3}}." },
+            { "template": "4. She studies English {{u1-gram1-ex2-q4}}." },
+            { "template": "5. She sees friends {{u1-gram1-ex2-q5}}." }
+          ],
+          "questions": [
+            {
+              "id": "u1-gram1-ex2-q1",
+              "num": "1",
+              "examPrompt": "[Bibi's schedule: get up early = Mon ✓, Tues ✓, Wed ✓, Thurs ✓, Fri ✓] Bibi ________ gets up early during the week.",
+              "acceptedAnswers": ["always"],
+              "displayAnswer": "always",
+              "hintVi": "Bibi dậy sớm cả 5/5 ngày trong tuần.",
+              "explanationVi": "Tất cả các ngày từ thứ Hai đến thứ Sáu đều có dấu ✓ ở dòng 'get up early' → always."
+            },
+            {
+              "id": "u1-gram1-ex2-q2",
+              "num": "2",
+              "examPrompt": "[Bibi's schedule: go to the gym = Mon ✓, Tues ✓, Wed ✓, Thurs (trống), Fri (trống)] She ________ goes to the gym on Thursdays.",
+              "acceptedAnswers": ["never"],
+              "displayAnswer": "never",
+              "hintVi": "Chú ý câu hỏi chỉ hỏi riêng ngày thứ Năm ('on Thursdays')!",
+              "explanationVi": "Ở cột Thurs của dòng 'go to the gym' không có dấu ✓ nào → vào các ngày thứ Năm cô ấy không bao giờ đi tập (never)."
+            },
+            {
+              "id": "u1-gram1-ex2-q3",
+              "num": "3",
+              "examPrompt": "[Bibi's schedule: clean the house = Wed ✓, Fri ✓] She cleans the house ________.",
+              "acceptedAnswers": ["twice a week"],
+              "displayAnswer": "twice a week",
+              "hintVi": "Đếm số dấu ✓ ở dòng 'clean the house' (Wed và Fri).",
+              "explanationVi": "Dòng 'clean the house' có 2 dấu ✓ (thứ Tư và thứ Sáu) → twice a week (2 lần một tuần)."
+            },
+            {
+              "id": "u1-gram1-ex2-q4",
+              "num": "4",
+              "examPrompt": "[Bibi's schedule: study English = Mon ✓ only] She studies English ________.",
+              "acceptedAnswers": ["once a week"],
+              "displayAnswer": "once a week",
+              "hintVi": "Dòng 'study English' chỉ có duy nhất 1 dấu ✓ vào thứ Hai.",
+              "explanationVi": "Bibi chỉ học tiếng Anh vào thứ Hai (1 lần/tuần) → once a week."
+            },
+            {
+              "id": "u1-gram1-ex2-q5",
+              "num": "5",
+              "examPrompt": "[Bibi's schedule: see friends = Tues ✓, Wed ✓, Thurs ✓, Fri ✓] She sees friends ________.",
+              "acceptedAnswers": ["several times a week"],
+              "displayAnswer": "several times a week",
+              "hintVi": "Cô ấy gặp bạn 4 ngày trong tuần (Tues, Wed, Thurs, Fri).",
+              "explanationVi": "4 lần trong tuần tương ứng với 'several times a week' (vài lần một tuần)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1-listening",
+      "title": "Listening: What makes people feel good",
+      "skill": "Listening",
+      "requiresAudio": true,
+      "audioNote": "Audio 1.1 — Bạn có thể bấm nút 🔊 Đọc mẫu (TTS) để nghe câu/ngữ cảnh tham khảo hoặc tắt phần Listening khi thi.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u1-list-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 1.1: Match the topics with the person who talks about them.",
+          "instructionVi": "[Cần Audio / Tham khảo] Nối mỗi người (1–5) với chủ đề giúp họ cảm thấy vui vẻ. Có thể bấm 🔊 để nghe câu tham khảo của từng người.",
+          "type": "matching",
+          "pool": [
+            { "value": "dancing", "label": "dancing" },
+            { "value": "exercise", "label": "exercise" },
+            { "value": "friends", "label": "friends" },
+            { "value": "looking good", "label": "looking good" },
+            { "value": "making things", "label": "making things" }
+          ],
+          "questions": [
+            {
+              "id": "u1-list-ex1-q1",
+              "num": "1",
+              "prompt": "Ally",
+              "ttsText": "Ally says: Dancing to my favourite song makes me feel brilliant.",
+              "acceptedAnswers": ["dancing"],
+              "displayAnswer": "dancing",
+              "hintVi": "Ally nói về việc nhảy theo bài hát yêu thích.",
+              "explanationVi": "Theo Audio 1.1 & Answer Key: 1 Ally — dancing."
+            },
+            {
+              "id": "u1-list-ex1-q2",
+              "num": "2",
+              "prompt": "Manuel",
+              "ttsText": "Manuel says: This party is in a nice restaurant, so the right shirt is important.",
+              "acceptedAnswers": ["looking good"],
+              "displayAnswer": "looking good",
+              "hintVi": "Manuel chú trọng chọn chiếc áo sơ mi phù hợp khi đi dự tiệc.",
+              "explanationVi": "Theo Audio 1.1 & Answer Key: 2 Manuel — looking good."
+            },
+            {
+              "id": "u1-list-ex1-q3",
+              "num": "3",
+              "prompt": "Viktor",
+              "ttsText": "Viktor says: I always feel absolutely amazing after a really good basketball game.",
+              "acceptedAnswers": ["exercise"],
+              "displayAnswer": "exercise",
+              "hintVi": "Viktor cảm thấy tuyệt vời sau một trận bóng rổ hay.",
+              "explanationVi": "Theo Audio 1.1 & Answer Key: 3 Viktor — exercise."
+            },
+            {
+              "id": "u1-list-ex1-q4",
+              "num": "4",
+              "prompt": "Lin",
+              "ttsText": "Lin says: I'm happiest when I'm with my friends. I'm always in a good mood when I'm with them.",
+              "acceptedAnswers": ["friends"],
+              "displayAnswer": "friends",
+              "hintVi": "Lin hạnh phúc nhất khi ở bên bạn bè.",
+              "explanationVi": "Theo Audio 1.1 & Answer Key: 4 Lin — friends."
+            },
+            {
+              "id": "u1-list-ex1-q5",
+              "num": "5",
+              "prompt": "Erica",
+              "ttsText": "Erica says: I love drawing and painting because it relaxes me.",
+              "acceptedAnswers": ["making things"],
+              "displayAnswer": "making things",
+              "hintVi": "Erica thích vẽ tranh và tô màu (sáng tạo/làm đồ thủ công nghệ thuật).",
+              "explanationVi": "Theo Audio 1.1 & Answer Key: 5 Erica — making things."
+            }
+          ]
+        },
+        {
+          "id": "u1-list-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio 1.1: Listen again. Complete the sentences.",
+          "instructionVi": "[Cần Audio / Tham khảo] Bấm 🔊 bên cạnh từng câu để nghe giọng đọc mẫu (TTS) và điền từ còn thiếu.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u1-list-ex2-q1",
+              "num": "1",
+              "prompt": "Dancing to my favourite song makes me feel ________.",
+              "ttsText": "Dancing to my favourite song makes me feel brilliant.",
+              "acceptedAnswers": ["brilliant"],
+              "displayAnswer": "brilliant",
+              "hintVi": "Tính từ bắt đầu bằng chữ 'b' nghĩa là tuyệt vời.",
+              "explanationVi": "Đáp án Audio 1.1: 'Dancing to my favourite song makes me feel brilliant.'"
+            },
+            {
+              "id": "u1-list-ex2-q2",
+              "num": "2",
+              "prompt": "This party is in a nice restaurant, so the right shirt is ________.",
+              "ttsText": "This party is in a nice restaurant, so the right shirt is important.",
+              "acceptedAnswers": ["important"],
+              "displayAnswer": "important",
+              "hintVi": "Tính từ nghĩa là 'quan trọng' (9 chữ cái).",
+              "explanationVi": "Đáp án Audio 1.1: '...so the right shirt is important.'"
+            },
+            {
+              "id": "u1-list-ex2-q3",
+              "num": "3",
+              "prompt": "I always feel absolutely ________ after a really good basketball game.",
+              "ttsText": "I always feel absolutely amazing after a really good basketball game.",
+              "acceptedAnswers": ["amazing"],
+              "displayAnswer": "amazing",
+              "hintVi": "Tính từ mạnh đi sau 'absolutely', bắt đầu bằng 'a'.",
+              "explanationVi": "Đáp án Audio 1.1: 'I always feel absolutely amazing after a really good basketball game.'"
+            },
+            {
+              "id": "u1-list-ex2-q4",
+              "num": "4",
+              "prompt": "I'm happiest when I'm with my friends. I'm always in a ________ mood when I'm with them.",
+              "ttsText": "I'm happiest when I'm with my friends. I'm always in a good mood when I'm with them.",
+              "acceptedAnswers": ["good"],
+              "displayAnswer": "good",
+              "hintVi": "Cụm cố định: 'in a ___ mood' (tâm trạng tốt).",
+              "explanationVi": "Cụm từ 'in a good mood' = có tâm trạng vui vẻ, thoải mái."
+            },
+            {
+              "id": "u1-list-ex2-q5",
+              "num": "5",
+              "prompt": "I love drawing and painting because it ________ me.",
+              "ttsText": "I love drawing and painting because it relaxes me.",
+              "acceptedAnswers": ["relaxes"],
+              "displayAnswer": "relaxes",
+              "hintVi": "Động từ 'relax' chia ngôi thứ ba số ít theo chủ ngữ 'it'.",
+              "explanationVi": "Chủ ngữ 'it' ở thì hiện tại đơn → động từ 'relax' thêm '-es' thành 'relaxes'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1-grammar-present",
+      "title": "Grammar: Present simple and present continuous",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u1-gram2-ex1",
+          "number": "1",
+          "title": "Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn thì Hiện tại đơn (thói quen/trạng thái) hoặc Hiện tại tiếp diễn (đang diễn ra tạm thời).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u1-gram2-ex1-q1",
+              "num": "1",
+              "prompt": "<em>I rarely drink</em> / <em>I'm rarely drinking</em> coffee in the morning.",
+              "ttsText": "I rarely drink coffee in the morning.",
+              "options": [
+                { "value": "I rarely drink", "label": "I rarely drink" },
+                { "value": "I'm rarely drinking", "label": "I'm rarely drinking" }
+              ],
+              "acceptedAnswers": ["I rarely drink"],
+              "displayAnswer": "I rarely drink",
+              "hintVi": "Có trạng từ tần suất 'rarely' và 'in the morning' chỉ thói quen hàng ngày.",
+              "explanationVi": "Thói quen lặp lại với trạng từ tần suất 'rarely' dùng Hiện tại đơn: 'I rarely drink'."
+            },
+            {
+              "id": "u1-gram2-ex1-q2",
+              "num": "2",
+              "prompt": "<em>Are you usually feeling</em> / <em>Do you usually feel</em> confident?",
+              "ttsText": "Do you usually feel confident?",
+              "options": [
+                { "value": "Are you usually feeling", "label": "Are you usually feeling" },
+                { "value": "Do you usually feel", "label": "Do you usually feel" }
+              ],
+              "acceptedAnswers": ["Do you usually feel"],
+              "displayAnswer": "Do you usually feel",
+              "hintVi": "Chú ý trạng từ tần suất 'usually' hỏi về trạng thái thường xuyên.",
+              "explanationVi": "Câu hỏi về cảm giác thường ngày có 'usually' dùng Hiện tại đơn: 'Do you usually feel confident?'"
+            },
+            {
+              "id": "u1-gram2-ex1-q3",
+              "num": "3",
+              "prompt": "Rekha<em>'s enjoying</em> / <em>enjoys</em> her holiday in Honduras at the moment.",
+              "ttsText": "Rekha's enjoying her holiday in Honduras at the moment.",
+              "options": [
+                { "value": "'s enjoying", "label": "Rekha's enjoying ('s enjoying)" },
+                { "value": "enjoys", "label": "Rekha enjoys (enjoys)" }
+              ],
+              "acceptedAnswers": ["'s enjoying", "Rekha's enjoying"],
+              "displayAnswer": "'s enjoying",
+              "hintVi": "Dấu hiệu thời gian ở cuối câu: 'at the moment'.",
+              "explanationVi": "'at the moment' chỉ hành động tạm thời đang diễn ra trong kỳ nghỉ → Hiện tại tiếp diễn ('s enjoying)."
+            },
+            {
+              "id": "u1-gram2-ex1-q4",
+              "num": "4",
+              "prompt": "Manoj <em>goes</em> / <em>is going</em> to the gym four or five times a week.",
+              "ttsText": "Manoj goes to the gym four or five times a week.",
+              "options": [
+                { "value": "goes", "label": "goes" },
+                { "value": "is going", "label": "is going" }
+              ],
+              "acceptedAnswers": ["goes"],
+              "displayAnswer": "goes",
+              "hintVi": "'four or five times a week' chỉ tần suất thường xuyên.",
+              "explanationVi": "Cụm tần suất 'four or five times a week' → Hiện tại đơn ngôi thứ 3 số ít: 'goes'."
+            },
+            {
+              "id": "u1-gram2-ex1-q5",
+              "num": "5",
+              "prompt": "What time <em>do Cass and Rahki usually leave</em> / <em>are Cass and Rahki usually leaving</em> the house?",
+              "ttsText": "What time do Cass and Rahki usually leave the house?",
+              "options": [
+                { "value": "do Cass and Rahki usually leave", "label": "do Cass and Rahki usually leave" },
+                { "value": "are Cass and Rahki usually leaving", "label": "are Cass and Rahki usually leaving" }
+              ],
+              "acceptedAnswers": ["do Cass and Rahki usually leave"],
+              "displayAnswer": "do Cass and Rahki usually leave",
+              "hintVi": "'usually' chỉ lịch trình hàng ngày của hai người.",
+              "explanationVi": "Hỏi về thói quen thường ngày với 'usually' dùng trợ động từ 'do' ở Hiện tại đơn."
+            },
+            {
+              "id": "u1-gram2-ex1-q6",
+              "num": "6",
+              "prompt": "<em>I'm not joking</em> / <em>I don't joke</em>. Look out the window. It's really snowing!",
+              "ttsText": "I'm not joking. Look out the window. It's really snowing!",
+              "options": [
+                { "value": "I'm not joking", "label": "I'm not joking" },
+                { "value": "I don't joke", "label": "I don't joke" }
+              ],
+              "acceptedAnswers": ["I'm not joking"],
+              "displayAnswer": "I'm not joking",
+              "hintVi": "Người nói đang nói ngay tại thời điểm nhìn ra cửa sổ thấy tuyết rơi.",
+              "explanationVi": "Hành động đang diễn ra ngay lúc nói ('Look out the window. It's really snowing!') → 'I'm not joking'."
+            }
+          ]
+        },
+        {
+          "id": "u1-gram2-ex2",
+          "number": "2",
+          "title": "Put the words in the correct order to make sentences or questions in the present simple or continuous.",
+          "instructionVi": "Bấm chọn từng từ/cụm từ để ghép thành câu hoặc câu hỏi đúng thứ tự. Bấm vào từ đã chọn để trả lại.",
+          "type": "ordering",
+          "variant": "words",
+          "questions": [
+            {
+              "id": "u1-gram2-ex2-q1",
+              "num": "1",
+              "tokens": ["living in", "Santiago", "We", "are", "moment", "the", "at"],
+              "endPunctuation": ".",
+              "ttsText": "We are living in Santiago at the moment.",
+              "acceptedAnswers": [
+                "We are living in Santiago at the moment.",
+                "At the moment we are living in Santiago.",
+                "At the moment, we are living in Santiago."
+              ],
+              "displayAnswer": "We are living in Santiago at the moment.",
+              "hintVi": "Cấu trúc: S + are + V-ing + nơi chốn + at the moment.",
+              "explanationVi": "'at the moment' đi với Hiện tại tiếp diễn: 'We are living in Santiago at the moment.'"
+            },
+            {
+              "id": "u1-gram2-ex2-q2",
+              "num": "2",
+              "tokens": ["How often", "go", "do", "you", "beach", "the", "to", "?"],
+              "ttsText": "How often do you go to the beach?",
+              "acceptedAnswers": ["How often do you go to the beach?"],
+              "displayAnswer": "How often do you go to the beach?",
+              "hintVi": "Câu hỏi tần suất: How often + do + S + V + to the beach?",
+              "explanationVi": "Cấu trúc câu hỏi Hiện tại đơn: 'How often do you go to the beach?'"
+            },
+            {
+              "id": "u1-gram2-ex2-q3",
+              "num": "3",
+              "tokens": ["right", "What", "you", "are", "doing", "now", "?"],
+              "ttsText": "What are you doing right now?",
+              "acceptedAnswers": ["What are you doing right now?"],
+              "displayAnswer": "What are you doing right now?",
+              "hintVi": "Cụm thời gian ở cuối câu hỏi là 'right now?'.",
+              "explanationVi": "Câu hỏi Hiện tại tiếp diễn với 'right now': 'What are you doing right now?'"
+            },
+            {
+              "id": "u1-gram2-ex2-q4",
+              "num": "4",
+              "tokens": ["park", "every", "night", "I", "run", "around", "the", "usually"],
+              "endPunctuation": ".",
+              "ttsText": "I usually run around the park every night.",
+              "acceptedAnswers": [
+                "I usually run around the park every night.",
+                "Every night I usually run around the park."
+              ],
+              "displayAnswer": "I usually run around the park every night.",
+              "hintVi": "Chủ ngữ 'I' + trạng từ 'usually' + động từ 'run around the park' + 'every night'.",
+              "explanationVi": "'usually' đứng trước động từ thường 'run', 'every night' đứng cuối câu."
+            },
+            {
+              "id": "u1-gram2-ex2-q5",
+              "num": "5",
+              "tokens": ["Shh!", "on", "the", "talking", "phone", "I'm"],
+              "endPunctuation": ".",
+              "ttsText": "Shh! I'm talking on the phone.",
+              "acceptedAnswers": [
+                "Shh! I'm talking on the phone.",
+                "Shh! I'm talking on the phone!"
+              ],
+              "displayAnswer": "Shh! I'm talking on the phone.",
+              "hintVi": "Bắt đầu bằng dấu hiệu 'Shh!' rồi đến 'I'm talking...'.",
+              "explanationVi": "'Shh!' báo hiệu hành động đang diễn ra ngay lúc nói: 'Shh! I'm talking on the phone.'"
+            },
+            {
+              "id": "u1-gram2-ex2-q6",
+              "num": "6",
+              "tokens": ["takeaway", "order", "food", "a", "week", "We", "twice", "once", "or"],
+              "endPunctuation": ".",
+              "ttsText": "We order takeaway food once or twice a week.",
+              "acceptedAnswers": [
+                "We order takeaway food once or twice a week.",
+                "Once or twice a week, we order takeaway food.",
+                "Once or twice a week we order takeaway food."
+              ],
+              "displayAnswer": "We order takeaway food once or twice a week. / Once or twice a week, we order takeaway food.",
+              "hintVi": "Cụm danh từ là 'takeaway food' và cụm tần suất là 'once or twice a week'.",
+              "explanationVi": "Cả hai cách đặt 'once or twice a week' ở cuối câu hoặc đầu câu đều đúng chuẩn Answer Key."
+            }
+          ]
+        },
+        {
+          "id": "u1-gram2-ex3",
+          "number": "3",
+          "title": "Complete the conversation with the present simple or continuous form of the verbs.",
+          "instructionVi": "Chia động từ trong ngoặc ở thì Hiện tại đơn hoặc Hiện tại tiếp diễn (chấp nhận cả dạng đầy đủ và viết tắt).",
+          "type": "inline-cloze",
+          "paragraphs": [
+            { "speaker": "A", "template": "Let's go! We {{u1-gram2-ex3-q1}} (be) late! Why {{u1-gram2-ex3-q2}} (you / wear) those?" },
+            { "speaker": "B", "template": "Oh! These? They {{u1-gram2-ex3-q3}} (be) my favourite trainers." },
+            { "speaker": "A", "template": "They {{u1-gram2-ex3-q4}} (not look) great for hiking! I {{u1-gram2-ex3-q5}} (wear) hiking boots." },
+            { "speaker": "B", "template": "I {{u1-gram2-ex3-q6}} (not have) hiking boots. {{u1-gram2-ex3-q7}} (you / think) I need them?" },
+            { "speaker": "A", "template": "Yes, I do! It {{u1-gram2-ex3-q8}} (be) dangerous to go hiking in trainers. What size {{u1-gram2-ex3-q9}} (be) you?" },
+            { "speaker": "B", "template": "I usually {{u1-gram2-ex3-q10}} (wear) a size 7." },
+            { "speaker": "A", "template": "Perfect! Put these on, then let's go! Joe {{u1-gram2-ex3-q11}} (wait) for us." },
+            { "speaker": "B", "template": "Oh look! He's outside! And he {{u1-gram2-ex3-q12}} (not wear) boots!" }
+          ],
+          "questions": [
+            {
+              "id": "u1-gram2-ex3-q1",
+              "num": "1",
+              "verbHint": "be",
+              "examPrompt": "A: Let's go! We ________ (be) late!",
+              "acceptedAnswers": ["are", "'re"],
+              "displayAnswer": "are / 're",
+              "hintVi": "Động từ 'to be' đi với chủ ngữ 'We' ở hiện tại.",
+              "explanationVi": "We + are (hoặc viết tắt 're)."
+            },
+            {
+              "id": "u1-gram2-ex3-q2",
+              "num": "2",
+              "verbHint": "you / wear",
+              "examPrompt": "A: Let's go! We're late! Why ________ (you / wear) those?",
+              "acceptedAnswers": ["are you wearing"],
+              "displayAnswer": "are you wearing",
+              "hintVi": "Hỏi về thứ người đối diện đang mặc ngay lúc này.",
+              "explanationVi": "Câu hỏi Hiện tại tiếp diễn về trang phục đang mặc lúc nói: 'Why are you wearing those?'"
+            },
+            {
+              "id": "u1-gram2-ex3-q3",
+              "num": "3",
+              "verbHint": "be",
+              "examPrompt": "B: Oh! These? They ________ (be) my favourite trainers.",
+              "acceptedAnswers": ["are", "'re"],
+              "displayAnswer": "are / 're",
+              "hintVi": "Động từ 'be' chia theo 'They'.",
+              "explanationVi": "They + are / 're (sự thật ở hiện tại)."
+            },
+            {
+              "id": "u1-gram2-ex3-q4",
+              "num": "4",
+              "verbHint": "not look",
+              "examPrompt": "A: They ________ (not look) great for hiking!",
+              "acceptedAnswers": ["don't look", "do not look"],
+              "displayAnswer": "don't look / do not look",
+              "hintVi": "Động từ chỉ trạng thái/vẻ bề ngoài 'look' dùng ở Hiện tại đơn.",
+              "explanationVi": "'look' mang nghĩa 'trông có vẻ' là stative verb → dùng Hiện tại đơn phủ định: 'don't look' / 'do not look'."
+            },
+            {
+              "id": "u1-gram2-ex3-q5",
+              "num": "5",
+              "verbHint": "wear",
+              "examPrompt": "A: They don't look great for hiking! I ________ (wear) hiking boots.",
+              "acceptedAnswers": ["'m wearing", "am wearing"],
+              "displayAnswer": "'m wearing / am wearing",
+              "hintVi": "Người A đang mang giày leo núi ngay lúc này.",
+              "explanationVi": "Diễn tả trang phục đang mặc tại thời điểm nói: I'm wearing / am wearing."
+            },
+            {
+              "id": "u1-gram2-ex3-q6",
+              "num": "6",
+              "verbHint": "not have",
+              "examPrompt": "B: I ________ (not have) hiking boots.",
+              "acceptedAnswers": ["don't have", "do not have"],
+              "displayAnswer": "don't have / do not have",
+              "hintVi": "'have' mang nghĩa sở hữu không chia tiếp diễn.",
+              "explanationVi": "'have' chỉ sự sở hữu là stative verb → dùng Hiện tại đơn: 'don't have' / 'do not have'."
+            },
+            {
+              "id": "u1-gram2-ex3-q7",
+              "num": "7",
+              "verbHint": "you / think",
+              "examPrompt": "B: I don't have hiking boots. ________ (you / think) I need them?",
+              "acceptedAnswers": ["Do you think"],
+              "displayAnswer": "Do you think",
+              "hintVi": "'think' mang nghĩa nêu quan điểm/ý kiến dùng Hiện tại đơn.",
+              "explanationVi": "Hỏi ý kiến ('think' = believe) luôn dùng Hiện tại đơn: 'Do you think'."
+            },
+            {
+              "id": "u1-gram2-ex3-q8",
+              "num": "8",
+              "verbHint": "be",
+              "examPrompt": "A: Yes, I do! It ________ (be) dangerous to go hiking in trainers.",
+              "acceptedAnswers": ["is", "'s"],
+              "displayAnswer": "is / 's",
+              "hintVi": "Chủ ngữ 'It' + to be ở hiện tại.",
+              "explanationVi": "It + is / 's (nhận định sự thật hiển nhiên)."
+            },
+            {
+              "id": "u1-gram2-ex3-q9",
+              "num": "9",
+              "verbHint": "be",
+              "examPrompt": "A: What size ________ (be) you?",
+              "acceptedAnswers": ["are"],
+              "displayAnswer": "are",
+              "hintVi": "Câu hỏi cỡ giày với chủ ngữ 'you'.",
+              "explanationVi": "What size are you? (cỡ giày cố định ở hiện tại)."
+            },
+            {
+              "id": "u1-gram2-ex3-q10",
+              "num": "10",
+              "verbHint": "wear",
+              "examPrompt": "B: I usually ________ (wear) a size 7.",
+              "acceptedAnswers": ["wear"],
+              "displayAnswer": "wear",
+              "hintVi": "Có trạng từ tần suất 'usually'.",
+              "explanationVi": "Có 'usually' + chủ ngữ 'I' → dùng Hiện tại đơn nguyên mẫu 'wear'."
+            },
+            {
+              "id": "u1-gram2-ex3-q11",
+              "num": "11",
+              "verbHint": "wait",
+              "examPrompt": "A: Perfect! Put these on, then let's go! Joe ________ (wait) for us.",
+              "acceptedAnswers": ["'s waiting", "is waiting"],
+              "displayAnswer": "'s waiting / is waiting",
+              "hintVi": "Joe đang đứng đợi họ ngay lúc này bên ngoài.",
+              "explanationVi": "Hành động đang diễn ra ngay lúc nói ('let's go!') → Joe's waiting / is waiting."
+            },
+            {
+              "id": "u1-gram2-ex3-q12",
+              "num": "12",
+              "verbHint": "not wear",
+              "examPrompt": "B: Oh look! He's outside! And he ________ (not wear) boots!",
+              "acceptedAnswers": ["isn't wearing", "is not wearing"],
+              "displayAnswer": "isn't wearing / is not wearing",
+              "hintVi": "'Oh look!' báo hiệu điều đang nhìn thấy ngay lúc nói.",
+              "explanationVi": "Dấu hiệu 'Oh look!' → Hiện tại tiếp diễn phủ định: 'isn't wearing' / 'is not wearing'."
+            }
+          ]
+        },
+        {
+          "id": "u1-gram2-l2l",
+          "number": "Learning to learn",
+          "title": "Understanding tenses",
+          "instructionVi": "Tự ghi chú và ôn tập cách phân biệt thì Hiện tại đơn & Hiện tại tiếp diễn (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: GRAMMAR — Understanding tenses",
+            "lines": [
+              "When you learn a new tense, it can help to take notes on:",
+              "• how to make the tense (e.g. present continuous = is/are + verb-ing).",
+              "• rules for when to use the tense (e.g. present continuous = for temporary actions).",
+              "• time phrases (e.g. present continuous = now, right now, at the moment).",
+              "• examples (e.g. present continuous = I'm watching TV at the moment.)."
+            ]
+          },
+          "prompts": [
+            { "id": "u1-gram2-l2l-p1", "label": "1. What was difficult or easy for you about this technique?" },
+            { "id": "u1-gram2-l2l-p2", "label": "2. How useful was the technique? Do you think you will use it again?" }
+          ],
+          "checklist": [
+            "Đã tóm tắt công thức Hiện tại đơn (S + V/Vs-es) và Hiện tại tiếp diễn (S + am/is/are + V-ing).",
+            "Đã liệt kê các dấu hiệu thời gian đặc trưng của từng thì.",
+            "Đã tự viết ít nhất 1 câu ví dụ cho mỗi thì."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Notes (Students' own answers)",
+            "text": "1. Listing time phrases (always, usually vs. right now, at the moment) was easy and helped me spot the difference fast. Remembering stative verbs (know, have, look, think) was a bit harder.\n2. Very useful! Putting rules and examples side-by-side makes revision before tests much faster."
+          }
+        }
+      ]
+    }
+  ]
+}

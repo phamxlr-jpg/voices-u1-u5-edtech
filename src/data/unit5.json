@@ -1,0 +1,1021 @@
+{
+  "id": "unit5",
+  "code": "Unit 5",
+  "title": "Home and away",
+  "subtitle": "Reading • Zero & First conditionals • Contractions • Extreme adjectives",
+  "sections": [
+    {
+      "id": "u5-reading",
+      "title": "Reading: Emails between Kaz and Jenny",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "New Messages — Kaz & Jenny",
+        "ttsText": "Email 1 from Kaz: Hi Jenny, How are you? I miss you! Tell me all your news! It's cold and dark here. I think this is the coldest winter for years. I didn't leave the house all weekend because the weather was so horrendous! But it's OK, staying home is brilliant when it's horrible outside. You know me, I love sitting under a blanket and reading a good book! We got new heaters and windows last year and now the house is really warm, but I still use that blanket you made me. It's so soft and comfortable. It's brilliant. I hope you are doing well and you're not missing home too much! If there's anything you want from here, just let me know. I can post it to you. Lots of love, Kaz. Email 2 from Jenny: Hi Kaz, Thanks for your email. It's great to hear from you. Your house looks lovely and warm. Sorry to hear the weather is dreadful. It's the opposite here. My neighbour says this is the hottest summer in a long time! I need to sleep with the fan on and the window open every night. It's lovely to have fresh air, but it's noisy. Plus, there are lots of insects and they like to bite me! I actually miss the cold weather. I really love my new flat, though. It's beautiful. It has the most incredible view of the park and a big balcony. It's such a great place to live. I'm enjoying my course, but I'm missing home a little. I'd love to see everyone and to have a nice cup of tea! If you want to send me something, you can post me teabags! You know the best ones to buy. The ones here are nice, but nothing is better than green tea! Love, Jenny.",
+        "blocks": [
+          {
+            "author": "Email 1: Kaz → Jenny",
+            "meta": "Winter at home",
+            "text": "Hi Jenny,\nHow are you? I miss you! Tell me all your news! It's cold and dark here. I think this is the coldest winter for years. I didn't leave the house all weekend because the weather was so horrendous!\nBut it's OK – staying home is brilliant when it's horrible outside. You know me, I love sitting under a blanket and reading a good book! We got new heaters and windows last year and now the house is really warm, but I still use that blanket you made me. It's so soft and comfortable. It's brilliant.\nI hope you are doing well and you're not missing home too much! If there's anything you want from here, just let me know. I can post it to you.\nLots of love,\nKaz"
+          },
+          {
+            "author": "Email 2: Jenny → Kaz",
+            "meta": "Summer away in a new flat",
+            "text": "Hi Kaz,\nThanks for your email. It's great to hear from you. Your house looks lovely and warm. Sorry to hear the weather is dreadful. It's the opposite here. My neighbour says this is the hottest summer in a long time!\nI need to sleep with the fan on and the window open every night. It's lovely to have fresh air, but it's noisy. Plus, there are lots of insects and they like to bite me! I actually miss the cold weather.\nI really love my new flat, though. It's beautiful. It has the most incredible view of the park and a big balcony. It's such a great place to live.\nI'm enjoying my course, but I'm missing home a little. I'd love to see everyone and to have a nice cup of tea! If you want to send me something, you can post me teabags! You know the best ones to buy. The ones here are nice, but nothing is better than green tea!\nLove,\nJenny"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "u5-read-ex1",
+          "number": "1",
+          "title": "Read the two emails quickly. Do Jenny and Kaz live in the same country?",
+          "instructionVi": "Đọc lướt hai bức email và chọn câu trả lời đúng.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u5-read-ex1-q1",
+              "num": "1",
+              "prompt": "Do Jenny and Kaz live in the same country?",
+              "options": [
+                { "value": "Yes, they do.", "label": "Yes, they do." },
+                { "value": "No, they don't.", "label": "No, they don't." }
+              ],
+              "acceptedAnswers": ["No, they don't."],
+              "displayAnswer": "No, they don't.",
+              "hintVi": "Nơi Kaz ở đang là mùa đông lạnh nhất, còn nơi Jenny ở lại đang giữa mùa hè nóng bức (khác bán cầu) và Jenny đang nhớ nhà.",
+              "explanationVi": "Theo Answer Key trang 17: 'No, they don't.' (Kaz ở quê nhà đang mùa đông lạnh giá, còn Jenny đang du học ở nước khác giữa mùa hè nóng bức)."
+            }
+          ]
+        },
+        {
+          "id": "u5-read-ex2",
+          "number": "2",
+          "title": "Read the emails again. Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn từ/cụm từ đúng phản ánh thái độ và suy nghĩ của Kaz và Jenny.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u5-read-ex2-q1",
+              "num": "1",
+              "prompt": "Kaz thinks the weather is <em>good</em> / <em>bad</em> where she lives.",
+              "options": [
+                { "value": "good", "label": "good" },
+                { "value": "bad", "label": "bad" }
+              ],
+              "acceptedAnswers": ["bad"],
+              "displayAnswer": "bad",
+              "hintVi": "Kaz mô tả thời tiết là 'horrendous' và 'horrible'.",
+              "explanationVi": "Kaz viết thời tiết lạnh giá và khủng khiếp ('horrendous') → bad."
+            },
+            {
+              "id": "u5-read-ex2-q2",
+              "num": "2",
+              "prompt": "Kaz <em>likes</em> / <em>doesn't like</em> staying home in winter.",
+              "options": [
+                { "value": "likes", "label": "likes" },
+                { "value": "doesn't like", "label": "doesn't like" }
+              ],
+              "acceptedAnswers": ["likes"],
+              "displayAnswer": "likes",
+              "hintVi": "'staying home is brilliant when it's horrible outside.'",
+              "explanationVi": "Kaz thấy ở nhà cuộn chăn đọc sách rất tuyệt ('staying home is brilliant') → likes."
+            },
+            {
+              "id": "u5-read-ex2-q3",
+              "num": "3",
+              "prompt": "Kaz <em>loves</em> / <em>hates</em> her blanket.",
+              "options": [
+                { "value": "loves", "label": "loves" },
+                { "value": "hates", "label": "hates" }
+              ],
+              "acceptedAnswers": ["loves"],
+              "displayAnswer": "loves",
+              "hintVi": "Chiếc chăn Jenny làm tặng rất mềm mại và êm ái.",
+              "explanationVi": "'It's so soft and comfortable. It's brilliant.' → loves."
+            },
+            {
+              "id": "u5-read-ex2-q4",
+              "num": "4",
+              "prompt": "Jenny's neighbour thinks it's <em>a little</em> / <em>very</em> hot.",
+              "options": [
+                { "value": "a little", "label": "a little" },
+                { "value": "very", "label": "very" }
+              ],
+              "acceptedAnswers": ["very"],
+              "displayAnswer": "very",
+              "hintVi": "'this is the hottest summer in a long time!'",
+              "explanationVi": "Mùa hè nóng nhất trong một thời gian dài → very hot."
+            },
+            {
+              "id": "u5-read-ex2-q5",
+              "num": "5",
+              "prompt": "Jenny <em>likes</em> / <em>doesn't like</em> cold weather.",
+              "options": [
+                { "value": "likes", "label": "likes" },
+                { "value": "doesn't like", "label": "doesn't like" }
+              ],
+              "acceptedAnswers": ["likes"],
+              "displayAnswer": "likes",
+              "hintVi": "Xem câu cuối đoạn 2 của Jenny: 'I actually miss...'",
+              "explanationVi": "Jenny viết: 'I actually miss the cold weather.' → likes."
+            },
+            {
+              "id": "u5-read-ex2-q6",
+              "num": "6",
+              "prompt": "Jenny <em>loves</em> / <em>hates</em> the views from her flat.",
+              "options": [
+                { "value": "loves", "label": "loves" },
+                { "value": "hates", "label": "hates" }
+              ],
+              "acceptedAnswers": ["loves"],
+              "displayAnswer": "loves",
+              "hintVi": "'It has the most incredible view of the park'.",
+              "explanationVi": "Tầm nhìn ra công viên đẹp tuyệt vời ('most incredible view') → loves."
+            },
+            {
+              "id": "u5-read-ex2-q7",
+              "num": "7",
+              "prompt": "Jenny thinks green tea is <em>the best tea</em> / <em>OK</em>.",
+              "options": [
+                { "value": "the best tea", "label": "the best tea" },
+                { "value": "OK", "label": "OK" }
+              ],
+              "acceptedAnswers": ["the best tea"],
+              "displayAnswer": "the best tea",
+              "hintVi": "Xem câu cuối cùng trong email của Jenny.",
+              "explanationVi": "Jenny viết: 'nothing is better than green tea!' → the best tea."
+            }
+          ]
+        },
+        {
+          "id": "u5-read-ex3",
+          "number": "3",
+          "title": "Match each answer in Exercise 2 (1–7) with the exact words in the emails that helped you choose it.",
+          "instructionVi": "Đối chiếu từng câu ở Bài 2 (1–7) với câu trích dẫn bằng chứng chính xác trong hai bức email (a–g) theo Answer Key trang 17–18.",
+          "type": "matching",
+          "pool": [
+            { "value": "a", "label": "a. I think this is the coldest winter for years. I didn't leave the house all weekend because the weather was so horrendous!" },
+            { "value": "b", "label": "b. ... staying home is brilliant when it's horrible outside." },
+            { "value": "c", "label": "c. ... I still use that blanket you made me. It's so soft and comfortable. It's brilliant." },
+            { "value": "d", "label": "d. My neighbour says this is the hottest summer in a long time!" },
+            { "value": "e", "label": "e. I actually miss the cold weather." },
+            { "value": "f", "label": "f. It has the most incredible view of the park ..." },
+            { "value": "g", "label": "g. ... but nothing is better than green tea!" }
+          ],
+          "questions": [
+            {
+              "id": "u5-read-ex3-q1",
+              "num": "1",
+              "prompt": "Evidence for Q1 (Kaz thinks the weather is bad):",
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a — I think this is the coldest winter for years... weather was so horrendous!",
+              "hintVi": "Câu mô tả mùa đông lạnh nhất và thời tiết 'horrendous'.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 1 → a."
+            },
+            {
+              "id": "u5-read-ex3-q2",
+              "num": "2",
+              "prompt": "Evidence for Q2 (Kaz likes staying home in winter):",
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b — ... staying home is brilliant when it's horrible outside.",
+              "hintVi": "Câu khen việc ở nhà là 'brilliant'.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 2 → b."
+            },
+            {
+              "id": "u5-read-ex3-q3",
+              "num": "3",
+              "prompt": "Evidence for Q3 (Kaz loves her blanket):",
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c — ... I still use that blanket you made me. It's so soft and comfortable. It's brilliant.",
+              "hintVi": "Câu nói về chiếc chăn mềm mại và dễ chịu.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 3 → c."
+            },
+            {
+              "id": "u5-read-ex3-q4",
+              "num": "4",
+              "prompt": "Evidence for Q4 (Jenny's neighbour thinks it's very hot):",
+              "acceptedAnswers": ["d"],
+              "displayAnswer": "d — My neighbour says this is the hottest summer in a long time!",
+              "hintVi": "Câu trích lời người hàng xóm của Jenny.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 4 → d."
+            },
+            {
+              "id": "u5-read-ex3-q5",
+              "num": "5",
+              "prompt": "Evidence for Q5 (Jenny likes cold weather):",
+              "acceptedAnswers": ["e"],
+              "displayAnswer": "e — I actually miss the cold weather.",
+              "hintVi": "Câu Jenny nói cô nhớ thời tiết lạnh.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 5 → e."
+            },
+            {
+              "id": "u5-read-ex3-q6",
+              "num": "6",
+              "prompt": "Evidence for Q6 (Jenny loves the views from her flat):",
+              "acceptedAnswers": ["f"],
+              "displayAnswer": "f — It has the most incredible view of the park ...",
+              "hintVi": "Câu nói về khung cảnh công viên từ căn hộ.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 6 → f."
+            },
+            {
+              "id": "u5-read-ex3-q7",
+              "num": "7",
+              "prompt": "Evidence for Q7 (Jenny thinks green tea is the best tea):",
+              "acceptedAnswers": ["g"],
+              "displayAnswer": "g — ... but nothing is better than green tea!",
+              "hintVi": "Câu so sánh khẳng định không gì ngon hơn trà xanh.",
+              "explanationVi": "Trích dẫn chuẩn Answer Key câu 7 → g."
+            }
+          ]
+        },
+        {
+          "id": "u5-read-ex4",
+          "number": "4",
+          "title": "Match these words from the emails with their definitions (1–6).",
+          "instructionVi": "Điền từ vựng trong hộp tương ứng với mỗi định nghĩa (lưu ý câu 1 có 2 từ đồng nghĩa trong hộp đều được chấp nhận!).",
+          "type": "inline-cloze",
+          "wordBank": ["balcony", "blanket", "bite", "dreadful", "fan", "heater", "horrendous"],
+          "paragraphs": [
+            { "template": "1. {{u5-read-ex4-q1}}: very bad" },
+            { "template": "2. {{u5-read-ex4-q2}}: an object that people lie under to keep warm" },
+            { "template": "3. {{u5-read-ex4-q3}}: a machine used to heat the air in a room to keep it warm" },
+            { "template": "4. {{u5-read-ex4-q4}}: a machine used to move air around and help a room feel cool" },
+            { "template": "5. {{u5-read-ex4-q5}}: part of a flat where you can sit outside" },
+            { "template": "6. {{u5-read-ex4-q6}}: to make a small hole in the skin" }
+          ],
+          "questions": [
+            {
+              "id": "u5-read-ex4-q1",
+              "num": "1",
+              "examPrompt": "________: very bad (balcony / blanket / bite / dreadful / fan / heater / horrendous)",
+              "acceptedAnswers": [
+                "dreadful",
+                "horrendous",
+                "dreadful, horrendous",
+                "horrendous, dreadful",
+                "dreadful / horrendous",
+                "horrendous / dreadful"
+              ],
+              "displayAnswer": "dreadful, horrendous (chấp nhận 1 trong 2 hoặc cả 2)",
+              "hintVi": "Cả 'dreadful' và 'horrendous' trong bài đều mang nghĩa cực kỳ tồi tệ ('very bad').",
+              "explanationVi": "Theo Answer Key trang 18: 'dreadful, horrendous' đều có nghĩa là 'very bad'."
+            },
+            {
+              "id": "u5-read-ex4-q2",
+              "num": "2",
+              "examPrompt": "________: an object that people lie under to keep warm",
+              "acceptedAnswers": ["blanket"],
+              "displayAnswer": "blanket",
+              "hintVi": "Chiếc chăn đắp cho ấm.",
+              "explanationVi": "blanket = cái chăn/mền."
+            },
+            {
+              "id": "u5-read-ex4-q3",
+              "num": "3",
+              "examPrompt": "________: a machine used to heat the air in a room to keep it warm",
+              "acceptedAnswers": ["heater"],
+              "displayAnswer": "heater",
+              "hintVi": "Máy sưởi làm ấm không khí trong phòng.",
+              "explanationVi": "heater = máy sưởi / lò sưởi."
+            },
+            {
+              "id": "u5-read-ex4-q4",
+              "num": "4",
+              "examPrompt": "________: a machine used to move air around and help a room feel cool",
+              "acceptedAnswers": ["fan"],
+              "displayAnswer": "fan",
+              "hintVi": "Chiếc quạt làm mát phòng.",
+              "explanationVi": "fan = máy quạt."
+            },
+            {
+              "id": "u5-read-ex4-q5",
+              "num": "5",
+              "examPrompt": "________: part of a flat where you can sit outside",
+              "acceptedAnswers": ["balcony"],
+              "displayAnswer": "balcony",
+              "hintVi": "Ban công căn hộ để ngồi hóng mát bên ngoài.",
+              "explanationVi": "balcony = ban công."
+            },
+            {
+              "id": "u5-read-ex4-q6",
+              "num": "6",
+              "examPrompt": "________: to make a small hole in the skin",
+              "acceptedAnswers": ["bite"],
+              "displayAnswer": "bite",
+              "hintVi": "Động từ chỉ việc côn trùng đốt/cắn trên da.",
+              "explanationVi": "bite = cắn / đốt ('insects... like to bite me!')."
+            }
+          ]
+        },
+        {
+          "id": "u5-read-l2l",
+          "number": "Learning to learn",
+          "title": "Using online learner's dictionaries to check new vocabulary",
+          "instructionVi": "Thực hành tra cứu 1 từ mới trong từ điển người học tiếng Anh trực tuyến (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: READING — Learner's dictionaries",
+            "lines": [
+              "Search for one of the words in Exercise 4 in an online learner's dictionary. Listen and repeat the word, then make notes:"
+            ]
+          },
+          "prompts": [
+            { "id": "u5-l2l-r1", "label": "1. Word chosen & What type of word is it (e.g. verb, noun, adjective)?" },
+            { "id": "u5-l2l-r2", "label": "2. What does it mean & Is there an example sentence?" },
+            { "id": "u5-l2l-r3", "label": "3. What synonyms & how many meanings does it have?" }
+          ],
+          "checklist": [
+            "Đã kiểm tra từ loại, phiên âm, câu ví dụ và từ đồng nghĩa của từ đã chọn."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Dictionary Entry (Students' own answers)",
+            "text": "Word: horrendous (/həˈrendəs/)\n1. Type: adjective\n2. Meaning: extremely unpleasant or bad. Example: 'We had horrendous weather on holiday.'\n3. Synonyms: dreadful, awful, terrible. Meanings: 1 main meaning."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u5-grammar-conditionals",
+      "title": "Grammar: Zero & First conditionals",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u5-gram-ex1",
+          "number": "1",
+          "title": "Zero conditionals — Match the beginnings of the sentences (1–6) with the endings (a–f).",
+          "instructionVi": "Nối vế điều kiện/thời gian (1–6) với vế kết quả thường xuyên xảy ra (a–f) của câu điều kiện loại 0.",
+          "type": "matching",
+          "pool": [
+            { "value": "a", "label": "a. we don't open the windows." },
+            { "value": "b", "label": "b. we get a takeaway." },
+            { "value": "c", "label": "c. I tidy up." },
+            { "value": "d", "label": "d. we take the bus." },
+            { "value": "e", "label": "e. I go to the beach." },
+            { "value": "f", "label": "f. they can stay at home." }
+          ],
+          "questions": [
+            {
+              "id": "u5-gram-ex1-q1",
+              "num": "1",
+              "prompt": "If they don't want to come,",
+              "ttsText": "If they don't want to come, they can stay at home.",
+              "acceptedAnswers": ["f"],
+              "displayAnswer": "f — they can stay at home.",
+              "hintVi": "Chủ ngữ 'they' không muốn đi → họ có thể ở nhà.",
+              "explanationVi": "1 → f (they can stay at home)."
+            },
+            {
+              "id": "u5-gram-ex1-q2",
+              "num": "2",
+              "prompt": "If the trains are cancelled,",
+              "ttsText": "If the trains are cancelled, we take the bus.",
+              "acceptedAnswers": ["d"],
+              "displayAnswer": "d — we take the bus.",
+              "hintVi": "Nếu tàu hỏa bị hủy chuyến → đi xe buýt thay thế.",
+              "explanationVi": "2 → d (we take the bus)."
+            },
+            {
+              "id": "u5-gram-ex1-q3",
+              "num": "3",
+              "prompt": "When the weather is good,",
+              "ttsText": "When the weather is good, I go to the beach.",
+              "acceptedAnswers": ["e"],
+              "displayAnswer": "e — I go to the beach.",
+              "hintVi": "Khi thời tiết đẹp → ra bãi biển.",
+              "explanationVi": "3 → e (I go to the beach)."
+            },
+            {
+              "id": "u5-gram-ex1-q4",
+              "num": "4",
+              "prompt": "If we don't cook dinner,",
+              "ttsText": "If we don't cook dinner, we get a takeaway.",
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b — we get a takeaway.",
+              "hintVi": "Nếu không tự nấu bữa tối → mua đồ ăn mang về.",
+              "explanationVi": "4 → b (we get a takeaway)."
+            },
+            {
+              "id": "u5-gram-ex1-q5",
+              "num": "5",
+              "prompt": "When the house is messy,",
+              "ttsText": "When the house is messy, I tidy up.",
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c — I tidy up.",
+              "hintVi": "Khi nhà cửa bừa bộn → dọn dẹp gọn gàng.",
+              "explanationVi": "5 → c (I tidy up)."
+            },
+            {
+              "id": "u5-gram-ex1-q6",
+              "num": "6",
+              "prompt": "If it's noisy outside,",
+              "ttsText": "If it's noisy outside, we don't open the windows.",
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a — we don't open the windows.",
+              "hintVi": "Nếu bên ngoài ồn ào → không mở cửa sổ.",
+              "explanationVi": "6 → a (we don't open the windows)."
+            }
+          ]
+        },
+        {
+          "id": "u5-gram-ex2",
+          "number": "2",
+          "title": "Zero conditionals — Complete the sentences with the correct verb forms.",
+          "instructionVi": "Chia cả hai vế ở thì Hiện tại đơn theo công thức Zero conditional (If/When + Hiện tại đơn, Hiện tại đơn).",
+          "type": "inline-cloze",
+          "paragraphs": [
+            { "template": "1. If he {{u5-gram-ex2-q1a}} (go) for a walk, he {{u5-gram-ex2-q1b}} (be) out all day." },
+            { "template": "2. When she {{u5-gram-ex2-q2a}} (visit) us, we always {{u5-gram-ex2-q2b}} (have) fun." },
+            { "template": "3. We always {{u5-gram-ex2-q3a}} (watch) a film if we {{u5-gram-ex2-q3b}} (be) at home on Saturday night." },
+            { "template": "4. She {{u5-gram-ex2-q4a}} (get) sick when she {{u5-gram-ex2-q4b}} (travel) by car." },
+            { "template": "5. My brother {{u5-gram-ex2-q5a}} (not like) staying inside when it {{u5-gram-ex2-q5b}} (be) sunny." },
+            { "template": "6. When we {{u5-gram-ex2-q6a}} (not have) much money, we {{u5-gram-ex2-q6b}} (not go) on holiday." }
+          ],
+          "questions": [
+            {
+              "id": "u5-gram-ex2-q1a",
+              "num": "1a",
+              "verbHint": "go",
+              "examPrompt": "[Zero conditional] If he ________ (go) for a walk, he is out all day.",
+              "acceptedAnswers": ["goes"],
+              "displayAnswer": "goes",
+              "hintVi": "Hiện tại đơn ngôi thứ 3 số ít 'he'.",
+              "explanationVi": "he + goes."
+            },
+            {
+              "id": "u5-gram-ex2-q1b",
+              "num": "1b",
+              "verbHint": "be",
+              "examPrompt": "[Zero conditional] If he goes for a walk, he ________ (be) out all day.",
+              "acceptedAnswers": ["is", "'s"],
+              "displayAnswer": "is / 's",
+              "hintVi": "Zero conditional dùng Hiện tại đơn ở cả 2 vế (không dùng 'will').",
+              "explanationVi": "he + is / 's."
+            },
+            {
+              "id": "u5-gram-ex2-q2a",
+              "num": "2a",
+              "verbHint": "visit",
+              "examPrompt": "[Zero conditional] When she ________ (visit) us, we always have fun.",
+              "acceptedAnswers": ["visits"],
+              "displayAnswer": "visits",
+              "hintVi": "Ngôi thứ 3 số ít 'she'.",
+              "explanationVi": "she + visits."
+            },
+            {
+              "id": "u5-gram-ex2-q2b",
+              "num": "2b",
+              "verbHint": "have",
+              "examPrompt": "[Zero conditional] When she visits us, we always ________ (have) fun.",
+              "acceptedAnswers": ["have"],
+              "displayAnswer": "have",
+              "hintVi": "Chủ ngữ 'we' ở Hiện tại đơn.",
+              "explanationVi": "we always have fun."
+            },
+            {
+              "id": "u5-gram-ex2-q3a",
+              "num": "3a",
+              "verbHint": "watch",
+              "examPrompt": "[Zero conditional] We always ________ (watch) a film if we are at home on Saturday night.",
+              "acceptedAnswers": ["watch"],
+              "displayAnswer": "watch",
+              "hintVi": "Chủ ngữ 'We' ở Hiện tại đơn.",
+              "explanationVi": "We always watch."
+            },
+            {
+              "id": "u5-gram-ex2-q3b",
+              "num": "3b",
+              "verbHint": "be",
+              "examPrompt": "[Zero conditional] We always watch a film if we ________ (be) at home on Saturday night.",
+              "acceptedAnswers": ["are", "'re"],
+              "displayAnswer": "are / 're",
+              "hintVi": "Động từ 'be' đi với 'we'.",
+              "explanationVi": "if we are / 're at home."
+            },
+            {
+              "id": "u5-gram-ex2-q4a",
+              "num": "4a",
+              "verbHint": "get",
+              "examPrompt": "[Zero conditional] She ________ (get) sick when she travels by car.",
+              "acceptedAnswers": ["gets"],
+              "displayAnswer": "gets",
+              "hintVi": "Ngôi thứ 3 số ít 'She'.",
+              "explanationVi": "She gets sick."
+            },
+            {
+              "id": "u5-gram-ex2-q4b",
+              "num": "4b",
+              "verbHint": "travel",
+              "examPrompt": "[Zero conditional] She gets sick when she ________ (travel) by car.",
+              "acceptedAnswers": ["travels"],
+              "displayAnswer": "travels",
+              "hintVi": "Ngôi thứ 3 số ít 'she'.",
+              "explanationVi": "when she travels by car."
+            },
+            {
+              "id": "u5-gram-ex2-q5a",
+              "num": "5a",
+              "verbHint": "not like",
+              "examPrompt": "[Zero conditional] My brother ________ (not like) staying inside when it is sunny.",
+              "acceptedAnswers": ["does not like", "doesn't like"],
+              "displayAnswer": "does not like / doesn't like",
+              "hintVi": "Chủ ngữ số ít 'My brother' ở phủ định Hiện tại đơn.",
+              "explanationVi": "My brother doesn't like / does not like."
+            },
+            {
+              "id": "u5-gram-ex2-q5b",
+              "num": "5b",
+              "verbHint": "be",
+              "examPrompt": "[Zero conditional] My brother doesn't like staying inside when it ________ (be) sunny.",
+              "acceptedAnswers": ["is", "'s"],
+              "displayAnswer": "is / 's",
+              "hintVi": "it + is / 's.",
+              "explanationVi": "when it is / 's sunny."
+            },
+            {
+              "id": "u5-gram-ex2-q6a",
+              "num": "6a",
+              "verbHint": "not have",
+              "examPrompt": "[Zero conditional] When we ________ (not have) much money, we don't go on holiday.",
+              "acceptedAnswers": ["do not have", "don't have"],
+              "displayAnswer": "do not have / don't have",
+              "hintVi": "Phủ định Hiện tại đơn với 'we'.",
+              "explanationVi": "When we don't have / do not have much money."
+            },
+            {
+              "id": "u5-gram-ex2-q6b",
+              "num": "6b",
+              "verbHint": "not go",
+              "examPrompt": "[Zero conditional] When we don't have much money, we ________ (not go) on holiday.",
+              "acceptedAnswers": ["do not go", "don't go"],
+              "displayAnswer": "do not go / don't go",
+              "hintVi": "Zero conditional dùng Hiện tại đơn phủ định ở cả vế kết quả.",
+              "explanationVi": "we don't go / do not go on holiday."
+            }
+          ]
+        },
+        {
+          "id": "u5-gram-ex3",
+          "number": "3",
+          "title": "First conditionals — Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn dạng đúng theo công thức First conditional: mệnh đề If/When dùng Hiện tại đơn, mệnh đề chính dùng will/won't + V nguyên mẫu.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u5-gram-ex3-q1",
+              "num": "1",
+              "prompt": "If she tidies the house, I'll <em>cooks</em> / <em>cook</em> dinner.",
+              "ttsText": "If she tidies the house, I'll cook dinner.",
+              "options": [
+                { "value": "cooks", "label": "cooks" },
+                { "value": "cook", "label": "cook" }
+              ],
+              "acceptedAnswers": ["cook"],
+              "displayAnswer": "cook",
+              "hintVi": "Sau 'I'll' (I will) là động từ nguyên mẫu.",
+              "explanationVi": "will ('ll) + V nguyên mẫu → 'cook'."
+            },
+            {
+              "id": "u5-gram-ex3-q2",
+              "num": "2",
+              "prompt": "If your desk <em>is</em> / <em>be</em> organized, it'll be easier to study.",
+              "ttsText": "If your desk is organized, it'll be easier to study.",
+              "options": [
+                { "value": "is", "label": "is" },
+                { "value": "be", "label": "be" }
+              ],
+              "acceptedAnswers": ["is"],
+              "displayAnswer": "is",
+              "hintVi": "Trong mệnh đề 'If' chia Hiện tại đơn theo chủ ngữ số ít 'your desk'.",
+              "explanationVi": "Mệnh đề 'If' chia Hiện tại đơn: 'your desk is'."
+            },
+            {
+              "id": "u5-gram-ex3-q3",
+              "num": "3",
+              "prompt": "We'll complain if the air conditioning <em>doesn't work</em> / <em>not work</em>.",
+              "ttsText": "We'll complain if the air conditioning doesn't work.",
+              "options": [
+                { "value": "doesn't work", "label": "doesn't work" },
+                { "value": "not work", "label": "not work" }
+              ],
+              "acceptedAnswers": ["doesn't work"],
+              "displayAnswer": "doesn't work",
+              "hintVi": "Phủ định Hiện tại đơn với chủ ngữ số ít 'the air conditioning'.",
+              "explanationVi": "the air conditioning + doesn't work."
+            },
+            {
+              "id": "u5-gram-ex3-q4",
+              "num": "4",
+              "prompt": "If you can't do it, he'll <em>help</em> / <em>helps</em> you.",
+              "ttsText": "If you can't do it, he'll help you.",
+              "options": [
+                { "value": "help", "label": "help" },
+                { "value": "helps", "label": "helps" }
+              ],
+              "acceptedAnswers": ["help"],
+              "displayAnswer": "help",
+              "hintVi": "Sau 'he'll' (he will) luôn là động từ nguyên mẫu không thêm -s.",
+              "explanationVi": "he'll + V nguyên mẫu → 'help'."
+            },
+            {
+              "id": "u5-gram-ex3-q5",
+              "num": "5",
+              "prompt": "They'll see everyone when they <em>getting</em> / <em>get</em> to Lima.",
+              "ttsText": "They'll see everyone when they get to Lima.",
+              "options": [
+                { "value": "getting", "label": "getting" },
+                { "value": "get", "label": "get" }
+              ],
+              "acceptedAnswers": ["get"],
+              "displayAnswer": "get",
+              "hintVi": "Sau liên từ thời gian 'when' chỉ tương lai dùng Hiện tại đơn.",
+              "explanationVi": "when + S + V (Hiện tại đơn) → 'when they get to Lima'."
+            },
+            {
+              "id": "u5-gram-ex3-q6",
+              "num": "6",
+              "prompt": "If we help them, they <em>not get</em> / <em>won't get</em> lost.",
+              "ttsText": "If we help them, they won't get lost.",
+              "options": [
+                { "value": "not get", "label": "not get" },
+                { "value": "won't get", "label": "won't get" }
+              ],
+              "acceptedAnswers": ["won't get"],
+              "displayAnswer": "won't get",
+              "hintVi": "Mệnh đề kết quả của câu điều kiện loại 1 dùng 'won't + V'.",
+              "explanationVi": "Mệnh đề chính câu điều kiện loại 1: 'they won't get lost'."
+            }
+          ]
+        },
+        {
+          "id": "u5-gram-ex4",
+          "number": "4",
+          "title": "First conditionals — Put the words in the correct order to make sentences. Add the correct punctuation.",
+          "instructionVi": "Bấm chọn các từ để xếp thành câu điều kiện loại 1. QUY TẮC DẤU PHẨY: Nếu mệnh đề If/When đứng đầu câu thì PHẢI chọn thẻ dấu phẩy (,), nếu mệnh đề If/When đứng sau thì KHÔNG dùng dấu phẩy!",
+          "type": "ordering",
+          "variant": "words",
+          "questions": [
+            {
+              "id": "u5-gram-ex4-q1",
+              "num": "1",
+              "tokens": ["If", "it's", "I'll", "angry", "be", "messy", ","],
+              "endPunctuation": ".",
+              "ttsText": "If it's messy, I'll be angry.",
+              "acceptedAnswers": ["If it's messy, I'll be angry."],
+              "displayAnswer": "If it's messy, I'll be angry.",
+              "hintVi": "Mệnh đề 'If it's messy' đứng đầu câu nên nhớ đặt dấu phẩy (,) trước 'I'll be angry'.",
+              "explanationVi": "Mệnh đề If đứng đầu câu cần dấu phẩy ngăn cách: 'If it's messy, I'll be angry.'"
+            },
+            {
+              "id": "u5-gram-ex4-q2",
+              "num": "2",
+              "tokens": ["we'll", "visits", "If", "she", "be", "happy", ","],
+              "endPunctuation": ".",
+              "ttsText": "If she visits, we'll be happy.",
+              "acceptedAnswers": ["If she visits, we'll be happy."],
+              "displayAnswer": "If she visits, we'll be happy.",
+              "hintVi": "'If' viết hoa đứng đầu câu → cần dấu phẩy sau 'visits'.",
+              "explanationVi": "'If she visits, we'll be happy.'"
+            },
+            {
+              "id": "u5-gram-ex4-q3",
+              "num": "3",
+              "tokens": ["they", "won't", "go", "out on the boat", "it", "isn't", "windy", "If", ","],
+              "endPunctuation": ".",
+              "ttsText": "If it isn't windy, they won't go out on the boat.",
+              "acceptedAnswers": ["If it isn't windy, they won't go out on the boat."],
+              "displayAnswer": "If it isn't windy, they won't go out on the boat.",
+              "hintVi": "Bắt đầu bằng 'If it isn't windy,' rồi đến mệnh đề chính.",
+              "explanationVi": "'If it isn't windy, they won't go out on the boat.'"
+            },
+            {
+              "id": "u5-gram-ex4-q4",
+              "num": "4",
+              "tokens": ["call", "she", "doesn't", "We'll", "stay in", "if"],
+              "endPunctuation": ".",
+              "ttsText": "We'll stay in if she doesn't call.",
+              "acceptedAnswers": ["We'll stay in if she doesn't call."],
+              "displayAnswer": "We'll stay in if she doesn't call.",
+              "hintVi": "'We'll' đứng đầu câu, mệnh đề 'if' đứng sau nên KHÔNG có dấu phẩy.",
+              "explanationVi": "Mệnh đề if đứng sau không dùng dấu phẩy: 'We'll stay in if she doesn't call.'"
+            },
+            {
+              "id": "u5-gram-ex4-q5",
+              "num": "5",
+              "tokens": ["arrives", "they'll", "us", "When", "the bus", "call", ","],
+              "endPunctuation": ".",
+              "ttsText": "When the bus arrives, they'll call us.",
+              "acceptedAnswers": ["When the bus arrives, they'll call us."],
+              "displayAnswer": "When the bus arrives, they'll call us.",
+              "hintVi": "'When' viết hoa đứng đầu câu → đặt dấu phẩy sau 'arrives'.",
+              "explanationVi": "'When the bus arrives, they'll call us.'"
+            },
+            {
+              "id": "u5-gram-ex4-q6",
+              "num": "6",
+              "tokens": ["a balcony", "she'll", "If", "there's", "be", "excited", ","],
+              "endPunctuation": ".",
+              "ttsText": "If there's a balcony, she'll be excited.",
+              "acceptedAnswers": ["If there's a balcony, she'll be excited."],
+              "displayAnswer": "If there's a balcony, she'll be excited.",
+              "hintVi": "'If there's a balcony,' đứng đầu câu.",
+              "explanationVi": "'If there's a balcony, she'll be excited.'"
+            },
+            {
+              "id": "u5-gram-ex4-q7",
+              "num": "7",
+              "tokens": ["won't", "if", "we", "have to", "don't", "move house", "We"],
+              "endPunctuation": ".",
+              "ttsText": "We won't move house if we don't have to.",
+              "acceptedAnswers": ["We won't move house if we don't have to."],
+              "displayAnswer": "We won't move house if we don't have to.",
+              "hintVi": "Bắt đầu bằng 'We won't move house', mệnh đề 'if' đứng sau không có dấu phẩy.",
+              "explanationVi": "'We won't move house if we don't have to.'"
+            },
+            {
+              "id": "u5-gram-ex4-q8",
+              "num": "8",
+              "tokens": ["pass", "We'll", "have", "when", "you", "your exams", "a party"],
+              "endPunctuation": ".",
+              "ttsText": "We'll have a party when you pass your exams.",
+              "acceptedAnswers": ["We'll have a party when you pass your exams."],
+              "displayAnswer": "We'll have a party when you pass your exams.",
+              "hintVi": "Bắt đầu bằng 'We'll have a party', mệnh đề 'when' đứng sau.",
+              "explanationVi": "'We'll have a party when you pass your exams.'"
+            }
+          ]
+        },
+        {
+          "id": "u5-gram-l2l",
+          "number": "Learning to learn",
+          "title": "Learning from your mistakes",
+          "instructionVi": "Tự phân tích lỗi sai khi làm bài câu điều kiện (Students' own answers — kết hợp trực tiếp với tab Sổ tay lỗi sai của ứng dụng!).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: GRAMMAR — Learning from your mistakes",
+            "lines": [
+              "With conditionals, typical mistakes are:",
+              "• verbs – check you are using the correct form in each clause (Zero = If + present simple + present simple; First = If + present simple + will/won't).",
+              "• commas – When the if/when clause comes first, use a comma. Don't use a comma when the if/when clause comes second."
+            ]
+          },
+          "prompts": [
+            { "id": "u5-l2l-g1", "label": "1 & 2. Did you make any mistakes in Exercises 1–4? What were they?" },
+            { "id": "u5-l2l-g2", "label": "3 & 4. Why were they mistakes and how can you change them?" }
+          ],
+          "checklist": [
+            "Không dùng 'will' bên trong mệnh đề chứa 'If / When'.",
+            "Đã dùng dấu phẩy chính xác khi mệnh đề 'If / When' đứng đầu câu."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Self-Check Guide (Students' own answers)",
+            "text": "Common mistake to watch out for: writing 'If she will visit' instead of 'If she visits', or forgetting the comma when 'If/When' starts the sentence."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u5-pronunciation",
+      "title": "Pronunciation: Understanding contractions of auxiliary verbs",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio 5.1 — Nghe phân biệt câu có âm rút gọn 'll (First conditional) và câu không có 'll (Zero conditional).",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u5-pron-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 5.1: Listen and complete the sentences with 'll + verb, or a verb in the present simple.",
+          "instructionVi": "[Cần Audio / Tham khảo] Bấm 🔊 bên cạnh mỗi câu để nghe giọng đọc mẫu (TTS) và điền dạng động từ đúng.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u5-pron-ex1-q1",
+              "num": "1",
+              "prompt": "If the bus doesn't come, we ________ home.",
+              "ttsText": "If the bus doesn't come, we walk home.",
+              "acceptedAnswers": ["walk"],
+              "displayAnswer": "walk",
+              "hintVi": "Câu điều kiện loại 0 (thói quen): đi bộ về nhà.",
+              "explanationVi": "Theo Answer Key Audio 5.1: 'walk' (Zero conditional — không có âm /l/ rút gọn)."
+            },
+            {
+              "id": "u5-pron-ex1-q2",
+              "num": "2",
+              "prompt": "They ________ if you email them.",
+              "ttsText": "They'll reply if you email them.",
+              "acceptedAnswers": ["'ll reply", "They'll reply", "will reply"],
+              "displayAnswer": "'ll reply",
+              "hintVi": "Câu điều kiện loại 1: họ sẽ phản hồi ('ll reply).",
+              "explanationVi": "Theo Answer Key Audio 5.1: ''ll reply' (They'll reply)."
+            },
+            {
+              "id": "u5-pron-ex1-q3",
+              "num": "3",
+              "prompt": "If it's warm, we ________ in the sea.",
+              "ttsText": "If it's warm, we swim in the sea.",
+              "acceptedAnswers": ["swim"],
+              "displayAnswer": "swim",
+              "hintVi": "Câu điều kiện loại 0: bơi ở biển.",
+              "explanationVi": "Theo Answer Key Audio 5.1: 'swim' (Zero conditional)."
+            },
+            {
+              "id": "u5-pron-ex1-q4",
+              "num": "4",
+              "prompt": "I ________ if you put the fire on.",
+              "ttsText": "I'll relax if you put the fire on.",
+              "acceptedAnswers": ["'ll relax", "I'll relax", "will relax"],
+              "displayAnswer": "'ll relax",
+              "hintVi": "Câu điều kiện loại 1: tôi sẽ thư giãn ('ll relax).",
+              "explanationVi": "Theo Answer Key Audio 5.1: ''ll relax' (I'll relax)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5-vocabulary",
+      "title": "Vocabulary: Extreme adjectives",
+      "skill": "Vocabulary",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u5-vocab-ex1",
+          "number": "1",
+          "title": "Complete the phrases with these extreme adjectives.",
+          "instructionVi": "Dựa vào danh từ và mô tả bức ảnh minh họa trong sách, điền đúng tính từ mạnh (extreme adjective) từ hộp gợi ý.",
+          "type": "inline-cloze",
+          "wordBank": ["awful", "disgusting", "filthy", "freezing", "spectacular", "tiny"],
+          "paragraphs": [
+            { "template": "1. a(n) {{u5-vocab-ex1-q1}} sunset — (Ảnh: cảnh hoàng hôn tuyệt đẹp trên mặt biển)" },
+            { "template": "2. a(n) {{u5-vocab-ex1-q2}} view — (Ảnh: cửa sổ nhìn thẳng ra bức tường gạch xấu xí chắn ngang)" },
+            { "template": "3. a(n) {{u5-vocab-ex1-q3}} floor — (Ảnh: sàn nhà dính đầy vết giày bùn đất rất bẩn)" },
+            { "template": "4. a(n) {{u5-vocab-ex1-q4}} window — (Ảnh: ô cửa sổ kích thước cực kỳ nhỏ bé trên tường)" },
+            { "template": "5. a(n) {{u5-vocab-ex1-q5}} room — (Ảnh: cô gái trùm chăn ấm run rẩy vì phòng lạnh cóng)" },
+            { "template": "6. a(n) {{u5-vocab-ex1-q6}} smell — (Ảnh: người đàn ông bịt mũi nhăn mặt vì mùi hôi kinh khủng)" }
+          ],
+          "questions": [
+            {
+              "id": "u5-vocab-ex1-q1",
+              "num": "1",
+              "examPrompt": "[Ảnh: cảnh hoàng hôn tuyệt đẹp trên biển] a(n) ________ sunset (awful / disgusting / filthy / freezing / spectacular / tiny)",
+              "acceptedAnswers": ["spectacular"],
+              "displayAnswer": "spectacular",
+              "hintVi": "Tính từ mạnh mang nghĩa đẹp ngoạn mục, hùng vĩ.",
+              "explanationVi": "a spectacular sunset = cảnh hoàng hôn đẹp ngoạn mục."
+            },
+            {
+              "id": "u5-vocab-ex1-q2",
+              "num": "2",
+              "examPrompt": "[Ảnh: cửa sổ bị bức tường gạch xấu xí chắn ngang] a(n) ________ view (awful / disgusting / filthy / freezing / spectacular / tiny)",
+              "acceptedAnswers": ["awful"],
+              "displayAnswer": "awful",
+              "hintVi": "Tầm nhìn cực kỳ tệ (bắt đầu bằng nguyên âm đi với 'an').",
+              "explanationVi": "an awful view = tầm nhìn rất tồi tệ."
+            },
+            {
+              "id": "u5-vocab-ex1-q3",
+              "num": "3",
+              "examPrompt": "[Ảnh: sàn nhà đầy bùn đất rất bẩn] a(n) ________ floor (awful / disgusting / filthy / freezing / spectacular / tiny)",
+              "acceptedAnswers": ["filthy"],
+              "displayAnswer": "filthy",
+              "hintVi": "Tính từ mạnh của 'very dirty' (cực kỳ bẩn).",
+              "explanationVi": "filthy = very dirty (bẩn thỉu)."
+            },
+            {
+              "id": "u5-vocab-ex1-q4",
+              "num": "4",
+              "examPrompt": "[Ảnh: ô cửa sổ bé xíu trên tường] a(n) ________ window (awful / disgusting / filthy / freezing / spectacular / tiny)",
+              "acceptedAnswers": ["tiny"],
+              "displayAnswer": "tiny",
+              "hintVi": "Tính từ mạnh của 'very small' (nhỏ xíu).",
+              "explanationVi": "tiny = very small (nhỏ tí hon)."
+            },
+            {
+              "id": "u5-vocab-ex1-q5",
+              "num": "5",
+              "examPrompt": "[Ảnh: cô gái quấn chăn run rẩy vì phòng lạnh] a(n) ________ room (awful / disgusting / filthy / freezing / spectacular / tiny)",
+              "acceptedAnswers": ["freezing"],
+              "displayAnswer": "freezing",
+              "hintVi": "Tính từ mạnh của 'very cold' (lạnh cóng).",
+              "explanationVi": "freezing = very cold (lạnh buốt, lạnh cóng)."
+            },
+            {
+              "id": "u5-vocab-ex1-q6",
+              "num": "6",
+              "examPrompt": "[Ảnh: người đàn ông bịt mũi vì mùi hôi từ bồn rửa] a(n) ________ smell (awful / disgusting / filthy / freezing / spectacular / tiny)",
+              "acceptedAnswers": ["disgusting"],
+              "displayAnswer": "disgusting",
+              "hintVi": "Mùi hôi kinh tởm, buồn nôn.",
+              "explanationVi": "a disgusting smell = mùi hôi kinh tởm."
+            }
+          ]
+        },
+        {
+          "id": "u5-vocab-ex2",
+          "number": "2",
+          "title": "Choose the correct options to complete the conversation.",
+          "instructionVi": "Chọn tính từ mạnh phù hợp với ngữ cảnh ngay bên trong đoạn hội thoại.",
+          "type": "inline-cloze",
+          "paragraphs": [
+            { "speaker": "A", "template": "How's your new flat?" },
+            { "speaker": "B", "template": "It's {{u5-vocab-ex2-q1}}. We have the most {{u5-vocab-ex2-q2}} view of the mountains." },
+            { "speaker": "A", "template": "Oh good! We want to move too. Our flat is {{u5-vocab-ex2-q3}}. The heating doesn't work very well either. It's {{u5-vocab-ex2-q4}}." },
+            { "speaker": "B", "template": "That sounds {{u5-vocab-ex2-q5}}. It's so cold right now." },
+            { "speaker": "A", "template": "Yes, and our neighbour always leaves his {{u5-vocab-ex2-q6}} rubbish bags outside his door. They smell {{u5-vocab-ex2-q7}}. I saw a(n) {{u5-vocab-ex2-q8}} rat in the hall yesterday too." },
+            { "speaker": "B", "template": "Oh no! I hope you can move soon!" }
+          ],
+          "questions": [
+            {
+              "id": "u5-vocab-ex2-q1",
+              "num": "1",
+              "inlineOptions": ["brilliant", "awful"],
+              "examPrompt": "A: How's your new flat? — B: It's ________ (brilliant / awful). We have a wonderful view of the mountains.",
+              "acceptedAnswers": ["brilliant"],
+              "displayAnswer": "brilliant",
+              "hintVi": "Người A đáp lại 'Oh good!' nên B đang khen căn hộ mới tuyệt vời.",
+              "explanationVi": "brilliant = tuyệt vời."
+            },
+            {
+              "id": "u5-vocab-ex2-q2",
+              "num": "2",
+              "inlineOptions": ["enormous", "spectacular"],
+              "examPrompt": "We have the most ________ (enormous / spectacular) view of the mountains.",
+              "acceptedAnswers": ["spectacular"],
+              "displayAnswer": "spectacular",
+              "hintVi": "Tầm nhìn ra dãy núi đẹp ngoạn mục.",
+              "explanationVi": "spectacular view = khung cảnh đẹp ngoạn mục."
+            },
+            {
+              "id": "u5-vocab-ex2-q3",
+              "num": "3",
+              "inlineOptions": ["tiny", "enormous"],
+              "examPrompt": "We want to move too. Our flat is ________ (tiny / enormous). The heating doesn't work either.",
+              "acceptedAnswers": ["tiny"],
+              "displayAnswer": "tiny",
+              "hintVi": "Họ muốn chuyển nhà vì căn hộ hiện tại quá chật hẹp.",
+              "explanationVi": "tiny = quá nhỏ bé, chật chội."
+            },
+            {
+              "id": "u5-vocab-ex2-q4",
+              "num": "4",
+              "inlineOptions": ["filthy", "freezing"],
+              "examPrompt": "The heating doesn't work very well either. It's ________ (filthy / freezing).",
+              "acceptedAnswers": ["freezing"],
+              "displayAnswer": "freezing",
+              "hintVi": "Hệ thống sưởi ('heating') bị hỏng nên căn hộ lạnh cóng.",
+              "explanationVi": "Hệ thống sưởi không hoạt động → freezing (lạnh cóng)."
+            },
+            {
+              "id": "u5-vocab-ex2-q5",
+              "num": "5",
+              "inlineOptions": ["tiny", "awful"],
+              "examPrompt": "B: That sounds ________ (tiny / awful). It's so cold right now.",
+              "acceptedAnswers": ["awful"],
+              "displayAnswer": "awful",
+              "hintVi": "'That sounds ___' = Nghe thật tệ!",
+              "explanationVi": "That sounds awful = Nghe tệ quá!"
+            },
+            {
+              "id": "u5-vocab-ex2-q6",
+              "num": "6",
+              "inlineOptions": ["filthy", "tiny"],
+              "examPrompt": "...our neighbour always leaves his ________ (filthy / tiny) rubbish bags outside his door.",
+              "acceptedAnswers": ["filthy"],
+              "displayAnswer": "filthy",
+              "hintVi": "Những túi rác bẩn thỉu ngoài cửa.",
+              "explanationVi": "filthy rubbish bags = những túi rác rất bẩn."
+            },
+            {
+              "id": "u5-vocab-ex2-q7",
+              "num": "7",
+              "inlineOptions": ["disgusting", "brilliant"],
+              "examPrompt": "They [the rubbish bags] smell ________ (disgusting / brilliant).",
+              "acceptedAnswers": ["disgusting"],
+              "displayAnswer": "disgusting",
+              "hintVi": "Túi rác bốc mùi kinh khủng.",
+              "explanationVi": "smell disgusting = bốc mùi kinh tởm."
+            },
+            {
+              "id": "u5-vocab-ex2-q8",
+              "num": "8",
+              "inlineOptions": ["enormous", "spectacular"],
+              "examPrompt": "I saw a(n) ________ (enormous / spectacular) rat in the hall yesterday too.",
+              "acceptedAnswers": ["enormous"],
+              "displayAnswer": "enormous",
+              "hintVi": "Một con chuột khổng lồ ('very big') chạy ngoài hành lang (đi với 'an').",
+              "explanationVi": "an enormous rat = một con chuột khổng lồ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

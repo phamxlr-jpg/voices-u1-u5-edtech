@@ -1,0 +1,1412 @@
+{
+  "id": "unit4",
+  "code": "Unit 4",
+  "title": "Goals and ambition",
+  "subtitle": "Reading • Future plans • Weak forms • Motivation • Listening • will/won't • /p/ & /b/ • Writing",
+  "sections": [
+    {
+      "id": "u4-reading",
+      "title": "Reading: The effect of mindset on success",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "The effect of mindset on success",
+        "ttsText": "The effect of mindset on success. Paragraph A: Science tells us that the human brain is always changing. As we get older, we learn new information and skills. However, while some people believe that anyone can learn anything, others think nature decides your talents and how clever you are. These two ways of thinking are called growth mindset and fixed mindset. Paragraph B: Mindset is how a person thinks or feels about things. People with growth mindsets believe that they can memorize new information and learn new skills throughout their lives. They like doing difficult things, getting feedback and learning from their mistakes. However, this doesn't mean people with a growth mindset believe they can easily join NASA or be the richest person in the world. It means that they believe they can grow as a person and work towards their own personal goals. Paragraph C: On the other hand, people with fixed mindsets don't believe that everyone can learn new things, especially difficult things. They believe that people are either good at something, or they aren't. Often those with fixed mindsets don't set goals because they think that they won't be able to achieve them. Paragraph D: The psychologist behind the idea of growth and fixed mindsets is Dr Carol Dweck, from Stanford University. She did research into why some people fail when others succeed. The research found that if people believe that ability is not fixed, and that they are able to improve their abilities, they have a better chance of success. Of course, good luck, opportunities and support also affect success. Paragraph E: Dr Dweck also found that mindsets can change. With work, people can change the way they think about their abilities and develop a growth mindset. It helps if they set goals that are possible for them to achieve, and think about what they can and can't control. With positive action, they may start to see that they have the ability to learn from mistakes and to grow as a person as a result.",
+        "blocks": [
+          {
+            "author": "[A]",
+            "text": "Science tells us that the human brain is always changing. As we get older, we learn new information and skills. However, while some people believe that anyone can learn anything, others think nature decides your talents and how clever you are. These two ways of thinking are called growth mindset and fixed mindset."
+          },
+          {
+            "author": "[B]",
+            "text": "Mindset is how a person thinks or feels about things. People with growth mindsets believe that they can memorize new information and learn new skills throughout their lives. They like doing difficult things, getting feedback and learning from their mistakes. However, this doesn't mean people with a growth mindset believe they can easily join NASA or be the richest person in the world. It means that they believe they can grow as a person and work towards their own personal goals."
+          },
+          {
+            "author": "[C]",
+            "text": "On the other hand, people with fixed mindsets don't believe that everyone can learn new things, especially difficult things. They believe that people are either good at something, or they aren't. Often those with fixed mindsets don't set goals because they think that they won't be able to achieve them."
+          },
+          {
+            "author": "[D]",
+            "text": "The psychologist behind the idea of growth and fixed mindsets is Dr Carol Dweck, from Stanford University. She did research into why some people fail when others succeed. The research found that if people believe that ability is not fixed, and that they are able to improve their abilities, they have a better chance of success. Of course, good luck, opportunities and support also affect success."
+          },
+          {
+            "author": "[E]",
+            "text": "Dr Dweck also found that mindsets can change. With work, people can change the way they think about their abilities and develop a growth mindset. It helps if they set goals that are possible for them to achieve, and think about what they can and can't control. With positive action, they may start to see that they have the ability to learn from mistakes and to grow as a person as a result."
+          },
+          {
+            "author": "Illustration Quotes",
+            "meta": "Growth Mindset vs. Fixed Mindset",
+            "text": "• GROWTH MINDSET: 'I can't do this now, but I want to try. I know I can do it. That didn't work, but I want to try again.'\n• FIXED MINDSET: 'I can't do it. I can never get better at this. This is too difficult.'"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "u4-read-ex1",
+          "number": "1",
+          "title": "Skim the article. Choose the best heading (1–5) for each paragraph (A–E).",
+          "instructionVi": "Nối mỗi tiêu đề (1–5) với đoạn văn tương ứng (A–E).",
+          "type": "matching",
+          "pool": [
+            { "value": "A", "label": "Paragraph A" },
+            { "value": "B", "label": "Paragraph B" },
+            { "value": "C", "label": "Paragraph C" },
+            { "value": "D", "label": "Paragraph D" },
+            { "value": "E", "label": "Paragraph E" }
+          ],
+          "questions": [
+            {
+              "id": "u4-read-ex1-q1",
+              "num": "1",
+              "prompt": "Fixed mindset",
+              "acceptedAnswers": ["C"],
+              "displayAnswer": "C",
+              "hintVi": "Đoạn nào mô tả những người có 'fixed mindsets'?",
+              "explanationVi": "Đoạn [C] giải thích chi tiết về tư duy cố định (fixed mindset)."
+            },
+            {
+              "id": "u4-read-ex1-q2",
+              "num": "2",
+              "prompt": "Mindset research",
+              "acceptedAnswers": ["D"],
+              "displayAnswer": "D",
+              "hintVi": "Đoạn nào nhắc đến nhà tâm lý học Dr Carol Dweck và nghiên cứu tại Đại học Stanford?",
+              "explanationVi": "Đoạn [D] trình bày nghiên cứu của Tiến sĩ Carol Dweck tại Đại học Stanford."
+            },
+            {
+              "id": "u4-read-ex1-q3",
+              "num": "3",
+              "prompt": "Growth mindset",
+              "acceptedAnswers": ["B"],
+              "displayAnswer": "B",
+              "hintVi": "Đoạn nào giải thích đặc điểm của người có 'growth mindsets'?",
+              "explanationVi": "Đoạn [B] mô tả đặc điểm của người có tư duy phát triển (growth mindset)."
+            },
+            {
+              "id": "u4-read-ex1-q4",
+              "num": "4",
+              "prompt": "Changing your mindset",
+              "acceptedAnswers": ["E"],
+              "displayAnswer": "E",
+              "hintVi": "Đoạn nào mở đầu bằng 'Dr Dweck also found that mindsets can change'?",
+              "explanationVi": "Đoạn [E] nói về cách con người có thể thay đổi tư duy và rèn luyện growth mindset."
+            },
+            {
+              "id": "u4-read-ex1-q5",
+              "num": "5",
+              "prompt": "Two ways of thinking",
+              "acceptedAnswers": ["A"],
+              "displayAnswer": "A",
+              "hintVi": "Đoạn mở đầu giới thiệu hai lối suy nghĩ khác nhau.",
+              "explanationVi": "Đoạn [A] kết thúc bằng câu: 'These two ways of thinking are called growth mindset and fixed mindset.'"
+            }
+          ]
+        },
+        {
+          "id": "u4-read-ex2",
+          "number": "2",
+          "title": "Scan the article. Complete the sentences with a word or name from the text.",
+          "instructionVi": "Đọc quét bài viết và điền từ hoặc tên riêng chính xác từ văn bản vào chỗ trống.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u4-read-ex2-q1",
+              "num": "1",
+              "prompt": "The ________ changes as people get older and learn new things.",
+              "acceptedAnswers": ["brain", "human brain"],
+              "displayAnswer": "brain",
+              "hintVi": "Xem câu đầu tiên của đoạn [A].",
+              "explanationVi": "Đoạn [A]: 'the human brain is always changing.'"
+            },
+            {
+              "id": "u4-read-ex2-q2",
+              "num": "2",
+              "prompt": "A ________ mindset is when people think they can learn new things.",
+              "acceptedAnswers": ["growth"],
+              "displayAnswer": "growth",
+              "hintVi": "Tư duy phát triển: ___ mindset.",
+              "explanationVi": "Đoạn [B]: 'People with growth mindsets believe that they can memorize new information and learn new skills...'"
+            },
+            {
+              "id": "u4-read-ex2-q3",
+              "num": "3",
+              "prompt": "People with growth mindsets believe they can learn new information and ________.",
+              "acceptedAnswers": ["skills"],
+              "displayAnswer": "skills",
+              "hintVi": "Xem đoạn [B]: 'memorize new information and learn new ___'.",
+              "explanationVi": "Đoạn [B]: '...learn new skills throughout their lives.'"
+            },
+            {
+              "id": "u4-read-ex2-q4",
+              "num": "4",
+              "prompt": "A ________ mindset is when people don't think their skills and abilities can change.",
+              "acceptedAnswers": ["fixed"],
+              "displayAnswer": "fixed",
+              "hintVi": "Tư duy cố định: ___ mindset.",
+              "explanationVi": "Đoạn [C] & [D]: 'fixed mindset' (tin rằng năng lực là cố định không đổi)."
+            },
+            {
+              "id": "u4-read-ex2-q5",
+              "num": "5",
+              "prompt": "________ researched growth and fixed mindsets.",
+              "acceptedAnswers": [
+                "Dr Carol Dweck",
+                "Dr. Carol Dweck",
+                "Carol Dweck",
+                "Dr Dweck",
+                "Dr. Dweck"
+              ],
+              "displayAnswer": "Dr Carol Dweck",
+              "hintVi": "Tên nhà tâm lý học ở đầu đoạn [D].",
+              "explanationVi": "Đoạn [D]: 'The psychologist behind the idea of growth and fixed mindsets is Dr Carol Dweck'."
+            },
+            {
+              "id": "u4-read-ex2-q6",
+              "num": "6",
+              "prompt": "She is a professor at ________.",
+              "acceptedAnswers": ["Stanford University", "Stanford"],
+              "displayAnswer": "Stanford University",
+              "hintVi": "Tên trường đại học ở câu đầu đoạn [D].",
+              "explanationVi": "Đoạn [D]: '...Dr Carol Dweck, from Stanford University.'"
+            },
+            {
+              "id": "u4-read-ex2-q7",
+              "num": "7",
+              "prompt": "She found that a positive or negative mindset can affect ________.",
+              "acceptedAnswers": ["success"],
+              "displayAnswer": "success",
+              "hintVi": "Xem tiêu đề bài viết và đoạn [D]: 'better chance of ___'.",
+              "explanationVi": "Đoạn [D] & tiêu đề bài báo: tư duy ảnh hưởng trực tiếp tới sự thành công ('success')."
+            },
+            {
+              "id": "u4-read-ex2-q8",
+              "num": "8",
+              "prompt": "Some people with fixed mindsets can change how they ________ about their abilities.",
+              "acceptedAnswers": ["think"],
+              "displayAnswer": "think",
+              "hintVi": "Xem câu thứ hai của đoạn [E]: 'people can change the way they ___ about their abilities'.",
+              "explanationVi": "Đoạn [E]: 'With work, people can change the way they think about their abilities'."
+            }
+          ]
+        },
+        {
+          "id": "u4-read-ex3",
+          "number": "3",
+          "title": "Answer the questions, according to the article.",
+          "instructionVi": "Trả lời ngắn gọn các câu hỏi đọc hiểu dựa theo thông tin trong bài (chấp nhận cả cụm từ ngắn theo Answer Key và câu hoàn chỉnh).",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u4-read-ex3-q1",
+              "num": "1",
+              "prompt": "What three things do people with growth mindsets like doing?",
+              "acceptedAnswers": [
+                "doing difficult things, getting feedback, learning from mistakes",
+                "doing difficult things, getting feedback and learning from mistakes",
+                "doing difficult things, getting feedback, learning from their mistakes",
+                "doing difficult things, getting feedback and learning from their mistakes",
+                "They like doing difficult things, getting feedback and learning from their mistakes.",
+                "They like doing difficult things, getting feedback and learning from mistakes."
+              ],
+              "displayAnswer": "doing difficult things, getting feedback, learning from (their) mistakes",
+              "hintVi": "Xem câu thứ ba của đoạn [B]: 'They like...'",
+              "explanationVi": "Đoạn [B]: 'They like doing difficult things, getting feedback and learning from their mistakes.'"
+            },
+            {
+              "id": "u4-read-ex3-q2",
+              "num": "2",
+              "prompt": "Write two examples of things people with growth mindsets don't believe.",
+              "acceptedAnswers": [
+                "that they can join NASA or be the richest person in the world",
+                "that they can easily join NASA or be the richest person in the world",
+                "they can join NASA or be the richest person in the world",
+                "they can easily join NASA or be the richest person in the world",
+                "join NASA or be the richest person in the world",
+                "easily join NASA or be the richest person in the world",
+                "joining NASA, being the richest person in the world",
+                "They don't believe they can easily join NASA or be the richest person in the world.",
+                "They don't believe that they can easily join NASA or be the richest person in the world."
+              ],
+              "displayAnswer": "that they can (easily) join NASA or be the richest person in the world",
+              "hintVi": "Xem câu 'However, this doesn't mean...' ở đoạn [B] (tham gia NASA hoặc trở thành người giàu nhất thế giới).",
+              "explanationVi": "Đoạn [B]: '...doesn't mean people with a growth mindset believe they can easily join NASA or be the richest person in the world.'"
+            },
+            {
+              "id": "u4-read-ex3-q3",
+              "num": "3",
+              "prompt": "Why don't people with fixed mindsets set goals?",
+              "acceptedAnswers": [
+                "they believe they can't achieve them",
+                "because they believe they can't achieve them",
+                "because they think that they won't be able to achieve them",
+                "they think that they won't be able to achieve them",
+                "because they think they won't be able to achieve them",
+                "they think they won't be able to achieve them",
+                "they won't be able to achieve them"
+              ],
+              "displayAnswer": "because they think (that) they won't be able to achieve them / they believe they can't achieve them",
+              "hintVi": "Xem câu cuối cùng của đoạn [C].",
+              "explanationVi": "Đoạn [C]: 'Often those with fixed mindsets don't set goals because they think that they won't be able to achieve them.'"
+            },
+            {
+              "id": "u4-read-ex3-q4",
+              "num": "4",
+              "prompt": "Apart from a growth mindset, which three things can affect success?",
+              "acceptedAnswers": [
+                "good luck, opportunities and support",
+                "good luck, opportunities, support",
+                "good luck, opportunities, and support",
+                "Good luck, opportunities and support can affect success."
+              ],
+              "displayAnswer": "good luck, opportunities and support",
+              "hintVi": "Xem câu cuối cùng của đoạn [D]: 'Of course, ...'",
+              "explanationVi": "Đoạn [D]: 'Of course, good luck, opportunities and support also affect success.'"
+            }
+          ]
+        },
+        {
+          "id": "u4-read-ex4",
+          "number": "4",
+          "title": "Are the sentences (1–6) examples of fixed mindsets (F) or growth mindsets (G)?",
+          "instructionVi": "Phân loại mỗi phát biểu (1–6) vào cột F (Fixed mindset — tư duy cố định) hoặc G (Growth mindset — tư duy phát triển).",
+          "type": "classification",
+          "columns": [
+            { "value": "F", "label": "F (Fixed mindset)" },
+            { "value": "G", "label": "G (Growth mindset)" }
+          ],
+          "questions": [
+            {
+              "id": "u4-read-ex4-q1",
+              "num": "1",
+              "prompt": "I'm training for a race. I'm not sure that I'm ready, but I know I can do it.",
+              "acceptedAnswers": ["G"],
+              "displayAnswer": "G (Growth mindset)",
+              "hintVi": "Tin tưởng vào sự rèn luyện ('I know I can do it').",
+              "explanationVi": "Nỗ lực tập luyện và tin mình làm được là biểu hiện của Growth mindset (G)."
+            },
+            {
+              "id": "u4-read-ex4-q2",
+              "num": "2",
+              "prompt": "When I know I'm not going to do well, I give up. I don't even try!",
+              "acceptedAnswers": ["F"],
+              "displayAnswer": "F (Fixed mindset)",
+              "hintVi": "Bỏ cuộc ngay, không thèm thử sức.",
+              "explanationVi": "Sợ thất bại và bỏ cuộc ngay ('I give up. I don't even try!') là Fixed mindset (F)."
+            },
+            {
+              "id": "u4-read-ex4-q3",
+              "num": "3",
+              "prompt": "I hate making mistakes. I don't think I learn from them at all.",
+              "acceptedAnswers": ["F"],
+              "displayAnswer": "F (Fixed mindset)",
+              "hintVi": "Ghét mắc lỗi và không tin mình học được từ sai lầm.",
+              "explanationVi": "Ngược với growth mindset (học từ lỗi sai), đây là Fixed mindset (F)."
+            },
+            {
+              "id": "u4-read-ex4-q4",
+              "num": "4",
+              "prompt": "I'm sure I can achieve anything. I just need to work hard!",
+              "acceptedAnswers": ["G"],
+              "displayAnswer": "G (Growth mindset)",
+              "hintVi": "Tin rằng làm việc chăm chỉ sẽ giúp cải thiện năng lực.",
+              "explanationVi": "Tin vào nỗ lực rèn luyện ('just need to work hard') là Growth mindset (G)."
+            },
+            {
+              "id": "u4-read-ex4-q5",
+              "num": "5",
+              "prompt": "I want to be a vet. I need to study hard, but I want to try.",
+              "acceptedAnswers": ["G"],
+              "displayAnswer": "G (Growth mindset)",
+              "hintVi": "Có mục tiêu rõ ràng và sẵn sàng học chăm để thử sức.",
+              "explanationVi": "Đặt mục tiêu và sẵn sàng cố gắng học tập ('I want to try') là Growth mindset (G)."
+            },
+            {
+              "id": "u4-read-ex4-q6",
+              "num": "6",
+              "prompt": "I'd love to be an artist, but I don't think I'm good enough.",
+              "acceptedAnswers": ["F"],
+              "displayAnswer": "F (Fixed mindset)",
+              "hintVi": "Tự giới hạn bản thân rằng mình không đủ năng khiếu.",
+              "explanationVi": "Nghĩ rằng năng khiếu là cố định ('don't think I'm good enough') là Fixed mindset (F)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4-grammar-future",
+      "title": "Grammar: Future plans (going to & present continuous)",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-gram1-ex1",
+          "number": "1",
+          "title": "Read the statements. Are they plans (P) or arrangements (A)? Write P or A.",
+          "instructionVi": "Phân loại các câu dự định tương lai thành P (Plan — kế hoạch/ý định với 'be going to') hoặc A (Arrangement — lịch hẹn cố định với Hiện tại tiếp diễn).",
+          "type": "classification",
+          "columns": [
+            { "value": "P", "label": "P (Plan)" },
+            { "value": "A", "label": "A (Arrangement)" }
+          ],
+          "questions": [
+            {
+              "id": "u4-gram1-ex1-q1",
+              "num": "1",
+              "prompt": "I'm going to study maths at university.",
+              "acceptedAnswers": ["P"],
+              "displayAnswer": "P (Plan)",
+              "hintVi": "Sử dụng cấu trúc 'be going to + V' chỉ dự định tương lai.",
+              "explanationVi": "'I'm going to study...' là kế hoạch/dự định cá nhân → P (Plan)."
+            },
+            {
+              "id": "u4-gram1-ex1-q2",
+              "num": "2",
+              "prompt": "We're meeting Hani on Tuesday afternoon.",
+              "acceptedAnswers": ["A"],
+              "displayAnswer": "A (Arrangement)",
+              "hintVi": "Hiện tại tiếp diễn + thời gian cụ thể với người khác ('meeting Hani on Tuesday afternoon').",
+              "explanationVi": "Lịch hẹn đã thu xếp với Hani vào chiều thứ Ba → A (Arrangement)."
+            },
+            {
+              "id": "u4-gram1-ex1-q3",
+              "num": "3",
+              "prompt": "I'm seeing the doctor at 10:30.",
+              "acceptedAnswers": ["A"],
+              "displayAnswer": "A (Arrangement)",
+              "hintVi": "Đã đặt lịch khám bác sĩ lúc 10:30.",
+              "explanationVi": "Cuộc hẹn có giờ cụ thể với bác sĩ ('I'm seeing the doctor at 10:30') → A (Arrangement)."
+            },
+            {
+              "id": "u4-gram1-ex1-q4",
+              "num": "4",
+              "prompt": "We're going to buy a new car.",
+              "acceptedAnswers": ["P"],
+              "displayAnswer": "P (Plan)",
+              "hintVi": "Dự định mua xe mới ('going to buy') chưa có lịch hẹn cố định.",
+              "explanationVi": "'We're going to buy...' là kế hoạch/ý định → P (Plan)."
+            },
+            {
+              "id": "u4-gram1-ex1-q5",
+              "num": "5",
+              "prompt": "I'm not going to go on holiday.",
+              "acceptedAnswers": ["P"],
+              "displayAnswer": "P (Plan)",
+              "hintVi": "Dự định cá nhân ('not going to go').",
+              "explanationVi": "'I'm not going to go...' là ý định/kế hoạch → P (Plan)."
+            }
+          ]
+        },
+        {
+          "id": "u4-gram1-ex2",
+          "number": "2",
+          "title": "Choose the best option to complete the conversations.",
+          "instructionVi": "Chọn 'be going to' (ý định chưa chốt lịch hẹn với bên kia) hoặc Hiện tại tiếp diễn (lịch hẹn đã sắp xếp thời gian cụ thể).",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u4-gram1-ex2-q1",
+              "num": "1",
+              "prompt": "A: Do you have any plans for the summer?<br>B: Yes, I've decided <em>I'm going to visit</em> / <em>I'm visiting</em> my sister. I need to talk to her about when I can come, though.",
+              "ttsText": "Do you have any plans for the summer? Yes, I've decided I'm going to visit my sister. I need to talk to her about when I can come, though.",
+              "options": [
+                { "value": "I'm going to visit", "label": "I'm going to visit" },
+                { "value": "I'm visiting", "label": "I'm visiting" }
+              ],
+              "acceptedAnswers": ["I'm going to visit"],
+              "displayAnswer": "I'm going to visit",
+              "hintVi": "B nói 'I need to talk to her about when I can come' → mới là quyết định của riêng B, chưa chốt lịch với chị.",
+              "explanationVi": "Mới tự quyết định ('I've decided') và chưa bàn thời gian với chị gái → Plan: 'I'm going to visit'."
+            },
+            {
+              "id": "u4-gram1-ex2-q2",
+              "num": "2",
+              "prompt": "A: What's he doing when he finishes school?<br>B: He says <em>he's studying</em> / <em>he's going to study</em> music. But he still needs to decide where he wants to study.",
+              "ttsText": "What's he doing when he finishes school? He says he's going to study music. But he still needs to decide where he wants to study.",
+              "options": [
+                { "value": "he's studying", "label": "he's studying" },
+                { "value": "he's going to study", "label": "he's going to study" }
+              ],
+              "acceptedAnswers": ["he's going to study"],
+              "displayAnswer": "he's going to study",
+              "hintVi": "Anh ấy vẫn chưa chọn trường ('still needs to decide where') nên đây mới là ý định.",
+              "explanationVi": "Chưa đăng ký trường cụ thể → dự định chung trong tương lai: 'he's going to study'."
+            },
+            {
+              "id": "u4-gram1-ex2-q3",
+              "num": "3",
+              "prompt": "A: Hazeem's cousin is arriving this evening. Don't forget!<br>B: I know. <em>We're collecting</em> / <em>We're going to collect</em> her from the airport at 8 p.m.",
+              "ttsText": "Hazeem's cousin is arriving this evening. Don't forget! I know. We're collecting her from the airport at 8 p.m.",
+              "options": [
+                { "value": "We're collecting", "label": "We're collecting" },
+                { "value": "We're going to collect", "label": "We're going to collect" }
+              ],
+              "acceptedAnswers": ["We're collecting"],
+              "displayAnswer": "We're collecting",
+              "hintVi": "Đã có giờ bay hạ cánh và lịch đón cố định ở sân bay lúc 8 p.m. tối nay.",
+              "explanationVi": "Sự việc đã thu xếp chắc chắn kèm thời gian, địa điểm ('from the airport at 8 p.m.') → 'We're collecting'."
+            },
+            {
+              "id": "u4-gram1-ex2-q4",
+              "num": "4",
+              "prompt": "A: How is your tooth?<br>B: Not so good. <em>I'm going to go</em> / <em>I'm going</em> to the dentist at 3 p.m. tomorrow.",
+              "ttsText": "How is your tooth? Not so good. I'm going to the dentist at 3 p.m. tomorrow.",
+              "options": [
+                { "value": "I'm going to go", "label": "I'm going to go" },
+                { "value": "I'm going", "label": "I'm going" }
+              ],
+              "acceptedAnswers": ["I'm going"],
+              "displayAnswer": "I'm going",
+              "hintVi": "Đã đặt lịch hẹn nha sĩ lúc 3 giờ chiều mai (và tránh lặp 'going to go').",
+              "explanationVi": "Cuộc hẹn khám nha sĩ lúc 3 p.m. ngày mai + tránh dùng 'going to go' → Hiện tại tiếp diễn 'I'm going'."
+            }
+          ]
+        },
+        {
+          "id": "u4-gram1-ex3",
+          "number": "3",
+          "title": "Answer the questions about you.",
+          "instructionVi": "Luyện viết câu trả lời cá nhân về kế hoạch của bạn (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "Example",
+            "lines": ["1. What are you doing later? → I'm meeting Carlos at the cinema at 7:30 p.m."]
+          },
+          "prompts": [
+            { "id": "u4-gram1-ex3-p2", "label": "2. What time are you having dinner tonight?" },
+            { "id": "u4-gram1-ex3-p3", "label": "3. Are you going to do any new courses soon?" },
+            { "id": "u4-gram1-ex3-p4", "label": "4. Who are you going to see at the weekend?" }
+          ],
+          "checklist": [
+            "Đã dùng đúng Hiện tại tiếp diễn cho lịch hẹn có giờ cụ thể và 'be going to' cho dự định."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Answers (Students' own answers)",
+            "text": "2. I'm having dinner with my family at 7 p.m. tonight.\n3. Yes, I'm going to do a photography course next month.\n4. I'm going to see my grandparents on Sunday afternoon."
+          }
+        },
+        {
+          "id": "u4-gram1-ex4",
+          "number": "4",
+          "title": "Look at the to-do list and complete the sentences. Write two plans with going to and three arrangements with the present continuous.",
+          "instructionVi": "Dựa vào danh sách To-do (chủ ngữ 'He' như câu mẫu 1), viết các câu có giờ hẹn cố định bằng Hiện tại tiếp diễn (câu 2, 3, 6) và các việc chưa có giờ cụ thể bằng 'He's going to...' (câu 4, 5). Chấp nhận cả khi nhập cụm đầu hoặc nhập nguyên câu đầy đủ!",
+          "type": "rewrite",
+          "contextTable": {
+            "caption": "To-do List (Subject: He)",
+            "headers": ["#", "Task on To-do List", "Time / Arrangement?"],
+            "rows": [
+              ["1 (Example)", "Buy milk, bread and eggs", "No fixed time → He's going to buy milk, bread and eggs."],
+              ["2", "Meet Cillian at 8 p.m.", "Fixed arrangement (at 8 p.m.)"],
+              ["3", "Do online class – 26th at 4 p.m.", "Fixed arrangement (on the 26th at 4 p.m.)"],
+              ["4", "Paint the living room", "Plan — no fixed time"],
+              ["5", "Call Dad", "Plan — no fixed time"],
+              ["6", "Play rugby – Tuesday morning at 9 a.m.", "Fixed arrangement (on Tuesday morning at 9 a.m.)"]
+            ]
+          },
+          "questions": [
+            {
+              "id": "u4-gram1-ex4-q2",
+              "num": "2",
+              "prompt": "[To-do: Meet Cillian at 8 p.m.] → ________________________ (at 8 p.m.)",
+              "ttsText": "He's meeting Cillian at 8 p.m.",
+              "acceptedAnswers": [
+                "He's meeting Cillian at 8 p.m.",
+                "He is meeting Cillian at 8 p.m.",
+                "He's meeting Cillian",
+                "He is meeting Cillian",
+                "He's meeting Cillian at 8 pm.",
+                "He is meeting Cillian at 8 pm."
+              ],
+              "displayAnswer": "He's meeting Cillian at 8 p.m.",
+              "hintVi": "Có lịch hẹn lúc 8 p.m. với Cillian → dùng Hiện tại tiếp diễn 'He's meeting...'.",
+              "explanationVi": "Cuộc hẹn đã chốt giờ cụ thể → Arrangement: 'He's meeting Cillian at 8 p.m.'"
+            },
+            {
+              "id": "u4-gram1-ex4-q3",
+              "num": "3",
+              "prompt": "[To-do: Do online class – 26th at 4 p.m.] → ________________________ (on the 26th at 4 p.m.)",
+              "ttsText": "He's doing an online class on the 26th at 4 p.m.",
+              "acceptedAnswers": [
+                "He's doing an online class on the 26th at 4 p.m.",
+                "He is doing an online class on the 26th at 4 p.m.",
+                "He's doing an online class",
+                "He is doing an online class",
+                "He's doing online class on the 26th at 4 p.m.",
+                "He's doing an online class on the 26th at 4 pm."
+              ],
+              "displayAnswer": "He's doing an online class on the 26th at 4 p.m.",
+              "hintVi": "Lớp học trực tuyến đã cố định ngày 26 lúc 4 p.m. (nhớ mạo từ 'an' trước 'online class').",
+              "explanationVi": "Lịch học cố định ngày giờ → Arrangement: 'He's doing an online class on the 26th at 4 p.m.'"
+            },
+            {
+              "id": "u4-gram1-ex4-q4",
+              "num": "4",
+              "prompt": "[To-do: Paint the living room] → ________________________",
+              "ttsText": "He's going to paint the living room.",
+              "acceptedAnswers": [
+                "He's going to paint the living room.",
+                "He is going to paint the living room."
+              ],
+              "displayAnswer": "He's going to paint the living room.",
+              "hintVi": "Không có giờ hẹn cụ thể → dùng 'He's going to...'.",
+              "explanationVi": "Kế hoạch cá nhân chưa ấn định thời điểm → Plan: 'He's going to paint the living room.'"
+            },
+            {
+              "id": "u4-gram1-ex4-q5",
+              "num": "5",
+              "prompt": "[To-do: Call Dad] → ________________________",
+              "ttsText": "He's going to call his dad.",
+              "acceptedAnswers": [
+                "He's going to call Dad.",
+                "He's going to call his dad.",
+                "He is going to call Dad.",
+                "He is going to call his dad."
+              ],
+              "displayAnswer": "He's going to call (his) dad.",
+              "hintVi": "Kế hoạch gọi điện cho bố chưa ghi giờ cụ thể → dùng 'He's going to...'.",
+              "explanationVi": "Theo Answer Key: 'He's going to call (his) dad.'"
+            },
+            {
+              "id": "u4-gram1-ex4-q6",
+              "num": "6",
+              "prompt": "[To-do: Play rugby – Tuesday morning at 9 a.m.] → ________________________ (on Tuesday morning at 9 a.m.)",
+              "ttsText": "He's playing rugby on Tuesday morning at 9 a.m.",
+              "acceptedAnswers": [
+                "He's playing rugby on Tuesday morning at 9 a.m.",
+                "He is playing rugby on Tuesday morning at 9 a.m.",
+                "He's playing rugby",
+                "He is playing rugby",
+                "He's playing rugby on Tuesday morning at 9 am.",
+                "He is playing rugby on Tuesday morning at 9 am."
+              ],
+              "displayAnswer": "He's playing rugby on Tuesday morning at 9 a.m.",
+              "hintVi": "Lịch thi đấu/tập bóng bầu dục đã chốt sáng thứ Ba lúc 9 a.m. → Hiện tại tiếp diễn.",
+              "explanationVi": "Hoạt động đồng đội đã lên lịch ngày giờ cụ thể → Arrangement: 'He's playing rugby on Tuesday morning at 9 a.m.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4-pronunciation-weak",
+      "title": "Pronunciation: Understanding weak forms (2) — prepositions and articles",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio 4.1 — Từ mang nội dung (danh từ, động từ chính, tính từ, từ để hỏi) được nhấn mạnh; giới từ và mạo từ (to, at, for, a, an, the) phát âm yếu.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-pron1-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 4.1: Read the conversations. Click to circle the words you think are STRESSED.",
+          "instructionVi": "Bấm chọn TẤT CẢ các từ mang nội dung được nhấn trọng âm (stressed words) trong từng lời thoại. Bấm 🔊 để nghe đọc mẫu.",
+          "type": "classification",
+          "subType": "token-select",
+          "questions": [
+            {
+              "id": "u4-pron1-ex1-q1",
+              "num": "1A",
+              "prompt": "A: What are you going to do at the weekend?",
+              "ttsText": "What are you going to do at the weekend?",
+              "tokens": ["What", "are", "you", "going", "to", "do", "at", "the", "weekend?"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["What", "going", "do", "weekend?"],
+              "displayAnswer": "What, going, do, weekend",
+              "hintVi": "Chọn 4 từ: từ để hỏi, 'going', động từ chính và danh từ cuối câu.",
+              "explanationVi": "Theo Answer Key trang 17: các từ được khoanh tròn nhấn mạnh là 'What', 'going', 'do', 'weekend'."
+            },
+            {
+              "id": "u4-pron1-ex1-q2",
+              "num": "1B",
+              "prompt": "B: I'm going to visit an old friend.",
+              "ttsText": "I'm going to visit an old friend.",
+              "tokens": ["I'm", "going", "to", "visit", "an", "old", "friend."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["going", "visit", "old", "friend."],
+              "displayAnswer": "going, visit, old, friend",
+              "hintVi": "Chọn 4 từ nội dung (bỏ qua đại từ rút gọn, giới từ 'to' và mạo từ 'an').",
+              "explanationVi": "Theo Answer Key trang 17: các từ nhấn mạnh là 'going', 'visit', 'old', 'friend'."
+            },
+            {
+              "id": "u4-pron1-ex1-q3",
+              "num": "2A",
+              "prompt": "A: Are you doing anything fun for your birthday?",
+              "ttsText": "Are you doing anything fun for your birthday?",
+              "tokens": ["Are", "you", "doing", "anything", "fun", "for", "your", "birthday?"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["doing", "anything", "fun", "birthday?"],
+              "displayAnswer": "doing, anything, fun, birthday",
+              "hintVi": "Chọn 4 từ nội dung chính: động từ V-ing, đại từ bất định, tính từ và danh từ.",
+              "explanationVi": "Theo Answer Key trang 17: 'doing', 'anything', 'fun', 'birthday'."
+            },
+            {
+              "id": "u4-pron1-ex1-q4",
+              "num": "2B",
+              "prompt": "B: We're renting a car and driving to the beach.",
+              "ttsText": "We're renting a car and driving to the beach.",
+              "tokens": ["We're", "renting", "a", "car", "and", "driving", "to", "the", "beach."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["renting", "car", "driving", "beach."],
+              "displayAnswer": "renting, car, driving, beach",
+              "hintVi": "Chọn 2 động từ V-ing và 2 danh từ chỉ vật/nơi chốn.",
+              "explanationVi": "Theo Answer Key trang 17: 'renting', 'car', 'driving', 'beach'."
+            }
+          ]
+        },
+        {
+          "id": "u4-pron1-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio 4.1: Listen again. Click to underline the WEAK FORMS (prepositions and articles).",
+          "instructionVi": "Bấm chọn TẤT CẢ các giới từ và mạo từ phát âm yếu (weak forms: to, at, for, a, an, the) trong từng câu.",
+          "type": "classification",
+          "subType": "token-select",
+          "questions": [
+            {
+              "id": "u4-pron1-ex2-q1",
+              "num": "1A",
+              "prompt": "A: What are you going to do at the weekend?",
+              "ttsText": "What are you going to do at the weekend?",
+              "tokens": ["What", "are", "you", "going", "to", "do", "at", "the", "weekend?"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["to", "at", "the"],
+              "displayAnswer": "to, at, the",
+              "hintVi": "Tìm 2 giới từ và 1 mạo từ trong câu.",
+              "explanationVi": "Theo Answer Key trang 17: các giới từ & mạo từ gạch chân là 'to', 'at', 'the'."
+            },
+            {
+              "id": "u4-pron1-ex2-q2",
+              "num": "1B",
+              "prompt": "B: I'm going to visit an old friend.",
+              "ttsText": "I'm going to visit an old friend.",
+              "tokens": ["I'm", "going", "to", "visit", "an", "old", "friend."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["to", "an"],
+              "displayAnswer": "to, an",
+              "hintVi": "Tìm 1 từ 'to' và 1 mạo từ không xác định.",
+              "explanationVi": "Theo Answer Key trang 17: 'to' và 'an' phát âm yếu (/tə/, /ən/)."
+            },
+            {
+              "id": "u4-pron1-ex2-q3",
+              "num": "2A",
+              "prompt": "A: Are you doing anything fun for your birthday?",
+              "ttsText": "Are you doing anything fun for your birthday?",
+              "tokens": ["Are", "you", "doing", "anything", "fun", "for", "your", "birthday?"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["for"],
+              "displayAnswer": "for",
+              "hintVi": "Trong câu này chỉ có duy nhất 1 giới từ.",
+              "explanationVi": "Theo Answer Key trang 17: giới từ 'for' phát âm yếu (/fə/)."
+            },
+            {
+              "id": "u4-pron1-ex2-q4",
+              "num": "2B",
+              "prompt": "B: We're renting a car and driving to the beach.",
+              "ttsText": "We're renting a car and driving to the beach.",
+              "tokens": ["We're", "renting", "a", "car", "and", "driving", "to", "the", "beach."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["a", "to", "the"],
+              "displayAnswer": "a, to, the",
+              "hintVi": "Tìm 2 mạo từ và 1 giới từ chỉ hướng.",
+              "explanationVi": "Theo Answer Key trang 17: 'a', 'to', 'the' là các mạo từ và giới từ phát âm yếu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4-vocabulary",
+      "title": "Vocabulary: Motivation",
+      "skill": "Vocabulary",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-vocab-ex1",
+          "number": "1",
+          "title": "Match these words with the statements.",
+          "instructionVi": "Điền đúng từ vựng về động lực từ hộp gợi ý tương ứng với mỗi câu nói (1–7).",
+          "type": "inline-cloze",
+          "wordBank": ["challenge", "encourage", "praise", "prize", "punish", "purpose", "reward"],
+          "paragraphs": [
+            { "template": "1. 'That was a brilliant test result. Well done!' → {{u4-vocab-ex1-q1}}" },
+            { "template": "2. 'Come on, Stephanie! You can do it!' → {{u4-vocab-ex1-q2}}" },
+            { "template": "3. 'Thanks for finding my wallet. Here's a little present to say thanks.' → {{u4-vocab-ex1-q3}}" },
+            { "template": "4. 'That wasn't very nice! Go to your room!' → {{u4-vocab-ex1-q4}}" },
+            { "template": "5. 'I write the word a few times because it helps me remember it.' → {{u4-vocab-ex1-q5}}" },
+            { "template": "6. 'I know it's going to be hard, but I want to start my own business next year.' → {{u4-vocab-ex1-q6}}" },
+            { "template": "7. 'You won the competition! Here's your £100.' → {{u4-vocab-ex1-q7}}" }
+          ],
+          "questions": [
+            {
+              "id": "u4-vocab-ex1-q1",
+              "num": "1",
+              "examPrompt": "'That was a brilliant test result. Well done!' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["praise"],
+              "displayAnswer": "praise",
+              "hintVi": "Lời khen ngợi khi ai đó đạt kết quả xuất sắc.",
+              "explanationVi": "praise (n) = lời khen ngợi ('Well done!')."
+            },
+            {
+              "id": "u4-vocab-ex1-q2",
+              "num": "2",
+              "examPrompt": "'Come on, Stephanie! You can do it!' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["encourage"],
+              "displayAnswer": "encourage",
+              "hintVi": "Động viên, khích lệ tinh thần ai đó cố gắng.",
+              "explanationVi": "encourage (v) = khích lệ, cổ vũ ('You can do it!')."
+            },
+            {
+              "id": "u4-vocab-ex1-q3",
+              "num": "3",
+              "examPrompt": "'Thanks for finding my wallet. Here's a little present to say thanks.' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["reward"],
+              "displayAnswer": "reward",
+              "hintVi": "Phần thưởng hậu tạ khi làm một việc tốt (khác với giải thưởng thi đấu).",
+              "explanationVi": "reward (n) = phần thưởng đáp lễ vì hành động tốt / nỗ lực."
+            },
+            {
+              "id": "u4-vocab-ex1-q4",
+              "num": "4",
+              "examPrompt": "'That wasn't very nice! Go to your room!' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["punish"],
+              "displayAnswer": "punish",
+              "hintVi": "Phạt ai đó vì cư xử chưa đúng.",
+              "explanationVi": "punish (v) = trừng phạt ('Go to your room!')."
+            },
+            {
+              "id": "u4-vocab-ex1-q5",
+              "num": "5",
+              "examPrompt": "'I write the word a few times because it helps me remember it.' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["purpose"],
+              "displayAnswer": "purpose",
+              "hintVi": "Mục đích, lý do thực hiện một việc ('because it helps me...').",
+              "explanationVi": "purpose (n) = mục đích thực hiện hành động."
+            },
+            {
+              "id": "u4-vocab-ex1-q6",
+              "num": "6",
+              "examPrompt": "'I know it's going to be hard, but I want to start my own business next year.' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["challenge"],
+              "displayAnswer": "challenge",
+              "hintVi": "Một thử thách khó khăn nhưng đáng chinh phục.",
+              "explanationVi": "challenge (n) = thử thách khó ('it's going to be hard...')."
+            },
+            {
+              "id": "u4-vocab-ex1-q7",
+              "num": "7",
+              "examPrompt": "'You won the competition! Here's your £100.' — Match with: challenge / encourage / praise / prize / punish / purpose / reward",
+              "acceptedAnswers": ["prize"],
+              "displayAnswer": "prize",
+              "hintVi": "Giải thưởng dành cho người chiến thắng cuộc thi ('won the competition').",
+              "explanationVi": "prize (n) = giải thưởng trao trong một cuộc thi."
+            }
+          ]
+        },
+        {
+          "id": "u4-vocab-ex2",
+          "number": "2",
+          "title": "Complete the sentences with your own ideas.",
+          "instructionVi": "Hoàn thành câu với ý tưởng cá nhân của bạn (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "prompts": [
+            { "id": "u4-vocab-ex2-p1", "label": "1. A challenge I'd like is to..." },
+            { "id": "u4-vocab-ex2-p2", "label": "2. A good teacher should..." }
+          ],
+          "checklist": [
+            "Đã viết đúng cấu trúc 'to + V nguyên mẫu' cho câu 1 và 'should + V nguyên mẫu' cho câu 2."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Answers (Students' own answers)",
+            "text": "1. A challenge I'd like is to run a 10 km race before the end of this year.\n2. A good teacher should encourage students when they make mistakes and praise their progress."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4-listening",
+      "title": "Listening: Goal-setting apps",
+      "skill": "Listening",
+      "requiresAudio": true,
+      "audioNote": "Audio 4.2 — Năm người chia sẻ về các ứng dụng hỗ trợ đặt mục tiêu hàng ngày.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-list-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio 4.2: Listen to five people talking about apps to help with goal setting. Match the speaker (1–5) with the purpose (a–e).",
+          "instructionVi": "[Cần Audio / Tham khảo] Chọn số thứ tự người nói (Speaker 1–5) tương ứng với mục đích của từng ứng dụng (a–e). Bấm 🔊 để nghe tóm tắt.",
+          "type": "matching",
+          "pool": [
+            { "value": "1", "label": "Speaker 1" },
+            { "value": "2", "label": "Speaker 2" },
+            { "value": "3", "label": "Speaker 3" },
+            { "value": "4", "label": "Speaker 4" },
+            { "value": "5", "label": "Speaker 5" }
+          ],
+          "questions": [
+            {
+              "id": "u4-list-ex1-q1",
+              "num": "a",
+              "prompt": "staying positive",
+              "ttsText": "Speaker 3 uses an app for staying positive that sends her a photo with a motivating message every day.",
+              "acceptedAnswers": ["3"],
+              "displayAnswer": "Speaker 3",
+              "hintVi": "Ứng dụng gửi bức ảnh kèm thông điệp tích cực.",
+              "explanationVi": "Theo Answer Key Audio 4.2: a — Speaker 3."
+            },
+            {
+              "id": "u4-list-ex1-q2",
+              "num": "b",
+              "prompt": "drinking water",
+              "ttsText": "Speaker 4 uses a drinking water reminder app and is really happy with it.",
+              "acceptedAnswers": ["4"],
+              "displayAnswer": "Speaker 4",
+              "hintVi": "Người nói số 4 rất hài lòng với app nhắc uống nước.",
+              "explanationVi": "Theo Answer Key Audio 4.2: b — Speaker 4."
+            },
+            {
+              "id": "u4-list-ex1-q3",
+              "num": "c",
+              "prompt": "saving money",
+              "ttsText": "Speaker 2 uses an app for saving money because they want to buy some new shoes.",
+              "acceptedAnswers": ["2"],
+              "displayAnswer": "Speaker 2",
+              "hintVi": "Người nói số 2 tiết kiệm tiền để mua giày mới.",
+              "explanationVi": "Theo Answer Key Audio 4.2: c — Speaker 2."
+            },
+            {
+              "id": "u4-list-ex1-q4",
+              "num": "d",
+              "prompt": "getting organized",
+              "ttsText": "Speaker 5 has a lot to do at work, so they use a getting organized app.",
+              "acceptedAnswers": ["5"],
+              "displayAnswer": "Speaker 5",
+              "hintVi": "Người nói số 5 có rất nhiều việc ở cơ quan nên cần sắp xếp công việc.",
+              "explanationVi": "Theo Answer Key Audio 4.2: d — Speaker 5."
+            },
+            {
+              "id": "u4-list-ex1-q5",
+              "num": "e",
+              "prompt": "counting steps",
+              "ttsText": "Speaker 1 uses a counting steps app that tells them to get up and move every hour.",
+              "acceptedAnswers": ["1"],
+              "displayAnswer": "Speaker 1",
+              "hintVi": "Người nói số 1 dùng ứng dụng đếm bước chân nhắc đứng dậy vận động mỗi giờ.",
+              "explanationVi": "Theo Answer Key Audio 4.2: e — Speaker 1."
+            }
+          ]
+        },
+        {
+          "id": "u4-list-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio 4.2: Listen again. Choose the correct option to complete the sentences.",
+          "instructionVi": "[Cần Audio / Tham khảo] Chọn thông tin đúng theo nội dung bài nghe Audio 4.2.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "u4-list-ex2-q1",
+              "num": "1",
+              "prompt": "Speaker 1's app tells them to move every <em>hour</em> / <em>hour and a half</em>.",
+              "options": [
+                { "value": "hour", "label": "hour" },
+                { "value": "hour and a half", "label": "hour and a half" }
+              ],
+              "acceptedAnswers": ["hour"],
+              "displayAnswer": "hour",
+              "hintVi": "Mỗi 1 tiếng đồng hồ.",
+              "explanationVi": "Theo Answer Key Audio 4.2: 1 hour."
+            },
+            {
+              "id": "u4-list-ex2-q2",
+              "num": "2",
+              "prompt": "Speaker 2 wants to buy some <em>coffee</em> / <em>new shoes</em>.",
+              "options": [
+                { "value": "coffee", "label": "coffee" },
+                { "value": "new shoes", "label": "new shoes" }
+              ],
+              "acceptedAnswers": ["new shoes"],
+              "displayAnswer": "new shoes",
+              "hintVi": "Tiết kiệm tiền thay vì mua cà phê để mua đôi giày mới.",
+              "explanationVi": "Theo Answer Key Audio 4.2: 2 new shoes."
+            },
+            {
+              "id": "u4-list-ex2-q3",
+              "num": "3",
+              "prompt": "Speaker 3's app sends her <em>a message</em> / <em>a photo with a message</em>.",
+              "options": [
+                { "value": "a message", "label": "a message" },
+                { "value": "a photo with a message", "label": "a photo with a message" }
+              ],
+              "acceptedAnswers": ["a photo with a message"],
+              "displayAnswer": "a photo with a message",
+              "hintVi": "Gửi cả hình ảnh kèm lời nhắn truyền cảm hứng.",
+              "explanationVi": "Theo Answer Key Audio 4.2: 3 a photo with a message."
+            },
+            {
+              "id": "u4-list-ex2-q4",
+              "num": "4",
+              "prompt": "Speaker 4 is <em>happy</em> / <em>unhappy</em> with their app.",
+              "options": [
+                { "value": "happy", "label": "happy" },
+                { "value": "unhappy", "label": "unhappy" }
+              ],
+              "acceptedAnswers": ["happy"],
+              "displayAnswer": "happy",
+              "hintVi": "Hài lòng vì uống đủ nước hơn mỗi ngày.",
+              "explanationVi": "Theo Answer Key Audio 4.2: 4 happy."
+            },
+            {
+              "id": "u4-list-ex2-q5",
+              "num": "5",
+              "prompt": "Speaker 5 has a lot to do at <em>home</em> / <em>work</em>.",
+              "options": [
+                { "value": "home", "label": "home" },
+                { "value": "work", "label": "work" }
+              ],
+              "acceptedAnswers": ["work"],
+              "displayAnswer": "work",
+              "hintVi": "Bận rộn với công việc ở chỗ làm.",
+              "explanationVi": "Theo Answer Key Audio 4.2: 5 work."
+            }
+          ]
+        },
+        {
+          "id": "u4-list-ex3",
+          "number": "3 & Learning to learn",
+          "requiresAudio": true,
+          "title": "Audio 4.2: Filler words reference & Using audio and video tools",
+          "instructionVi": "[Tham khảo Audio 4.2 & Tự luyện] Bảng đối chiếu số lần xuất hiện các từ đệm (fillers) trong Audio 4.2 và mẹo luyện nghe.",
+          "type": "writing",
+          "gradable": false,
+          "contextTable": {
+            "caption": "Exercise 3 — Filler Counts in Audio 4.2 (Answer Key p. 17)",
+            "headers": ["Filler word", "Ticks in Answer Key", "Count"],
+            "rows": [
+              ["1. y'know", "✓ ✓", "2 times"],
+              ["2. um", "✓ ✓ ✓ ✓", "4 times"],
+              ["3. er", "✓ ✓ ✓", "3 times"],
+              ["4. well", "✓ ✓", "2 times"],
+              ["5. like", "✓ ✓", "2 times"]
+            ]
+          },
+          "contextBox": {
+            "title": "LEARNING TO LEARN: LISTENING — Using audio and video tools",
+            "lines": [
+              "• Many audio players have an option to play the audio fast or slow. Try to listen to the fast version first. Listen to the slow version if you need help.",
+              "• Some videos have subtitles. It can help to turn these on or off. Try to use the subtitles in English."
+            ]
+          },
+          "prompts": [
+            { "id": "u4-list-l2l-p1", "label": "Try the tools in the box when watching English videos. Does the advice help you? How?" }
+          ],
+          "checklist": [
+            "Đã nắm được các từ đệm giao tiếp tự nhiên (y'know, um, er, well, like) để không bị bối rối khi nghe.",
+            "Đã thử dùng phụ đề tiếng Anh hoặc điều chỉnh tốc độ phát khi luyện nghe."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Notes (Students' own answers)",
+            "text": "Yes! Listening at normal speed first trains my ear for real conversations, and turning on English subtitles afterwards helps me catch weak forms and filler words like 'y'know' and 'well'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4-grammar-will",
+      "title": "Grammar: will and won't for promises, offers and spontaneous decisions",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-gram2-ex1",
+          "number": "1",
+          "title": "Match the statements (1–6) with the responses (a–f).",
+          "instructionVi": "Nối mỗi tình huống (1–6) với lời hồi đáp dùng 'will/won't' phù hợp nhất (a–f).",
+          "type": "matching",
+          "pool": [
+            { "value": "a", "label": "a. I won't call her before 10 a.m." },
+            { "value": "b", "label": "b. I'll explain it to you." },
+            { "value": "c", "label": "c. I'll give it to you soon." },
+            { "value": "d", "label": "d. I'll fix it for you." },
+            { "value": "e", "label": "e. I'll leave early." },
+            { "value": "f", "label": "f. I won't forget." }
+          ],
+          "questions": [
+            {
+              "id": "u4-gram2-ex1-q1",
+              "num": "1",
+              "prompt": "My window is broken.",
+              "ttsText": "My window is broken. I'll fix it for you.",
+              "acceptedAnswers": ["d"],
+              "displayAnswer": "d — I'll fix it for you.",
+              "hintVi": "Cửa sổ bị hỏng → đề nghị sửa giúp.",
+              "explanationVi": "Lời đề nghị sửa giúp cửa sổ: 'I'll fix it for you.' → d."
+            },
+            {
+              "id": "u4-gram2-ex1-q2",
+              "num": "2",
+              "prompt": "The traffic looks really bad.",
+              "ttsText": "The traffic looks really bad. I'll leave early.",
+              "acceptedAnswers": ["e"],
+              "displayAnswer": "e — I'll leave early.",
+              "hintVi": "Giao thông kẹt xe → quyết định xuất phát sớm.",
+              "explanationVi": "Quyết định tức thì khi thấy tắc đường: 'I'll leave early.' → e."
+            },
+            {
+              "id": "u4-gram2-ex1-q3",
+              "num": "3",
+              "prompt": "Don't forget to turn all the lights off.",
+              "ttsText": "Don't forget to turn all the lights off. I won't forget.",
+              "acceptedAnswers": ["f"],
+              "displayAnswer": "f — I won't forget.",
+              "hintVi": "Lời hứa sẽ không quên tắt đèn.",
+              "explanationVi": "Hứa không quên lời dặn: 'I won't forget.' → f."
+            },
+            {
+              "id": "u4-gram2-ex1-q4",
+              "num": "4",
+              "prompt": "I don't understand this at all.",
+              "ttsText": "I don't understand this at all. I'll explain it to you.",
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b — I'll explain it to you.",
+              "hintVi": "Không hiểu bài → đề nghị giải thích giúp.",
+              "explanationVi": "Đề nghị giải thích cho bạn hiểu: 'I'll explain it to you.' → b."
+            },
+            {
+              "id": "u4-gram2-ex1-q5",
+              "num": "5",
+              "prompt": "You still owe me £30.",
+              "ttsText": "You still owe me thirty pounds. I'll give it to you soon.",
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c — I'll give it to you soon.",
+              "hintVi": "Vẫn còn nợ 30 bảng → hứa sẽ sớm trả lại.",
+              "explanationVi": "Lời hứa trả tiền sớm: 'I'll give it to you soon.' → c."
+            },
+            {
+              "id": "u4-gram2-ex1-q6",
+              "num": "6",
+              "prompt": "She doesn't like early morning calls.",
+              "ttsText": "She doesn't like early morning calls. I won't call her before 10 a.m.",
+              "acceptedAnswers": ["a"],
+              "displayAnswer": "a — I won't call her before 10 a.m.",
+              "hintVi": "Cô ấy không thích bị gọi sớm → quyết định không gọi trước 10 giờ sáng.",
+              "explanationVi": "Quyết định tức thì dựa trên thông tin mới nghe: 'I won't call her before 10 a.m.' → a."
+            }
+          ]
+        },
+        {
+          "id": "u4-gram2-ex2",
+          "number": "2",
+          "title": "Match the statements (a–f) from Exercise 1 with their uses (1–3).",
+          "instructionVi": "Điền 2 chữ cái (từ a đến f ở Bài 1) tương ứng với mỗi công dụng của 'will/won't' (không phân biệt thứ tự).",
+          "type": "rewrite",
+          "contextBox": {
+            "title": "Statements (a–f) from Exercise 1",
+            "lines": [
+              "a. I won't call her before 10 a.m.",
+              "b. I'll explain it to you.",
+              "c. I'll give it to you soon.",
+              "d. I'll fix it for you.",
+              "e. I'll leave early.",
+              "f. I won't forget."
+            ]
+          },
+          "questions": [
+            {
+              "id": "u4-gram2-ex2-q1",
+              "num": "1",
+              "prompt": "<strong>promise</strong> (lời hứa):",
+              "pairInputs": { "separator": ",", "placeholders": ["Câu 1", "Câu 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["c", "f"],
+              "displayAnswer": "c, f",
+              "hintVi": "Hứa trả tiền sớm và hứa không quên tắt đèn.",
+              "explanationVi": "c ('I'll give it to you soon') và f ('I won't forget') là hai lời hứa (promises)."
+            },
+            {
+              "id": "u4-gram2-ex2-q2",
+              "num": "2",
+              "prompt": "<strong>offer</strong> (lời đề nghị giúp đỡ):",
+              "pairInputs": { "separator": ",", "placeholders": ["Câu 1", "Câu 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["b", "d"],
+              "displayAnswer": "b, d",
+              "hintVi": "Chủ động giúp giải thích bài và giúp sửa cửa sổ.",
+              "explanationVi": "b ('I'll explain it to you') và d ('I'll fix it for you') là hai lời đề nghị giúp đỡ (offers)."
+            },
+            {
+              "id": "u4-gram2-ex2-q3",
+              "num": "3",
+              "prompt": "<strong>decision</strong> (quyết định tức thì tại thời điểm nói):",
+              "pairInputs": { "separator": ",", "placeholders": ["Câu 1", "Câu 2"] },
+              "graderOptions": { "mode": "unordered-set", "splitOnAnd": true },
+              "acceptedAnswers": ["a", "e"],
+              "displayAnswer": "a, e",
+              "hintVi": "Quyết định không gọi trước 10h sáng và quyết định đi sớm vì tắc đường.",
+              "explanationVi": "a ('I won't call her before 10 a.m.') và e ('I'll leave early') là quyết định tức thì (spontaneous decisions)."
+            }
+          ]
+        },
+        {
+          "id": "u4-gram2-ex3",
+          "number": "3",
+          "title": "Complete the conversation with will/won't and these verbs. Use contracted forms.",
+          "instructionVi": "Hoàn thành hội thoại bằng dạng rút gọn ('ll + V hoặc won't + V) với các động từ trong hộp từ vựng.",
+          "type": "inline-cloze",
+          "wordBank": ["be", "check", "forget", "get", "have", "pick"],
+          "paragraphs": [
+            { "speaker": "A", "template": "We need more milk." },
+            { "speaker": "B", "template": "I {{u4-gram2-ex3-q1}} some on the way home." },
+            { "speaker": "A", "template": "Thanks. Can you get me a new notebook too?" },
+            { "speaker": "B", "template": "OK. I {{u4-gram2-ex3-q2}} a look. Do we need anything else?" },
+            { "speaker": "A", "template": "I {{u4-gram2-ex3-q3}} the fridge. No. We're OK. Don't forget I have band practice tonight." },
+            { "speaker": "B", "template": "Don't worry. I {{u4-gram2-ex3-q4}}! I {{u4-gram2-ex3-q5}} you up at 5 p.m." },
+            { "speaker": "A", "template": "OK. I {{u4-gram2-ex3-q6}} outside the house at 5 p.m. exactly!" }
+          ],
+          "questions": [
+            {
+              "id": "u4-gram2-ex3-q1",
+              "num": "1",
+              "examPrompt": "A: We need more milk. — B: I ________ (will/won't + be/check/forget/get/have/pick — contracted) some on the way home.",
+              "acceptedAnswers": ["'ll get", "I'll get"],
+              "displayAnswer": "'ll get",
+              "hintVi": "Mua sữa trên đường về nhà: get some.",
+              "explanationVi": "I'll get some on the way home ('ll get)."
+            },
+            {
+              "id": "u4-gram2-ex3-q2",
+              "num": "2",
+              "examPrompt": "A: Can you get me a new notebook too? — B: OK. I ________ a look.",
+              "acceptedAnswers": ["'ll have", "I'll have"],
+              "displayAnswer": "'ll have",
+              "hintVi": "Cụm cố định: '___ a look' (xem thử/tìm thử).",
+              "explanationVi": "Cụm 'have a look' → I'll have ('ll have)."
+            },
+            {
+              "id": "u4-gram2-ex3-q3",
+              "num": "3",
+              "examPrompt": "B: Do we need anything else? — A: I ________ the fridge. No. We're OK.",
+              "acceptedAnswers": ["'ll check", "I'll check"],
+              "displayAnswer": "'ll check",
+              "hintVi": "Kiểm tra tủ lạnh ngay lúc nói.",
+              "explanationVi": "Quyết định tức thì kiểm tra tủ lạnh: I'll check ('ll check)."
+            },
+            {
+              "id": "u4-gram2-ex3-q4",
+              "num": "4",
+              "examPrompt": "A: Don't forget I have band practice tonight. — B: Don't worry. I ________!",
+              "acceptedAnswers": ["won't forget", "I won't forget"],
+              "displayAnswer": "won't forget",
+              "hintVi": "Hứa sẽ không quên (dạng phủ định rút gọn).",
+              "explanationVi": "Lời hứa phủ định: I won't forget!"
+            },
+            {
+              "id": "u4-gram2-ex3-q5",
+              "num": "5",
+              "examPrompt": "B: Don't worry. I won't forget! I ________ you up at 5 p.m.",
+              "acceptedAnswers": ["'ll pick", "I'll pick"],
+              "displayAnswer": "'ll pick",
+              "hintVi": "Cụm động từ '___ someone up' = đón ai đó bằng xe.",
+              "explanationVi": "pick someone up (đón ai) → I'll pick ('ll pick)."
+            },
+            {
+              "id": "u4-gram2-ex3-q6",
+              "num": "6",
+              "examPrompt": "A: OK. I ________ outside the house at 5 p.m. exactly!",
+              "acceptedAnswers": ["'ll be", "I'll be"],
+              "displayAnswer": "'ll be",
+              "hintVi": "Hứa sẽ có mặt ở ngoài nhà đúng 5 giờ chiều.",
+              "explanationVi": "be outside the house → I'll be ('ll be)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4-pronunciation-pb",
+      "title": "Pronunciation: Saying words beginning with /p/ and /b/",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio 4.3 — Luyện phát âm phụ âm bật hơi vô thanh /p/ và phụ âm hữu thanh /b/ qua giọng đọc chuẩn TTS.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-pron2-ex1",
+          "number": "1 & Learning to learn",
+          "requiresAudio": true,
+          "title": "Audio 4.3: Look at the table. Notice the words with a /p/ or a /b/ sound. Listen and repeat.",
+          "instructionVi": "Bấm trực tiếp vào từng từ trong bảng bên dưới để nghe phát âm mẫu (Web Speech API) và đọc nhại lại.",
+          "type": "writing",
+          "gradable": false,
+          "pronunciationTable": {
+            "headers": ["/p/ (voiceless bilabial plosive)", "/b/ (voiced bilabial plosive)"],
+            "rows": [
+              ["please", "before"],
+              ["plan", "bread"],
+              ["put", "book"],
+              ["past", "but"],
+              ["paint", "billionaire"],
+              ["positive", "because"]
+            ]
+          },
+          "contextBox": {
+            "title": "LEARNING TO LEARN: PRONUNCIATION — Practising pronunciation outside the classroom",
+            "lines": [
+              "• Write a list of words with the sound that is difficult for you. Use an online dictionary or translator to find an example of someone saying the words. Listen and repeat the words.",
+              "• Now record yourself saying the words. Listen to your recording. Then listen to the online example. Do this a few times to practise."
+            ]
+          },
+          "prompts": [
+            { "id": "u4-pron2-notes", "label": "Ghi chú thêm các cặp từ có âm khó với bạn (ví dụ /p/ vs /b/, /iː/ vs /ɪ/):" }
+          ],
+          "checklist": [
+            "Đã bấm 🔊 nghe và đọc to rõ cả 12 từ cột /p/ và /b/.",
+            "Cảm nhận được luồng hơi bật ra ở âm /p/ (please, plan, put) và độ rung dây thanh ở âm /b/ (before, bread, book)."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Pronunciation Tip (Students' own answers)",
+            "text": "Tip: Hold a piece of paper in front of your mouth. When you say /p/ (please, plan, paint), the puff of air makes the paper move noticeably; when you say /b/ (before, bread, book), your vocal cords vibrate and less air escapes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4-writing",
+      "title": "Writing: Personal goals forum response",
+      "skill": "Writing",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "u4-writ-ex1",
+          "number": "1",
+          "title": "Add one apostrophe (') to each sentence.",
+          "instructionVi": "Mỗi câu dưới đây bị thiếu đúng MỘT dấu nháy đơn ('). Hãy chèn dấu nháy đơn vào đúng vị trí (bấm 'Chèn câu gốc' để sửa cực nhanh).",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "u4-writ-ex1-q1",
+              "num": "1",
+              "prompt": "Its really hard to understand everything.",
+              "prefillText": "Its really hard to understand everything.",
+              "ttsText": "It's really hard to understand everything.",
+              "acceptedAnswers": ["It's really hard to understand everything."],
+              "displayAnswer": "It's really hard to understand everything.",
+              "hintVi": "'Its' ở đây là viết tắt của 'It is'.",
+              "explanationVi": "Viết tắt của 'It is' phải có dấu nháy đơn: It's."
+            },
+            {
+              "id": "u4-writ-ex1-q2",
+              "num": "2",
+              "prompt": "Id love to study science at a university in Australia.",
+              "prefillText": "Id love to study science at a university in Australia.",
+              "ttsText": "I'd love to study science at a university in Australia.",
+              "acceptedAnswers": ["I'd love to study science at a university in Australia."],
+              "displayAnswer": "I'd love to study science at a university in Australia.",
+              "hintVi": "'Id' là viết tắt của 'I would'.",
+              "explanationVi": "Viết tắt của 'I would' là I'd (I'd love to...)."
+            },
+            {
+              "id": "u4-writ-ex1-q3",
+              "num": "3",
+              "prompt": "Youre starting that course next month.",
+              "prefillText": "Youre starting that course next month.",
+              "ttsText": "You're starting that course next month.",
+              "acceptedAnswers": ["You're starting that course next month."],
+              "displayAnswer": "You're starting that course next month.",
+              "hintVi": "'Youre' là viết tắt của 'You are'.",
+              "explanationVi": "Viết tắt của 'You are' là You're."
+            },
+            {
+              "id": "u4-writ-ex1-q4",
+              "num": "4",
+              "prompt": "Is this Annabels laptop?",
+              "prefillText": "Is this Annabels laptop?",
+              "ttsText": "Is this Annabel's laptop?",
+              "acceptedAnswers": ["Is this Annabel's laptop?"],
+              "displayAnswer": "Is this Annabel's laptop?",
+              "hintVi": "Sở hữu cách chỉ chiếc laptop của Annabel.",
+              "explanationVi": "Sở hữu cách của danh từ riêng Annabel: Annabel's laptop."
+            },
+            {
+              "id": "u4-writ-ex1-q5",
+              "num": "5",
+              "prompt": "Hes going to learn online.",
+              "prefillText": "Hes going to learn online.",
+              "ttsText": "He's going to learn online.",
+              "acceptedAnswers": ["He's going to learn online."],
+              "displayAnswer": "He's going to learn online.",
+              "hintVi": "'Hes' là viết tắt của 'He is'.",
+              "explanationVi": "Viết tắt của 'He is' là He's."
+            }
+          ]
+        },
+        {
+          "id": "u4-writ-ex2",
+          "number": "2, 3 & 4",
+          "title": "Read the forum posts (Topic: personal goals) and write a response (30–50 words).",
+          "instructionVi": "Chọn 1 bài đăng trên diễn đàn và viết phản hồi từ 30–50 từ chia sẻ mục tiêu cá nhân của bạn.",
+          "type": "writing",
+          "gradable": false,
+          "wordCountTarget": { "min": 30, "max": 50 },
+          "contextBox": {
+            "title": "Forum Posts — Topic: personal goals",
+            "lines": [
+              "• Carlos2022: I'd love to move overseas to study. I want to study maths. What about you? What would you love to do?",
+              "• RachidF: I live in France. I don't know many people who speak English. I need to find some people to practise with. How often do you speak English? Who do you speak to?",
+              "• Frieda: I'm learning to drive, but it's really hard for me. I need to improve a lot before my driving test! What do you need to improve?",
+              "• Naser: I want to get fit. I try to go running twice a week and I'm learning to swim. What's your personal goal?"
+            ]
+          },
+          "prompts": [
+            { "id": "u4-writ-ex3-reply", "label": "Your Forum Response (Target: 30–50 words):", "rows": 5 }
+          ],
+          "checklist": [
+            "Are the spelling and punctuation (especially apostrophes!) correct?",
+            "Are the grammar and vocabulary correct?",
+            "Does your response include a clear personal goal, answer the poster's question, and use language for talking about goals (I'd love to, I want to, I'm going to...)?"
+          ],
+          "modelAnswer": {
+            "title": "Model Answer (Answer Key p. 17) — Reply to Post 1 (Carlos2022)",
+            "ttsText": "Post 1: I dream of learning lots of languages. I can already speak English, Arabic and Mandarin Chinese. I want to learn Spanish next and I want to study in South America next year.",
+            "text": "Post 1\nI dream of learning lots of languages. I can already speak English, Arabic and Mandarin Chinese. I want to learn Spanish next and I want to study in South America next year."
+          }
+        },
+        {
+          "id": "u4-writ-l2l",
+          "number": "Learning to learn",
+          "title": "Setting learning goals",
+          "instructionVi": "Thiết lập mục tiêu chính (Main goal) và các mục tiêu nhỏ hàng tuần/tháng (Mini-goals) cho việc học tiếng Anh (Students' own answers).",
+          "type": "writing",
+          "gradable": false,
+          "contextBox": {
+            "title": "LEARNING TO LEARN: SETTING LEARNING GOALS",
+            "lines": [
+              "Main goal: progress to Intermediate level",
+              "Mini-goal (every week): • vocabulary: learn ten new words",
+              "Mini-goals (every month): • grammar: practise one grammar point • reading: read one article • listening: listen to one podcast • speaking: chat to my friends from English class • writing: write five messages on social media • pronunciation: practise one sound"
+            ]
+          },
+          "prompts": [
+            { "id": "u4-l2l-goals", "label": "Choose one main language learning goal and list your weekly/monthly mini-goals:" }
+          ],
+          "checklist": [
+            "Đã đặt 1 mục tiêu lớn rõ ràng và chia nhỏ thành các mini-goals khả thi hàng tuần/hàng tháng."
+          ],
+          "modelAnswer": {
+            "title": "Answer Key & Sample Goal Plan (Students' own answers)",
+            "text": "Main goal: Pass my English final exam with at least 8.5/10.\nWeekly mini-goals:\n• Review 15 vocabulary words from Units 1–5.\n• Complete two grammar exercises and check my Mistakes Notebook.\nMonthly mini-goals:\n• Write two short paragraphs (50–100 words) and listen to two short English podcasts."
+          }
+        }
+      ]
+    }
+  ]
+}

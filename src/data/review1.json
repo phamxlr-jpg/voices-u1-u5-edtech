@@ -1,0 +1,811 @@
+{
+  "id": "review1",
+  "code": "Review 1",
+  "title": "Review 1 (Units 1 & 2)",
+  "subtitle": "Vocabulary • Grammar • Reading • Listening • Pronunciation",
+  "sections": [
+    {
+      "id": "r1-vocabulary",
+      "title": "Vocabulary: Personality & School subjects",
+      "skill": "Vocabulary",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r1-vocab-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio R1.1: Listen to the conversation extracts and complete the sentences with these personality adjectives.",
+          "instructionVi": "[Cần Audio / Tham khảo] Điền tính từ chỉ tính cách từ hộp gợi ý. Bấm 🔊 trên từng câu để nghe trích đoạn hội thoại tham khảo.",
+          "type": "inline-cloze",
+          "wordBank": ["confident", "creative", "friendly", "honest", "patient", "reliable", "serious"],
+          "paragraphs": [
+            { "template": "1. The second woman is {{r1-vocab-ex1-q1}}." },
+            { "template": "2. Carla is {{r1-vocab-ex1-q2}}." },
+            { "template": "3. Maria is {{r1-vocab-ex1-q3}}." },
+            { "template": "4. The man is {{r1-vocab-ex1-q4}}." },
+            { "template": "5. The man is {{r1-vocab-ex1-q5}}." },
+            { "template": "6. Marta is {{r1-vocab-ex1-q6}}." },
+            { "template": "7. The man is {{r1-vocab-ex1-q7}}." }
+          ],
+          "questions": [
+            {
+              "id": "r1-vocab-ex1-q1",
+              "num": "1",
+              "examPrompt": "[Audio R1.1] 1. The second woman always tells the truth — she is ________.",
+              "ttsText": "Extract 1: She always tells the truth, even when it's difficult. The second woman is honest.",
+              "acceptedAnswers": ["honest"],
+              "displayAnswer": "honest",
+              "hintVi": "Người luôn nói sự thật, trung thực.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 1 honest (trung thực)."
+            },
+            {
+              "id": "r1-vocab-ex1-q2",
+              "num": "2",
+              "examPrompt": "[Audio R1.1] 2. Carla always does what she promises — Carla is ________.",
+              "ttsText": "Extract 2: You can always trust Carla to be on time and finish her work. Carla is reliable.",
+              "acceptedAnswers": ["reliable"],
+              "displayAnswer": "reliable",
+              "hintVi": "Người đáng tin cậy, luôn giữ lời.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 2 reliable (đáng tin cậy)."
+            },
+            {
+              "id": "r1-vocab-ex1-q3",
+              "num": "3",
+              "examPrompt": "[Audio R1.1] 3. Maria loves talking and smiling to everyone — Maria is ________.",
+              "ttsText": "Extract 3: Maria smiles and talks warmly to everyone new at work. Maria is friendly.",
+              "acceptedAnswers": ["friendly"],
+              "displayAnswer": "friendly",
+              "hintVi": "Thân thiện, hòa đồng.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 3 friendly (thân thiện)."
+            },
+            {
+              "id": "r1-vocab-ex1-q4",
+              "num": "4",
+              "examPrompt": "[Audio R1.1] 4. He believes in his abilities and isn't nervous — The man is ________.",
+              "ttsText": "Extract 4: I'm not nervous about speaking in front of a hundred people! The man is confident.",
+              "acceptedAnswers": ["confident"],
+              "displayAnswer": "confident",
+              "hintVi": "Tự tin vào bản thân.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 4 confident (tự tin)."
+            },
+            {
+              "id": "r1-vocab-ex1-q5",
+              "num": "5",
+              "examPrompt": "[Audio R1.1] 5. He rarely jokes and thinks carefully about work — The man is ________.",
+              "ttsText": "Extract 5: He doesn't joke around much at the office; he focuses on his work. The man is serious.",
+              "acceptedAnswers": ["serious"],
+              "displayAnswer": "serious",
+              "hintVi": "Nghiêm túc.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 5 serious (nghiêm túc)."
+            },
+            {
+              "id": "r1-vocab-ex1-q6",
+              "num": "6",
+              "examPrompt": "[Audio R1.1] 6. Marta has lots of original artistic ideas — Marta is ________.",
+              "ttsText": "Extract 6: Marta always has wonderful new ideas for designs and stories. Marta is creative.",
+              "acceptedAnswers": ["creative"],
+              "displayAnswer": "creative",
+              "hintVi": "Giàu tính sáng tạo.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 6 creative (sáng tạo)."
+            },
+            {
+              "id": "r1-vocab-ex1-q7",
+              "num": "7",
+              "examPrompt": "[Audio R1.1] 7. He doesn't mind waiting calmly for a long time — The man is ________.",
+              "ttsText": "Extract 7: Take your time, I'm happy to wait and explain it again slowly. The man is patient.",
+              "acceptedAnswers": ["patient"],
+              "displayAnswer": "patient",
+              "hintVi": "Kiên nhẫn, không nóng vội.",
+              "explanationVi": "Theo Answer Key Audio R1.1: 7 patient (kiên nhẫn)."
+            }
+          ]
+        },
+        {
+          "id": "r1-vocab-ex2",
+          "number": "2",
+          "title": "Complete the definitions with these words.",
+          "instructionVi": "Điền đúng tên môn học từ hộp từ vựng tương ứng với mỗi định nghĩa (1–10).",
+          "type": "inline-cloze",
+          "wordBank": ["art", "biology", "chemistry", "drama", "geography", "history", "IT", "maths", "PE", "physics"],
+          "paragraphs": [
+            { "template": "1. {{r1-vocab-ex2-q1}}: learning about the past" },
+            { "template": "2. {{r1-vocab-ex2-q2}}: computers, internet and technology" },
+            { "template": "3. {{r1-vocab-ex2-q3}}: using numbers" },
+            { "template": "4. {{r1-vocab-ex2-q4}}: acting, dancing and singing" },
+            { "template": "5. {{r1-vocab-ex2-q5}}: the study of places around the world" },
+            { "template": "6. {{r1-vocab-ex2-q6}}: drawing, painting and photography" },
+            { "template": "7. {{r1-vocab-ex2-q7}}: the science of living things" },
+            { "template": "8. {{r1-vocab-ex2-q8}}: the science of different substances, e.g. water" },
+            { "template": "9. {{r1-vocab-ex2-q9}}: sports and exercise" },
+            { "template": "10. {{r1-vocab-ex2-q10}}: the science of energy" }
+          ],
+          "questions": [
+            {
+              "id": "r1-vocab-ex2-q1",
+              "num": "1",
+              "examPrompt": "________: learning about the past",
+              "acceptedAnswers": ["history"],
+              "displayAnswer": "history",
+              "hintVi": "Môn học tìm hiểu về quá khứ.",
+              "explanationVi": "history = Lịch sử (learning about the past)."
+            },
+            {
+              "id": "r1-vocab-ex2-q2",
+              "num": "2",
+              "examPrompt": "________: computers, internet and technology",
+              "acceptedAnswers": ["IT"],
+              "displayAnswer": "IT",
+              "hintVi": "Viết tắt 2 chữ cái của Information Technology.",
+              "explanationVi": "IT = Công nghệ thông tin (computers, internet and technology)."
+            },
+            {
+              "id": "r1-vocab-ex2-q3",
+              "num": "3",
+              "examPrompt": "________: using numbers",
+              "acceptedAnswers": ["maths", "math"],
+              "displayAnswer": "maths",
+              "hintVi": "Môn học sử dụng các con số.",
+              "explanationVi": "maths = Toán học (using numbers)."
+            },
+            {
+              "id": "r1-vocab-ex2-q4",
+              "num": "4",
+              "examPrompt": "________: acting, dancing and singing",
+              "acceptedAnswers": ["drama"],
+              "displayAnswer": "drama",
+              "hintVi": "Môn kịch nghệ / biểu diễn.",
+              "explanationVi": "drama = Kịch nghệ (acting, dancing and singing)."
+            },
+            {
+              "id": "r1-vocab-ex2-q5",
+              "num": "5",
+              "examPrompt": "________: the study of places around the world",
+              "acceptedAnswers": ["geography"],
+              "displayAnswer": "geography",
+              "hintVi": "Nghiên cứu về các địa điểm trên thế giới.",
+              "explanationVi": "geography = Địa lý (the study of places around the world)."
+            },
+            {
+              "id": "r1-vocab-ex2-q6",
+              "num": "6",
+              "examPrompt": "________: drawing, painting and photography",
+              "acceptedAnswers": ["art"],
+              "displayAnswer": "art",
+              "hintVi": "Vẽ, hội họa và nhiếp ảnh.",
+              "explanationVi": "art = Mỹ thuật / Nghệ thuật."
+            },
+            {
+              "id": "r1-vocab-ex2-q7",
+              "num": "7",
+              "examPrompt": "________: the science of living things",
+              "acceptedAnswers": ["biology"],
+              "displayAnswer": "biology",
+              "hintVi": "Khoa học về các sinh vật sống.",
+              "explanationVi": "biology = Sinh học (the science of living things)."
+            },
+            {
+              "id": "r1-vocab-ex2-q8",
+              "num": "8",
+              "examPrompt": "________: the science of different substances, e.g. water",
+              "acceptedAnswers": ["chemistry"],
+              "displayAnswer": "chemistry",
+              "hintVi": "Khoa học về các chất (như nước, hợp chất...).",
+              "explanationVi": "chemistry = Hóa học (the science of different substances)."
+            },
+            {
+              "id": "r1-vocab-ex2-q9",
+              "num": "9",
+              "examPrompt": "________: sports and exercise",
+              "acceptedAnswers": ["PE"],
+              "displayAnswer": "PE",
+              "hintVi": "Viết tắt của Physical Education.",
+              "explanationVi": "PE = Thể dục (sports and exercise)."
+            },
+            {
+              "id": "r1-vocab-ex2-q10",
+              "num": "10",
+              "examPrompt": "________: the science of energy",
+              "acceptedAnswers": ["physics"],
+              "displayAnswer": "physics",
+              "hintVi": "Khoa học về năng lượng, lực, điện.",
+              "explanationVi": "physics = Vật lý (the science of energy)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1-grammar",
+      "title": "Grammar: Present & Past tenses review",
+      "skill": "Grammar",
+      "requiresAudio": false,
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r1-gram-ex1",
+          "number": "1",
+          "title": "Complete the text with the present simple or continuous form of the verbs.",
+          "instructionVi": "Hoàn thành đoạn giới thiệu của Francisco bằng thì Hiện tại đơn hoặc Hiện tại tiếp diễn (lưu ý câu 2 & 3 là câu hỏi với chủ ngữ 'you').",
+          "type": "inline-cloze",
+          "paragraphs": [
+            {
+              "speaker": "Prompt",
+              "template": "Tell us about yourself! Who {{r1-gram-ex1-q1}} (be) you? What {{r1-gram-ex1-q2}} (do) at the moment? What {{r1-gram-ex1-q3}} (like) doing in your free time?"
+            },
+            {
+              "speaker": "Francisco",
+              "template": "My name is Francisco. I {{r1-gram-ex1-q4}} (be) a salesperson from Salvador, in Brazil. I {{r1-gram-ex1-q5}} (usually / travel) a lot for my work, but today, I {{r1-gram-ex1-q6}} (work) at home. After work, I {{r1-gram-ex1-q7}} (often / play) computer games with my friends online. My best online friend is Hosein. He {{r1-gram-ex1-q8}} (usually / be) friendly, but he is very serious about computer games. He {{r1-gram-ex1-q9}} (not like) it when he loses! Right now, I {{r1-gram-ex1-q10}} (practise) a game so I can win!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "r1-gram-ex1-q1",
+              "num": "1",
+              "verbHint": "be",
+              "examPrompt": "Tell us about yourself! Who ________ (be) you?",
+              "acceptedAnswers": ["are"],
+              "displayAnswer": "are",
+              "hintVi": "Who ___ you?",
+              "explanationVi": "Câu hỏi với 'you' dùng 'are': 'Who are you?'"
+            },
+            {
+              "id": "r1-gram-ex1-q2",
+              "num": "2",
+              "verbHint": "do",
+              "examPrompt": "What ________ (you / do) at the moment?",
+              "acceptedAnswers": ["are you doing"],
+              "displayAnswer": "are you doing",
+              "hintVi": "Câu hỏi với chủ ngữ 'you' và dấu hiệu 'at the moment'.",
+              "explanationVi": "Câu hỏi Hiện tại tiếp diễn (chủ ngữ 'you'): 'What are you doing at the moment?'"
+            },
+            {
+              "id": "r1-gram-ex1-q3",
+              "num": "3",
+              "verbHint": "like",
+              "examPrompt": "What ________ (you / like) doing in your free time?",
+              "acceptedAnswers": ["do you like"],
+              "displayAnswer": "do you like",
+              "hintVi": "Câu hỏi Hiện tại đơn về sở thích với chủ ngữ 'you'.",
+              "explanationVi": "Hỏi về sở thích lúc rảnh rỗi dùng Hiện tại đơn: 'What do you like doing in your free time?'"
+            },
+            {
+              "id": "r1-gram-ex1-q4",
+              "num": "4",
+              "verbHint": "be",
+              "examPrompt": "My name is Francisco. I ________ (be) a salesperson from Salvador, in Brazil.",
+              "acceptedAnswers": ["am", "'m"],
+              "displayAnswer": "am / 'm",
+              "hintVi": "I + am / 'm.",
+              "explanationVi": "Giới thiệu nghề nghiệp ở hiện tại: 'I am / I'm a salesperson'."
+            },
+            {
+              "id": "r1-gram-ex1-q5",
+              "num": "5",
+              "verbHint": "usually / travel",
+              "examPrompt": "I ________ (usually / travel) a lot for my work...",
+              "acceptedAnswers": ["usually travel"],
+              "displayAnswer": "usually travel",
+              "hintVi": "Thói quen công việc với 'usually'.",
+              "explanationVi": "Hiện tại đơn với trạng từ tần suất: 'usually travel'."
+            },
+            {
+              "id": "r1-gram-ex1-q6",
+              "num": "6",
+              "verbHint": "work",
+              "examPrompt": "...but today, I ________ (work) at home.",
+              "acceptedAnswers": ["am working", "'m working"],
+              "displayAnswer": "am working / 'm working",
+              "hintVi": "'but today' chỉ hành động tạm thời hôm nay khác với thường ngày.",
+              "explanationVi": "'today' chỉ tình huống tạm thời → Hiện tại tiếp diễn: 'am working' / ''m working'."
+            },
+            {
+              "id": "r1-gram-ex1-q7",
+              "num": "7",
+              "verbHint": "often / play",
+              "examPrompt": "After work, I ________ (often / play) computer games with my friends online.",
+              "acceptedAnswers": ["often play"],
+              "displayAnswer": "often play",
+              "hintVi": "Thói quen sau giờ làm việc với 'often'.",
+              "explanationVi": "Thói quen lặp lại dùng Hiện tại đơn: 'often play'."
+            },
+            {
+              "id": "r1-gram-ex1-q8",
+              "num": "8",
+              "verbHint": "usually / be",
+              "examPrompt": "He ________ (usually / be) friendly, but he is very serious about computer games.",
+              "acceptedAnswers": ["is usually", "'s usually"],
+              "displayAnswer": "is usually / 's usually",
+              "hintVi": "Chú ý vị trí: động từ 'to be' đứng TRƯỚC 'usually'!",
+              "explanationVi": "Trạng từ tần suất 'usually' luôn đứng SAU động từ to be: 'is usually' / ''s usually'."
+            },
+            {
+              "id": "r1-gram-ex1-q9",
+              "num": "9",
+              "verbHint": "not like",
+              "examPrompt": "He ________ (not like) it when he loses!",
+              "acceptedAnswers": ["does not like", "doesn't like"],
+              "displayAnswer": "does not like / doesn't like",
+              "hintVi": "'like' là stative verb, chia phủ định ngôi thứ 3 số ít 'He'.",
+              "explanationVi": "Chủ ngữ 'He' ở Hiện tại đơn phủ định: 'doesn't like' / 'does not like'."
+            },
+            {
+              "id": "r1-gram-ex1-q10",
+              "num": "10",
+              "verbHint": "practise",
+              "examPrompt": "Right now, I ________ (practise) a game so I can win!",
+              "acceptedAnswers": ["am practising", "'m practising", "am practicing", "'m practicing"],
+              "displayAnswer": "am practising / 'm practising",
+              "hintVi": "Dấu hiệu 'Right now' ở đầu câu (bỏ 'e' ở cuối 'practise' trước khi thêm '-ing').",
+              "explanationVi": "'Right now' → Hiện tại tiếp diễn: 'am practising' / ''m practising'."
+            }
+          ]
+        },
+        {
+          "id": "r1-gram-ex2",
+          "number": "2",
+          "title": "Choose the correct option to complete the sentences.",
+          "instructionVi": "Chọn đáp án đúng (a, b hoặc c) để hoàn thành câu.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "r1-gram-ex2-q1",
+              "num": "1",
+              "prompt": "________ a good student?",
+              "options": [
+                { "value": "a", "label": "a. You were" },
+                { "value": "b", "label": "b. Were you" },
+                { "value": "c", "label": "c. You are" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. Were you",
+              "hintVi": "Đây là câu hỏi (có dấu ? ở cuối) nên cần đảo động từ to be lên trước chủ ngữ.",
+              "explanationVi": "Câu hỏi nghi vấn với to be: 'Were you a good student?'"
+            },
+            {
+              "id": "r1-gram-ex2-q2",
+              "num": "2",
+              "prompt": "I ________ the door after I got home.",
+              "options": [
+                { "value": "a", "label": "a. was lock" },
+                { "value": "b", "label": "b. locked" },
+                { "value": "c", "label": "c. lock" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. locked",
+              "hintVi": "Mệnh đề sau dùng quá khứ đơn 'got home'.",
+              "explanationVi": "Sự việc trong quá khứ ('after I got home') dùng Quá khứ đơn: 'locked'."
+            },
+            {
+              "id": "r1-gram-ex2-q3",
+              "num": "3",
+              "prompt": "________ practise new vocabulary?",
+              "options": [
+                { "value": "a", "label": "a. When you" },
+                { "value": "b", "label": "b. When you do" },
+                { "value": "c", "label": "c. When do you" }
+              ],
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c. When do you",
+              "hintVi": "Cấu trúc câu hỏi Wh- ở hiện tại đơn: Wh- + do/does + S + V?",
+              "explanationVi": "Trật tự câu hỏi đúng: 'When do you practise new vocabulary?'"
+            },
+            {
+              "id": "r1-gram-ex2-q4",
+              "num": "4",
+              "prompt": "She ________ his phone number.",
+              "options": [
+                { "value": "a", "label": "a. not know" },
+                { "value": "b", "label": "b. didn't knew" },
+                { "value": "c", "label": "c. didn't know" }
+              ],
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c. didn't know",
+              "hintVi": "Sau trợ động từ 'didn't' động từ phải ở dạng nguyên mẫu.",
+              "explanationVi": "didn't + V nguyên mẫu → 'didn't know'."
+            },
+            {
+              "id": "r1-gram-ex2-q5",
+              "num": "5",
+              "prompt": "________ live in Kuwait?",
+              "options": [
+                { "value": "a", "label": "a. He does" },
+                { "value": "b", "label": "b. Do he" },
+                { "value": "c", "label": "c. Does he" }
+              ],
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c. Does he",
+              "hintVi": "Câu hỏi Yes/No Hiện tại đơn với chủ ngữ ngôi thứ 3 số ít 'he'.",
+              "explanationVi": "Chủ ngữ 'he' dùng trợ động từ 'Does' đứng đầu câu hỏi: 'Does he live in Kuwait?'"
+            },
+            {
+              "id": "r1-gram-ex2-q6",
+              "num": "6",
+              "prompt": "We ________ the new memory tips last night.",
+              "options": [
+                { "value": "a", "label": "a. try" },
+                { "value": "b", "label": "b. tries" },
+                { "value": "c", "label": "c. tried" }
+              ],
+              "acceptedAnswers": ["c"],
+              "displayAnswer": "c. tried",
+              "hintVi": "Dấu hiệu thời gian quá khứ 'last night'.",
+              "explanationVi": "'last night' → Quá khứ đơn của 'try' là 'tried'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1-reading",
+      "title": "Reading: Social media posts about memory",
+      "skill": "Reading",
+      "requiresAudio": false,
+      "layout": "reading-split",
+      "passage": {
+        "title": "Social Media Posts — Ari, Hieu & Lucia",
+        "ttsText": "Ari: Hi, I'm Ari. I'm a language teacher and I live in New Zealand. I love languages. I am studying Arabic at the moment, but the new alphabet is difficult for me. I try to copy all the letters and words so I can remember them. I had a test last week though and I only got 3 out of 20! Hieu: I'm Hieu. I'm from Vietnam. I am a student. I am studying physics and chemistry. I need to remember lots of words for different chemicals, but it's difficult. For my last test, I drew pictures in my notebook to help me. That worked well. I didn't remember some of the maths for my physics test, though. It was too hard! Lucia: I'm Lucia. I'm a history professor. At the moment, I'm working at a university in Argentina. I think my memory is OK, but I'm not good at remembering important dates. I usually try to be creative when I need to memorize dates. When I was a student, I made little songs in my head. Maybe it isn't very academic, but it works!",
+        "blocks": [
+          {
+            "author": "Ari",
+            "meta": "Language teacher • New Zealand",
+            "text": "Hi, I'm Ari. I'm a language teacher and I live in New Zealand. I love languages. I am studying Arabic at the moment, but the new alphabet is difficult for me. I try to copy all the letters and words so I can remember them. I had a test last week though and I only got 3 out of 20!"
+          },
+          {
+            "author": "Hieu",
+            "meta": "Student • Vietnam",
+            "text": "I'm Hieu. I'm from Vietnam. I am a student. I am studying physics and chemistry. I need to remember lots of words for different chemicals, but it's difficult. For my last test, I drew pictures in my notebook to help me. That worked well. I didn't remember some of the maths for my physics test, though. It was too hard!"
+          },
+          {
+            "author": "Lucia",
+            "meta": "History professor • Argentina",
+            "text": "I'm Lucia. I'm a history professor. At the moment, I'm working at a university in Argentina. I think my memory is OK, but I'm not good at remembering important dates. I usually try to be creative when I need to memorize dates. When I was a student, I made little songs in my head. Maybe it isn't very academic, but it works!"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "r1-read-ex1",
+          "number": "1",
+          "title": "Read the social media posts quickly. Which is the best question for the posts? Tick (✓) the correct answer.",
+          "instructionVi": "Chọn câu hỏi chủ đề phù hợp nhất với cả 3 bài đăng.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "r1-read-ex1-q1",
+              "num": "1",
+              "prompt": "Which is the best question for the posts?",
+              "options": [
+                { "value": "a", "label": "a. Who are you? Tell us about yourself." },
+                { "value": "b", "label": "b. How good is your memory?" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. How good is your memory?",
+              "hintVi": "Cả 3 người đều kể về cách họ ghi nhớ từ vựng, chữ cái, hóa chất hoặc ngày tháng lịch sử.",
+              "explanationVi": "Cả Ari, Hieu và Lucia đều chia sẻ trải nghiệm và mẹo ghi nhớ thông tin → 'How good is your memory?'"
+            }
+          ]
+        },
+        {
+          "id": "r1-read-ex2",
+          "number": "2",
+          "title": "Read the posts again. Answer the questions with a name from the posts.",
+          "instructionVi": "Điền tên nhân vật đúng (Ari, Hieu hoặc Lucia) cho mỗi câu hỏi.",
+          "type": "rewrite",
+          "questions": [
+            {
+              "id": "r1-read-ex2-q1",
+              "num": "1",
+              "prompt": "Who works at a university?",
+              "acceptedAnswers": ["Lucia"],
+              "displayAnswer": "Lucia",
+              "hintVi": "Ai là giáo sư sử học đang làm việc tại một trường đại học ở Argentina?",
+              "explanationVi": "Lucia viết: 'At the moment, I'm working at a university in Argentina.'"
+            },
+            {
+              "id": "r1-read-ex2-q2",
+              "num": "2",
+              "prompt": "Who got a bad result in a test?",
+              "acceptedAnswers": ["Ari"],
+              "displayAnswer": "Ari",
+              "hintVi": "Ai chỉ đạt 3/20 điểm trong bài kiểm tra tuần trước?",
+              "explanationVi": "Ari viết: 'I had a test last week though and I only got 3 out of 20!'"
+            },
+            {
+              "id": "r1-read-ex2-q3",
+              "num": "3",
+              "prompt": "Who teaches languages?",
+              "acceptedAnswers": ["Ari"],
+              "displayAnswer": "Ari",
+              "hintVi": "Xem câu giới thiệu nghề nghiệp đầu tiên của Ari.",
+              "explanationVi": "Ari viết: 'I'm a language teacher and I live in New Zealand.'"
+            },
+            {
+              "id": "r1-read-ex2-q4",
+              "num": "4",
+              "prompt": "Who doesn't have a job?",
+              "acceptedAnswers": ["Hieu"],
+              "displayAnswer": "Hieu",
+              "hintVi": "Ai hiện đang là sinh viên đi học (chưa đi làm)?",
+              "explanationVi": "Ari là giáo viên, Lucia là giáo sư đại học, còn Hieu đang là học sinh/sinh viên ('I am a student')."
+            },
+            {
+              "id": "r1-read-ex2-q5",
+              "num": "5",
+              "prompt": "Who uses music to remember things?",
+              "acceptedAnswers": ["Lucia"],
+              "displayAnswer": "Lucia",
+              "hintVi": "Ai tự nghĩ ra những bài hát nhỏ trong đầu để nhớ ngày tháng?",
+              "explanationVi": "Lucia viết: 'When I was a student, I made little songs in my head.'"
+            },
+            {
+              "id": "r1-read-ex2-q6",
+              "num": "6",
+              "prompt": "Who uses pictures to remember things?",
+              "acceptedAnswers": ["Hieu"],
+              "displayAnswer": "Hieu",
+              "hintVi": "Ai đã vẽ hình minh họa vào sổ tay cho bài kiểm tra?",
+              "explanationVi": "Hieu viết: 'For my last test, I drew pictures in my notebook to help me.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1-listening",
+      "title": "Listening: Staying safe online",
+      "skill": "Listening",
+      "requiresAudio": true,
+      "audioNote": "Audio R1.2 — Lời khuyên về an toàn trực tuyến. Bấm 🔊 để nghe bản đọc mẫu tham khảo.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r1-list-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio R1.2: Listen to the information. What is the speaker talking about?",
+          "instructionVi": "[Cần Audio / Tham khảo] Chọn chủ đề chính của bài nghe.",
+          "type": "mcq",
+          "questions": [
+            {
+              "id": "r1-list-ex1-q1",
+              "num": "1",
+              "prompt": "What is the speaker talking about?",
+              "ttsText": "Staying safe online is really important. People spend two hours and fifteen minutes on social media a day. Don't use easy passwords with your name, date of birth or password123. In your password, use a mix of numbers and letters, and use different passwords for every website. To be safe on social media sites, keep your profiles private and be careful with the information you share. Don't give your personal information or passwords to people you don't know.",
+              "options": [
+                { "value": "a", "label": "a. social media profiles" },
+                { "value": "b", "label": "b. staying safe online" }
+              ],
+              "acceptedAnswers": ["b"],
+              "displayAnswer": "b. staying safe online",
+              "hintVi": "Xem tiêu đề đoạn tóm tắt ở Bài 2 ngay bên dưới.",
+              "explanationVi": "Bài nói hướng dẫn cách đặt mật khẩu và bảo mật thông tin → 'staying safe online'."
+            }
+          ]
+        },
+        {
+          "id": "r1-list-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio R1.2: Listen again. Complete the advice.",
+          "instructionVi": "[Cần Audio / Tham khảo] Điền từ còn thiếu vào bản tóm tắt lời khuyên an toàn trực tuyến (có thể bấm 🔊 ở Bài 1 để nghe toàn bộ).",
+          "type": "inline-cloze",
+          "paragraphs": [
+            { "template": "Staying safe online is really {{r1-list-ex2-q1}}." },
+            { "template": "People spend {{r1-list-ex2-q2}} hours and fifteen minutes on social media a day." },
+            { "template": "Don't use easy passwords with your {{r1-list-ex2-q3}}, date of birth or 'password123'." },
+            { "template": "In your password, use a mix of numbers and {{r1-list-ex2-q4}}, and use different passwords for every website." },
+            { "template": "To be safe on social media sites, keep your profiles {{r1-list-ex2-q5}} and be careful with the information you share." },
+            { "template": "Don't give your {{r1-list-ex2-q6}} information or passwords to people you don't know." }
+          ],
+          "questions": [
+            {
+              "id": "r1-list-ex2-q1",
+              "num": "1",
+              "examPrompt": "[Audio R1.2] Staying safe online is really ________.",
+              "ttsText": "Staying safe online is really important.",
+              "acceptedAnswers": ["important"],
+              "displayAnswer": "important",
+              "hintVi": "Tính từ nghĩa là 'quan trọng'.",
+              "explanationVi": "Staying safe online is really important."
+            },
+            {
+              "id": "r1-list-ex2-q2",
+              "num": "2",
+              "examPrompt": "[Audio R1.2] People spend ________ hours and fifteen minutes on social media a day.",
+              "ttsText": "People spend two hours and fifteen minutes on social media a day.",
+              "acceptedAnswers": ["2", "two"],
+              "displayAnswer": "2 / two",
+              "hintVi": "Số giờ trung bình mỗi ngày (2 giờ 15 phút).",
+              "explanationVi": "Chấp nhận cả chữ số '2' và chữ 'two'."
+            },
+            {
+              "id": "r1-list-ex2-q3",
+              "num": "3",
+              "examPrompt": "[Audio R1.2] Don't use easy passwords with your ________, date of birth or 'password123'.",
+              "ttsText": "Don't use easy passwords with your name, date of birth or password123.",
+              "acceptedAnswers": ["name"],
+              "displayAnswer": "name",
+              "hintVi": "Không đặt mật khẩu bằng tên của bạn.",
+              "explanationVi": "with your name, date of birth or 'password123'."
+            },
+            {
+              "id": "r1-list-ex2-q4",
+              "num": "4",
+              "examPrompt": "[Audio R1.2] In your password, use a mix of numbers and ________...",
+              "ttsText": "In your password, use a mix of numbers and letters, and use different passwords for every website.",
+              "acceptedAnswers": ["letters"],
+              "displayAnswer": "letters",
+              "hintVi": "Kết hợp chữ số (numbers) và chữ cái (số nhiều).",
+              "explanationVi": "a mix of numbers and letters."
+            },
+            {
+              "id": "r1-list-ex2-q5",
+              "num": "5",
+              "examPrompt": "[Audio R1.2] To be safe on social media sites, keep your profiles ________...",
+              "ttsText": "To be safe on social media sites, keep your profiles private and be careful with the information you share.",
+              "acceptedAnswers": ["private"],
+              "displayAnswer": "private",
+              "hintVi": "Để chế độ riêng tư (trái nghĩa với public).",
+              "explanationVi": "keep your profiles private."
+            },
+            {
+              "id": "r1-list-ex2-q6",
+              "num": "6",
+              "examPrompt": "[Audio R1.2] Don't give your ________ information or passwords to people you don't know.",
+              "ttsText": "Don't give your personal information or passwords to people you don't know.",
+              "acceptedAnswers": ["personal"],
+              "displayAnswer": "personal",
+              "hintVi": "Thông tin cá nhân = ___ information.",
+              "explanationVi": "personal information = thông tin cá nhân."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1-pronunciation",
+      "title": "Pronunciation: Word stress & -ed endings",
+      "skill": "Pronunciation",
+      "requiresAudio": true,
+      "audioNote": "Audio R1.3 & R1.4 — Nhấn trọng âm từ biểu đạt cảm xúc mạnh và phân loại đuôi -ed.",
+      "layout": "standard",
+      "exercises": [
+        {
+          "id": "r1-pron-ex1",
+          "number": "1",
+          "requiresAudio": true,
+          "title": "Audio R1.3: Listen and circle the word the speaker stresses.",
+          "instructionVi": "Bấm trực tiếp vào từ được nhấn mạnh (trạng từ chỉ mức độ/khẳng định mạnh) trong mỗi câu. Có thể bấm 🔊 để nghe đọc mẫu.",
+          "type": "classification",
+          "subType": "token-select",
+          "questions": [
+            {
+              "id": "r1-pron-ex1-q1",
+              "num": "1",
+              "prompt": "I am so happy to see you!",
+              "ttsText": "I am SO happy to see you!",
+              "tokens": ["I", "am", "so", "happy", "to", "see", "you!"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["so"],
+              "displayAnswer": "so",
+              "hintVi": "Trạng từ nhấn mạnh mức độ đứng trước tính từ 'happy'.",
+              "explanationVi": "Người nói nhấn mạnh từ 'so' để thể hiện cảm xúc rất vui mừng."
+            },
+            {
+              "id": "r1-pron-ex1-q2",
+              "num": "2",
+              "prompt": "That's a really difficult password.",
+              "ttsText": "That's a REALLY difficult password.",
+              "tokens": ["That's", "a", "really", "difficult", "password."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["really"],
+              "displayAnswer": "really",
+              "hintVi": "Trạng từ nhấn mạnh mức độ trước 'difficult'.",
+              "explanationVi": "Từ được nhấn mạnh là 'really'."
+            },
+            {
+              "id": "r1-pron-ex1-q3",
+              "num": "3",
+              "prompt": "It's very cold today. Wear a jacket.",
+              "ttsText": "It's VERY cold today. Wear a jacket.",
+              "tokens": ["It's", "very", "cold", "today.", "Wear", "a", "jacket."],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["very"],
+              "displayAnswer": "very",
+              "hintVi": "Trạng từ nhấn mạnh mức độ trước 'cold'.",
+              "explanationVi": "Từ được nhấn mạnh là 'very'."
+            },
+            {
+              "id": "r1-pron-ex1-q4",
+              "num": "4",
+              "prompt": "She definitely wants to come!",
+              "ttsText": "She DEFINITELY wants to come!",
+              "tokens": ["She", "definitely", "wants", "to", "come!"],
+              "graderOptions": { "mode": "unordered-set" },
+              "acceptedAnswers": ["definitely"],
+              "displayAnswer": "definitely",
+              "hintVi": "Trạng từ khẳng định chắc chắn đứng trước động từ 'wants'.",
+              "explanationVi": "Từ được nhấn mạnh là 'definitely'."
+            }
+          ]
+        },
+        {
+          "id": "r1-pron-ex2",
+          "number": "2",
+          "requiresAudio": true,
+          "title": "Audio R1.4: Listen and notice how the -ed ending is pronounced. Complete the table.",
+          "instructionVi": "Xếp 6 động từ vào đúng cột phát âm đuôi -ed (/t/, /d/ hoặc /ɪd/). Bấm 🔊 để nghe từng từ.",
+          "type": "classification",
+          "columns": [
+            { "value": "/t/", "label": "/t/" },
+            { "value": "/d/", "label": "/d/" },
+            { "value": "/ɪd/", "label": "/ɪd/" }
+          ],
+          "questions": [
+            {
+              "id": "r1-pron-ex2-q1",
+              "num": "1",
+              "prompt": "arrived",
+              "ttsText": "arrived",
+              "acceptedAnswers": ["/d/"],
+              "displayAnswer": "/d/",
+              "hintVi": "Kết thúc bằng âm hữu thanh /v/.",
+              "explanationVi": "arrive (/v/) + -d → /d/."
+            },
+            {
+              "id": "r1-pron-ex2-q2",
+              "num": "2",
+              "prompt": "asked",
+              "ttsText": "asked",
+              "acceptedAnswers": ["/t/"],
+              "displayAnswer": "/t/",
+              "hintVi": "Kết thúc bằng âm vô thanh /k/.",
+              "explanationVi": "ask (/k/) + -ed → /t/."
+            },
+            {
+              "id": "r1-pron-ex2-q3",
+              "num": "3",
+              "prompt": "danced",
+              "ttsText": "danced",
+              "acceptedAnswers": ["/t/"],
+              "displayAnswer": "/t/",
+              "hintVi": "'dance' kết thúc bằng âm vô thanh /s/.",
+              "explanationVi": "dance (/s/) + -d → /t/."
+            },
+            {
+              "id": "r1-pron-ex2-q4",
+              "num": "4",
+              "prompt": "hated",
+              "ttsText": "hated",
+              "acceptedAnswers": ["/ɪd/"],
+              "displayAnswer": "/ɪd/",
+              "hintVi": "'hate' kết thúc bằng âm /t/.",
+              "explanationVi": "hate (/t/) + -d → /ɪd/."
+            },
+            {
+              "id": "r1-pron-ex2-q5",
+              "num": "5",
+              "prompt": "played",
+              "ttsText": "played",
+              "acceptedAnswers": ["/d/"],
+              "displayAnswer": "/d/",
+              "hintVi": "'play' kết thúc bằng nguyên âm đôi /eɪ/.",
+              "explanationVi": "play (/eɪ/) + -ed → /d/."
+            },
+            {
+              "id": "r1-pron-ex2-q6",
+              "num": "6",
+              "prompt": "started",
+              "ttsText": "started",
+              "acceptedAnswers": ["/ɪd/"],
+              "displayAnswer": "/ɪd/",
+              "hintVi": "'start' kết thúc bằng âm /t/.",
+              "explanationVi": "start (/t/) + -ed → /ɪd/."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
